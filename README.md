@@ -4,7 +4,7 @@
 
 本指南和截图使用 **RDR2 亡命手记 1.0.1201.314（Windows x64）**。它可以读取《荒野大镖客：救赎 2》PC 故事模式存档。打开主页，能看到任务进度、已发现的图鉴，以及捕兽人和皮尔森还缺哪些材料。
 
-本作的主页、游戏图鉴和互动地图改编自 **Jam8ee** 的《RDR2 Checklist / 荒野大镖客：救赎 2 全收集清单》。原作署名 **© 2026 Jam8ee**。[原作网站](https://rdr2tracker.com/) · [原作 GitHub 仓库](https://github.com/LeonWu12345/rdr2-checklist) · [更多来源与作者](#引用来源与作者)
+本作的主页、游戏图鉴和互动地图改编自 **Jam8ee** 的《RDR2 Checklist / 荒野大镖客：救赎 2 全收集清单》。原作署名 **© 2026 Jam8ee**。感谢Jam8ee，没有Jam8ee的创作就不会有 RDR2 亡命手记。[原作网站](https://rdr2tracker.com/) · [原作 GitHub 仓库](https://github.com/LeonWu12345/rdr2-checklist) · [更多来源与作者](#引用来源与作者)
 
 ## 安装和第一次读档
 
