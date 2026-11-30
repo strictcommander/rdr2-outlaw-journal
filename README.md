@@ -4,6 +4,8 @@
 
 本指南和截图使用 **RDR2 亡命手记 1.0.1201.314（Windows x64）**。它可以读取《荒野大镖客：救赎 2》PC 故事模式存档。打开主页，能看到任务进度、已发现的图鉴，以及捕兽人和皮尔森还缺哪些材料。
 
+本作的主页、游戏图鉴和互动地图改编自 **Jam8ee** 的《RDR2 Checklist / 荒野大镖客：救赎 2 全收集清单》。原作署名 **© 2026 Jam8ee**。[原作网站](https://rdr2tracker.com/) · [原作 GitHub 仓库](https://github.com/LeonWu12345/rdr2-checklist) · [更多来源与作者](#引用来源与作者)
+
 ## 安装和第一次读档
 
 1. 在[最新版下载页](https://github.com/strictcommander/rdr2-outlaw-journal/releases/latest)展开 **Assets**，下载 ZIP 并解压，双击 `RDR2_亡命手记_安装包.exe` 安装。也可以直接下载同版 `RDR2_Outlaw_Journal_Setup.exe` 安装。完成后，从桌面或开始菜单打开 **RDR2 亡命手记**。
@@ -51,4 +53,19 @@ py -3.13 -m venv .venv
 
 构建脚本要求构建目录和输出文件尚未存在。它会把 `collector_app/data/` 中的配方和存档字段表，以及 `collector_app/web/` 中的页面、地图瓦片和地点数据一同打包。构建无需提供个人存档。
 
-主页界面源自 Jam8ee 的 RDR2 Checklist，大陆底图由 Jotrius / J10 Railroad Engineer 绘制。[第三方来源与许可](THIRD_PARTY_NOTICES.md)
+## 引用来源与作者
+
+| 用在手记里的内容 | 作者与出处 |
+| --- | --- |
+| 大陆高清底图 | **Jotrius / J10 Railroad Engineer** 绘制。[Nexus Mods 原图](https://www.nexusmods.com/reddeadredemption2/mods/676) |
+| 瓜玛底图 | **DJRLincs** 整理，游戏地图原图来自 **Rockstar Games / Social Club**。[地图项目](https://github.com/DJRLincs/djrlincs_sharedmap#credits) |
+| 地点和坐标 | **Ujjwal Kumar（Victor-Jnr）** 的 [RDR2 Complete Guide](https://github.com/Victor-Jnr/rdr2-complete-guide) 和 **Jean Ropke** 与社区贡献者维护的 [RDOMap](https://github.com/jeanropke/RDOMap)。 |
+| 存档中的任务阶段和收集品标记 | **Halen84** 整理的游戏脚本用于核对任务阶段，**femga** 整理的地图数据用于核对恐龙骨等地点。[游戏脚本](https://github.com/Halen84/RDR3-Decompiled-Scripts) · [地图数据](https://github.com/femga/rdr3_discoveries) |
+| 动物、图鉴和陌生人任务 | **PowerPyx** 的动物位置图、**Suprak_the_Stud** 的 GameFAQs 图鉴攻略，以及 **GTA Base** 的陌生人任务资料。[PowerPyx 动物位置图](https://www.powerpyx.com/red-dead-redemption-2-all-animal-locations-zoologist-skin-deep/) · [GameFAQs 动物图鉴](https://gamefaqs.gamespot.com/xboxone/200180-red-dead-redemption-2/faqs/76594/animals) · [GTA Base 任务攻略](https://www.gtabase.com/red-dead-redemption-2/strangers/he-s-british-of-course) |
+| 捕兽人服装与皮料 | **Schwoby** 整理了每套服装的部件和所需材料。[套装配方](https://rdr2.schwobygames.com/trapperGarmentSets.html) · [单件服装](https://rdr2.schwobygames.com/trapperClothing.html) |
+| 护身符与特殊材料 | **Matt Gibbs** 撰写的鲍鱼壳碎片攻略、**Vladis** 撰写的黄金多节手镯攻略，以及 **Rockstar Games** 对特别版饰品的说明。[RDR2.org](https://www.rdr2.org/guides/abalone-shell-fragment-guide/) · [PrimeWikis](https://primewikis.com/guides/rdr2-gold-jointed-bracelet/) · [Rockstar 支持](https://support.rockstargames.com/articles/3RTJKG5Kg6mHaDFPJX96RC/accessing-the-eagle-talon-talisman-or-iguana-scale-trinket-in-red-dead-redemption-2) |
+| 动物栖息地补充 | **Iain Wilson** 的动物分布攻略、**Josh Hawkins** 的役牛地点攻略，以及 **Ben Chard、Jarrod Garripoli、Nathan Garvin** 合写的动物图鉴。[GamesRadar+](https://www.gamesradar.com/red-dead-redemption-2-animal-locations-guide/) · [Shacknews](https://www.shacknews.com/article/115166/where-to-find-oxen-in-red-dead-redemption-2) · [Gamer Guides](https://www.gamerguides.com/red-dead-redemption-2/guide/extras/compendium/animals-general/) |
+| 动物产物与品种 | **Red Dead Wiki** 社区的动物产物表和 **OutlawDB** 的品种条目。[动物产物表](https://reddead.fandom.com/wiki/Animal_Products_in_Redemption_2) · [公牛图鉴](https://outlawdb.com/en/rdr2/animals/bull-rdr-2) |
+| 标题字与图标 | “亡命手记”四字取自 **The Ma Shan Zheng Project Authors** 的 Ma Shan Zheng 字体。界面也使用了 **Typodermic** 的 Chinese Rocks 字体和 **Icons8** 的图标。[Ma Shan Zheng](https://github.com/googlefonts/mashanzheng) · [Typodermic](https://typodermicfonts.com/) · [Icons8](https://icons8.com/) |
+
+各项素材与软件组件的许可见[第三方来源与许可](THIRD_PARTY_NOTICES.md)。
