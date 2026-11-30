@@ -1,0 +1,308 @@
+[
+ {
+  "id": "Achievement1",
+  "name": "重归泥土",
+  "description": "完成第 1 章。",
+  "online": false
+ },
+ {
+  "id": "Achievement2",
+  "name": "不过皮外伤",
+  "description": "完成“回忆，粉墨登场”。",
+  "online": false
+ },
+ {
+  "id": "Achievement3",
+  "name": "去更青的草原",
+  "description": "完成第 2 章。",
+  "online": false
+ },
+ {
+  "id": "Achievement4",
+  "name": "握手言和",
+  "description": "完成第 3 章。",
+  "online": false
+ },
+ {
+  "id": "Achievement5",
+  "name": "冲刷上岸",
+  "description": "完成第 4 章。",
+  "online": false
+ },
+ {
+  "id": "Achievement6",
+  "name": "叛徒必死",
+  "description": "完成第 5 章。",
+  "online": false
+ },
+ {
+  "id": "Achievement7",
+  "name": "事不过三",
+  "description": "完成“再见了，亲爱的朋友”。",
+  "online": false
+ },
+ {
+  "id": "Achievement8",
+  "name": "救赎",
+  "description": "完成“血仇、血债、血偿”。",
+  "online": false
+ },
+ {
+  "id": "Achievement9",
+  "name": "牛仔建筑工",
+  "description": "完成“新耶路撒冷”。",
+  "online": false
+ },
+ {
+  "id": "Achievement10",
+  "name": "无尽的夏日",
+  "description": "完成尾声。",
+  "online": false
+ },
+ {
+  "id": "Achievement11",
+  "name": "伸出援手",
+  "description": "完成所有可选的荣誉故事任务。",
+  "online": false
+ },
+ {
+  "id": "Achievement12",
+  "name": "西部最强",
+  "description": "完成度达到 100%。",
+  "online": false
+ },
+ {
+  "id": "Achievement13",
+  "name": "淘金潮",
+  "description": "在故事任务中获得 70 块金牌。",
+  "online": false
+ },
+ {
+  "id": "Achievement14",
+  "name": "狐朋狗友",
+  "description": "在每个营地完成一次同伴活动。",
+  "online": false
+ },
+ {
+  "id": "Achievement15",
+  "name": "茶余饭后",
+  "description": "参与所有小游戏。",
+  "online": false
+ },
+ {
+  "id": "Achievement16",
+  "name": "肆无忌惮",
+  "description": "从 4 个农庄房屋中找到藏匿物。",
+  "online": false
+ },
+ {
+  "id": "Achievement17",
+  "name": "人工智能",
+  "description": "发现马尔科·德拉吉奇的命运。",
+  "online": false
+ },
+ {
+  "id": "Achievement18",
+  "name": "劫富济己",
+  "description": "抢劫或搜刮 $250。",
+  "online": false
+ },
+ {
+  "id": "Achievement19",
+  "name": "施舍穷人",
+  "description": "在帮派的什一税箱捐赠 $250。",
+  "online": false
+ },
+ {
+  "id": "Achievement20",
+  "name": "有钱任性",
+  "description": "在商铺中累计花费 $5000。",
+  "online": false
+ },
+ {
+  "id": "Achievement21",
+  "name": "极端人格",
+  "description": "达到最高或最低荣誉等级。",
+  "online": false
+ },
+ {
+  "id": "Achievement22",
+  "name": "西部陌生人",
+  "description": "完成 10 条陌生人任务线。",
+  "online": false
+ },
+ {
+  "id": "Achievement23",
+  "name": "逍遥法外",
+  "description": "在被所有州悬赏 $250 的情况下存活 3 天。",
+  "online": false
+ },
+ {
+  "id": "Achievement24",
+  "name": "收藏家",
+  "description": "完成任意一条收集品任务线。",
+  "online": false
+ },
+ {
+  "id": "Achievement25",
+  "name": "祭奠逝者",
+  "description": "找到每一位逝去同伴的坟墓。",
+  "online": false
+ },
+ {
+  "id": "Achievement26",
+  "name": "跑腿小子",
+  "description": "交付 5 件营地伙伴请求的物品。",
+  "online": false
+ },
+ {
+  "id": "Achievement27",
+  "name": "一门艺术",
+  "description": "给松鼠标本找一个永久的家。 ",
+  "online": false
+ },
+ {
+  "id": "Achievement28",
+  "name": "自给自足",
+  "description": "在故事模式中制作 30 件不同的物品。",
+  "online": false
+ },
+ {
+  "id": "Achievement29",
+  "name": "剥皮成瘾",
+  "description": "在故事模式中剥下每种动物的皮毛。",
+  "online": false
+ },
+ {
+  "id": "Achievement30",
+  "name": "动物学家",
+  "description": "在故事模式中观察每个州的每种动物。",
+  "online": false
+ },
+ {
+  "id": "Achievement31",
+  "name": "大得离谱！",
+  "description": "捕获至少重达 16 磅（7.3 公斤）的鱼。",
+  "online": false
+ },
+ {
+  "id": "Achievement32",
+  "name": "全副武装",
+  "description": "升级一把佩枪或长武器上所有可升级的部件。",
+  "online": false
+ },
+ {
+  "id": "Achievement33",
+  "name": "熊罴之士",
+  "description": "在故事模式中遭受熊的攻击并最终反杀 18 次。",
+  "online": false
+ },
+ {
+  "id": "Achievement34",
+  "name": "人马一心",
+  "description": "与马匹的默契度达到最大等级。",
+  "online": false
+ },
+ {
+  "id": "Achievement35",
+  "name": "逃出生天",
+  "description": "Red Dead 在线模式：完成序章。",
+  "online": true
+ },
+ {
+  "id": "Achievement36",
+  "name": "系列专精",
+  "description": "Red Dead 在线模式：参加一个系列赛。",
+  "online": true
+ },
+ {
+  "id": "Achievement37",
+  "name": "雇佣枪手",
+  "description": "Red Dead 在线模式：从世界各地的人手中接受 10 次自由模式任务。",
+  "online": true
+ },
+ {
+  "id": "Achievement38",
+  "name": "经历丰富",
+  "description": "Red Dead 在线模式：参与 5 次自由模式活动。",
+  "online": true
+ },
+ {
+  "id": "Achievement39",
+  "name": "蓄势待发",
+  "description": "Red Dead 在线模式：从奖章获得 5 枚金腰带扣。",
+  "online": true
+ },
+ {
+  "id": "Achievement40",
+  "name": "出类拔萃",
+  "description": "Red Dead 在线模式：达成 MVP 3 次（在有至少 4 名玩家的回合）。",
+  "online": true
+ },
+ {
+  "id": "Achievement41",
+  "name": "五马当先",
+  "description": "Red Dead 在线模式：同时拥有 5 匹马。",
+  "online": true
+ },
+ {
+  "id": "Achievement42",
+  "name": "初出茅庐",
+  "description": "Red Dead 在线模式：达到 10 级。",
+  "online": true
+ },
+ {
+  "id": "Achievement43",
+  "name": "名声远扬",
+  "description": "Red Dead 在线模式：达到 50 级。",
+  "online": true
+ },
+ {
+  "id": "Achievement44",
+  "name": "兵不厌诈",
+  "description": "Red Dead 在线模式：成功反击敌对团队发起的自由模式任务。",
+  "online": true
+ },
+ {
+  "id": "Achievement45",
+  "name": "安居乐俗",
+  "description": "Red Dead 在线模式：购买 5 项营地改造。",
+  "online": true
+ },
+ {
+  "id": "Achievement46",
+  "name": "私造弹药",
+  "description": "Red Dead 在线模式：制作 25 个弹药。",
+  "online": true
+ },
+ {
+  "id": "Achievement47",
+  "name": "团结就是力量",
+  "description": "Red Dead 在线模式：成立一个固定团队。",
+  "online": true
+ },
+ {
+  "id": "Achievement48",
+  "name": "制作大师",
+  "description": "Red Dead 在线模式：制作 20 件物品（不含弹药）。",
+  "online": true
+ },
+ {
+  "id": "Achievement49",
+  "name": "嗜杀成性",
+  "description": "Red Dead 在线模式：卖给肉铺 20 件物品。",
+  "online": true
+ },
+ {
+  "id": "Achievement50",
+  "name": "神农采草",
+  "description": "Red Dead 在线模式：采摘 25 株草药。",
+  "online": true
+ },
+ {
+  "id": "Achievement51",
+  "name": "团结致胜",
+  "description": "Red Dead 在线模式：在至少有 2 位玩家的团队中完成一个自由模式任务。",
+  "online": true
+ }
+]

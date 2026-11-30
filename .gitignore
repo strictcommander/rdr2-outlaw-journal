@@ -1,0 +1,14 @@
+# 本机读档核对报告、个人记录和开发缓存
+/outputs/
+__pycache__/
+*.pyc
+progress.json
+SRDR[0-9]*
+PRDR[0-9]*
+
+# Windows 运行环境和发布产物
+/.venv/
+/electron-win64/
+/build-win64/
+/dist/
+*.exe

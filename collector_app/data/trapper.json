@@ -1,0 +1,2092 @@
+{
+ "groups": [
+  {
+   "id": "trc1",
+   "name": "猎熊人",
+   "nameEn": "The Bear Hunter",
+   "items": [
+    "trc1_1",
+    "trc1_2",
+    "trc1_3",
+    "trc1_4"
+   ]
+  },
+  {
+   "id": "trc2",
+   "name": "猎鹿人",
+   "nameEn": "The Trophy Buck",
+   "items": [
+    "trc2_1",
+    "trc2_2",
+    "trc2_3",
+    "trc2_4"
+   ]
+  },
+  {
+   "id": "trc3",
+   "name": "追梦人",
+   "nameEn": "The Dreamcatcher",
+   "items": [
+    "trc3_1",
+    "trc3_2",
+    "trc3_3",
+    "trc3_4",
+    "trc3_5"
+   ]
+  },
+  {
+   "id": "trc4",
+   "name": "掠食兽",
+   "nameEn": "The Beast of Prey",
+   "items": [
+    "trc4_1",
+    "trc4_2",
+    "trc4_3",
+    "trc4_4",
+    "trc4_5"
+   ]
+  },
+  {
+   "id": "trc5",
+   "name": "狩猎者",
+   "nameEn": "The Huntsman",
+   "items": [
+    "trc5_1",
+    "trc5_2",
+    "trc5_3",
+    "trc5_4",
+    "trc5_5"
+   ]
+  },
+  {
+   "id": "trc6",
+   "name": "丧钟",
+   "nameEn": "The Death Roll",
+   "items": [
+    "trc6_1",
+    "trc6_2",
+    "trc6_3",
+    "trc6_4",
+    "trc6_5"
+   ]
+  },
+  {
+   "id": "trc7",
+   "name": "追踪者",
+   "nameEn": "The Stalker",
+   "items": [
+    "trc7_1",
+    "trc7_2",
+    "trc7_3",
+    "trc7_4",
+    "trc7_5"
+   ]
+  },
+  {
+   "id": "trc8",
+   "name": "牛鬼",
+   "nameEn": "The Ghost Bison",
+   "items": [
+    "trc8_1",
+    "trc8_2",
+    "trc8_3",
+    "trc8_4",
+    "trc8_5"
+   ]
+  },
+  {
+   "id": "trc9",
+   "name": "响尾蛇",
+   "nameEn": "The Rattler",
+   "items": [
+    "trc9_1",
+    "trc9_2",
+    "trc9_3",
+    "trc9_4"
+   ]
+  },
+  {
+   "id": "trc10",
+   "name": "游牧者",
+   "nameEn": "The Drifter",
+   "items": [
+    "trc10_1",
+    "trc10_2",
+    "trc10_3",
+    "trc10_4",
+    "trc10_5"
+   ]
+  },
+  {
+   "id": "trc11",
+   "name": "烈马克星",
+   "nameEn": "The Desperado",
+   "items": [
+    "trc11_1",
+    "trc11_2",
+    "trc11_3",
+    "trc11_4",
+    "trc11_5"
+   ]
+  },
+  {
+   "id": "trc12",
+   "name": "劫掠者",
+   "nameEn": "The Marauder",
+   "items": [
+    "trc12_1",
+    "trc12_2",
+    "trc12_3",
+    "trc12_4"
+   ]
+  },
+  {
+   "id": "trc13",
+   "name": "赏金猎人",
+   "nameEn": "The Bounty Hunter",
+   "items": [
+    "trc13_1",
+    "trc13_2",
+    "trc13_3",
+    "trc13_4",
+    "trc13_5"
+   ]
+  },
+  {
+   "id": "trc14",
+   "name": "亡命之徒",
+   "nameEn": "The Bronco Buster",
+   "items": [
+    "trc14_1",
+    "trc14_2",
+    "trc14_3",
+    "trc14_4",
+    "trc14_5"
+   ]
+  },
+  {
+   "id": "trc15",
+   "name": "午夜牧马人",
+   "nameEn": "The Night Wrangler",
+   "items": [
+    "trc15_1",
+    "trc15_2",
+    "trc15_3",
+    "trc15_4",
+    "trc15_5"
+   ]
+  },
+  {
+   "id": "trc16",
+   "name": "山地野人",
+   "nameEn": "The Mountain Man",
+   "items": [
+    "trc16_1",
+    "trc16_2",
+    "trc16_3",
+    "trc16_4"
+   ]
+  },
+  {
+   "id": "trc17",
+   "name": "单件服装",
+   "nameEn": "Individual Clothing",
+   "items": [
+    "trc17_1",
+    "trc17_2",
+    "trc17_3",
+    "trc17_4",
+    "trc17_5",
+    "trc17_6",
+    "trc17_7",
+    "trc17_8",
+    "trc17_9",
+    "trc17_10",
+    "trc17_11",
+    "trc17_12",
+    "trc17_13",
+    "trc17_14",
+    "trc17_15",
+    "trc17_16",
+    "trc17_17",
+    "trc17_18",
+    "trc17_19",
+    "trc17_20",
+    "trc17_21",
+    "trc17_22",
+    "trc17_23",
+    "trc17_24",
+    "trc17_25",
+    "trc17_26",
+    "trc17_27",
+    "trc17_28",
+    "trc17_29",
+    "trc17_30",
+    "trc17_31",
+    "trc17_32",
+    "trc17_33",
+    "trc17_34",
+    "trc17_35",
+    "trc17_36",
+    "trc17_37",
+    "trc17_38",
+    "trc17_39",
+    "trc17_40",
+    "trc17_41"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "trc1_1",
+   "name": "传说熊头帽",
+   "nameEn": "Legendary Bear Head Hat",
+   "group": "trc1",
+   "inventoryId": "9c588eeb",
+   "recipe": {
+    "e15570b1": 1
+   }
+  },
+  {
+   "id": "trc1_2",
+   "name": "传说熊皮外套",
+   "nameEn": "Legendary Bear Coat",
+   "group": "trc1",
+   "inventoryId": "bbf0d5e8",
+   "recipe": {
+    "e15570b1": 1,
+    "f1d41dec": 1
+   }
+  },
+  {
+   "id": "trc1_3",
+   "name": "传说熊皮牛仔靴",
+   "nameEn": "Legendary Bear Roper",
+   "group": "trc1",
+   "inventoryId": "c5e2d11e",
+   "recipe": {
+    "e15570b1": 1,
+    "fcd328d3": 1
+   }
+  },
+  {
+   "id": "trc1_4",
+   "name": "野猪皮骑行手套",
+   "nameEn": "Boar Riding Gloves",
+   "group": "trc1",
+   "inventoryId": "68b00b9f",
+   "recipe": {
+    "91395440": 1,
+    "c8f3b672": 2
+   }
+  },
+  {
+   "id": "trc2_1",
+   "name": "浣熊皮山帽",
+   "nameEn": "Raccoon Mountain Hat",
+   "group": "trc2",
+   "inventoryId": "585116fb",
+   "recipe": {
+    "edc3437d": 1,
+    "32f01c0a": 1,
+    "fe17fb41": 2
+   }
+  },
+  {
+   "id": "trc2_2",
+   "name": "传说公鹿皮马甲",
+   "nameEn": "Legendary Buck Vest",
+   "group": "trc2",
+   "inventoryId": "1cac7b98",
+   "recipe": {
+    "cb06e38d": 1,
+    "6b0c8c15": 1
+   }
+  },
+  {
+   "id": "trc2_3",
+   "name": "传说狐皮莫卡辛鞋",
+   "nameEn": "Legendary Fox Moccasins",
+   "group": "trc2",
+   "inventoryId": "92b3b4bc",
+   "recipe": {
+    "b098cdf9": 1,
+    "61e654ef": 1
+   }
+  },
+  {
+   "id": "trc2_4",
+   "name": "传说公鹿狐狸皮射击手套",
+   "nameEn": "Legendary Buck & Fox Range Gloves",
+   "group": "trc2",
+   "inventoryId": "110241ba",
+   "recipe": {
+    "cb06e38d": 1,
+    "61e654ef": 1
+   }
+  },
+  {
+   "id": "trc3_1",
+   "name": "传说河狸皮宽檐帽",
+   "nameEn": "Legendary Beaver Flop Hat",
+   "group": "trc3",
+   "inventoryId": "06e86861",
+   "recipe": {
+    "f70c1de0": 1,
+    "7db8e633": 1,
+    "13a7442e": 1
+   }
+  },
+  {
+   "id": "trc3_2",
+   "name": "传说野牛皮马甲",
+   "nameEn": "Legendary Bison Vest",
+   "group": "trc3",
+   "inventoryId": "c014c1c2",
+   "recipe": {
+    "c5206b67": 1
+   }
+  },
+  {
+   "id": "trc3_3",
+   "name": "传说野牛皮蝙蝠翼套裤",
+   "nameEn": "Legendary Bison Batwing Chaps",
+   "group": "trc3",
+   "inventoryId": "4b13e766",
+   "recipe": {
+    "c5206b67": 1
+   }
+  },
+  {
+   "id": "trc3_4",
+   "name": "传说野猪野牛皮猎鸟靴",
+   "nameEn": "Legendary Boar & Bison Fowlers",
+   "group": "trc3",
+   "inventoryId": "a267420c",
+   "recipe": {
+    "7db8e633": 1,
+    "c5206b67": 1
+   }
+  },
+  {
+   "id": "trc3_5",
+   "name": "传说河狸皮骑兵手套",
+   "nameEn": "Legendary Beaver Cavalry Gloves",
+   "group": "trc3",
+   "inventoryId": "c5459a31",
+   "recipe": {
+    "f70c1de0": 1
+   }
+  },
+  {
+   "id": "trc4_1",
+   "name": "传说美洲狮皮宽檐帽",
+   "nameEn": "Legendary Cougar Flop Hat",
+   "group": "trc4",
+   "inventoryId": "1e55237d",
+   "recipe": {
+    "5b21b527": 1,
+    "d8950135": 2
+   }
+  },
+  {
+   "id": "trc4_2",
+   "name": "传说美洲狮与狼皮马甲",
+   "nameEn": "Legendary Cougar/Wolf Vest",
+   "group": "trc4",
+   "inventoryId": "1c50de66",
+   "recipe": {
+    "5b21b527": 1,
+    "20ea9d25": 1
+   }
+  },
+  {
+   "id": "trc4_3",
+   "name": "传说狼皮蝙蝠翼套裤",
+   "nameEn": "Legendary Wolf Batwing Chaps",
+   "group": "trc4",
+   "inventoryId": "923775a8",
+   "recipe": {
+    "20ea9d25": 1,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc4_4",
+   "name": "公牛皮猎鸟靴",
+   "nameEn": "Bull Fowler Boots",
+   "group": "trc4",
+   "inventoryId": "1a667b0a",
+   "recipe": {
+    "91395440": 1,
+    "fcd328d3": 1
+   }
+  },
+  {
+   "id": "trc4_5",
+   "name": "传说美洲狮皮骑手手套",
+   "nameEn": "Legendary Cougar Riding Gloves",
+   "group": "trc4",
+   "inventoryId": "0de74ada",
+   "recipe": {
+    "5b21b527": 1,
+    "91395440": 1
+   }
+  },
+  {
+   "id": "trc5_1",
+   "name": "传说郊狼山帽",
+   "nameEn": "Legendary Coyote Mountain Hat",
+   "group": "trc5",
+   "inventoryId": "5b81cb0f",
+   "recipe": {
+    "a5869ebc": 1,
+    "85e47b6c": 2
+   }
+  },
+  {
+   "id": "trc5_2",
+   "name": "传说叉角羚皮外套",
+   "nameEn": "Legendary Pronghorn Coat",
+   "group": "trc5",
+   "inventoryId": "dfa86a70",
+   "recipe": {
+    "f9db919d": 1,
+    "f305ad79": 1
+   }
+  },
+  {
+   "id": "trc5_3",
+   "name": "传说郊狼皮护腿",
+   "nameEn": "Legendary Coyote Half Chaps",
+   "group": "trc5",
+   "inventoryId": "42d097fc",
+   "recipe": {
+    "a5869ebc": 1,
+    "1dd86958": 2
+   }
+  },
+  {
+   "id": "trc5_4",
+   "name": "工人骄傲靴",
+   "nameEn": "Workman’s Pride Boots",
+   "group": "trc5",
+   "inventoryId": "fe2dfd30",
+   "recipe": {
+    "cda1c15a": 1,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc5_5",
+   "name": "传说叉角羚皮射击手套",
+   "nameEn": "Legendary Pronghorn Range Gloves",
+   "group": "trc5",
+   "inventoryId": "8be9dc6f",
+   "recipe": {
+    "f9db919d": 1,
+    "78935679": 1
+   }
+  },
+  {
+   "id": "trc6_1",
+   "name": "传说短吻鳄赌徒帽",
+   "nameEn": "Legendary Alligator Gambler’s Hat",
+   "group": "trc6",
+   "inventoryId": "727d970b",
+   "recipe": {
+    "e57b776f": 1,
+    "25357f3b": 2
+   }
+  },
+  {
+   "id": "trc6_2",
+   "name": "传说山狮皮披风",
+   "nameEn": "Legendary Panther Cloak",
+   "group": "trc6",
+   "inventoryId": "fbb3435e",
+   "recipe": {
+    "2736d9de": 1
+   }
+  },
+  {
+   "id": "trc6_3",
+   "name": "传说短吻鳄皮马甲",
+   "nameEn": "Legendary Alligator Vest",
+   "group": "trc6",
+   "inventoryId": "f5a60d53",
+   "recipe": {
+    "e57b776f": 1
+   }
+  },
+  {
+   "id": "trc6_4",
+   "name": "传说短吻鳄皮猎鸟靴",
+   "nameEn": "Legendary Alligator Fowlers",
+   "group": "trc6",
+   "inventoryId": "eb4aeb74",
+   "recipe": {
+    "e57b776f": 1
+   }
+  },
+  {
+   "id": "trc6_5",
+   "name": "传说山狮皮射击手套",
+   "nameEn": "Legendary Panther Range Gloves",
+   "group": "trc6",
+   "inventoryId": "694a52d4",
+   "recipe": {
+    "2736d9de": 1,
+    "1ba02c14": 1
+   }
+  },
+  {
+   "id": "trc7_1",
+   "name": "传说公羊皮帽",
+   "nameEn": "Legendary Ram Hat",
+   "group": "trc7",
+   "inventoryId": "0abec24a",
+   "recipe": {
+    "d4319786": 1
+   }
+  },
+  {
+   "id": "trc7_2",
+   "name": "传说驼鹿皮狩猎夹克",
+   "nameEn": "Legendary Moose Hunting Jacket",
+   "group": "trc7",
+   "inventoryId": "cc03c967",
+   "recipe": {
+    "d705c729": 1,
+    "26f21b6b": 1
+   }
+  },
+  {
+   "id": "trc7_3",
+   "name": "传说公羊皮蝙蝠翼套裤",
+   "nameEn": "Legendary Ram Batwing Chaps",
+   "group": "trc7",
+   "inventoryId": "710b8c63",
+   "recipe": {
+    "d4319786": 1
+   }
+  },
+  {
+   "id": "trc7_4",
+   "name": "传说驼鹿皮莫卡辛鞋",
+   "nameEn": "Legendary Moose Moccasins",
+   "group": "trc7",
+   "inventoryId": "cbe5de6f",
+   "recipe": {
+    "d705c729": 1,
+    "cda1c15a": 1
+   }
+  },
+  {
+   "id": "trc7_5",
+   "name": "传说公羊步枪手手套",
+   "nameEn": "Legendary Ram Rifleman Gloves",
+   "group": "trc7",
+   "inventoryId": "c7a9a76f",
+   "recipe": {
+    "d4319786": 1,
+    "91395440": 1
+   }
+  },
+  {
+   "id": "trc8_1",
+   "name": "传说白野牛帽",
+   "nameEn": "Legendary White Bison Hat",
+   "group": "trc8",
+   "inventoryId": "89137a7e",
+   "recipe": {
+    "78945008": 1
+   }
+  },
+  {
+   "id": "trc8_2",
+   "name": "传说白色野牛皮外套",
+   "nameEn": "Legendary White Bison Coat",
+   "group": "trc8",
+   "inventoryId": "8b0cd608",
+   "recipe": {
+    "78945008": 1
+   }
+  },
+  {
+   "id": "trc8_3",
+   "name": "传说麋鹿皮护腿",
+   "nameEn": "Legendary Elk Half Chaps",
+   "group": "trc8",
+   "inventoryId": "ba4ef0b9",
+   "recipe": {
+    "0dac0e73": 1,
+    "5763ad17": 1
+   }
+  },
+  {
+   "id": "trc8_4",
+   "name": "传说麋鹿皮莫卡辛鞋",
+   "nameEn": "Legendary Elk Moccasins",
+   "group": "trc8",
+   "inventoryId": "061e2f1d",
+   "recipe": {
+    "0dac0e73": 1,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc8_5",
+   "name": "传说麋鹿皮射击手套",
+   "nameEn": "Legendary Elk Range Gloves",
+   "group": "trc8",
+   "inventoryId": "444f45dd",
+   "recipe": {
+    "0dac0e73": 1
+   }
+  },
+  {
+   "id": "trc9_1",
+   "name": "公羊皮宽边帽子",
+   "nameEn": "Ram Sombrero",
+   "group": "trc9",
+   "inventoryId": "6c857105",
+   "recipe": {
+    "6b0c8c15": 1
+   }
+  },
+  {
+   "id": "trc9_2",
+   "name": "户外马甲",
+   "nameEn": "Outdoorsmen Vest",
+   "group": "trc9",
+   "inventoryId": "3d631ca8",
+   "recipe": {
+    "a3f67e93": 1
+   }
+  },
+  {
+   "id": "trc9_3",
+   "name": "西猯皮护腿",
+   "nameEn": "Javelina Half Chaps",
+   "group": "trc9",
+   "inventoryId": "26911a76",
+   "recipe": {
+    "7508ca92": 1,
+    "25357f3b": 1
+   }
+  },
+  {
+   "id": "trc9_4",
+   "name": "鬣蜥皮射击手套",
+   "nameEn": "Iguana Range Gloves",
+   "group": "trc9",
+   "inventoryId": "21a51495",
+   "recipe": {
+    "7508ca92": 1,
+    "63f90f27": 2
+   }
+  },
+  {
+   "id": "trc10_1",
+   "name": "山羊皮宽檐帽",
+   "nameEn": "Goat Flop Hat",
+   "group": "trc10",
+   "inventoryId": "05fc4f77",
+   "recipe": {
+    "a3f67e93": 1,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc10_2",
+   "name": "捕兽人披风",
+   "nameEn": "Trapper’s Cloak",
+   "group": "trc10",
+   "inventoryId": "41c8ff69",
+   "recipe": {
+    "5763ad17": 1
+   }
+  },
+  {
+   "id": "trc10_3",
+   "name": "无主马甲",
+   "nameEn": "No-Man’s Vest",
+   "group": "trc10",
+   "inventoryId": "4d229596",
+   "recipe": {
+    "755f3afe": 1,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc10_4",
+   "name": "双色莫卡辛鞋",
+   "nameEn": "Two Toned Moccasins",
+   "group": "trc10",
+   "inventoryId": "6032870a",
+   "recipe": {
+    "d61c45ae": 1
+   }
+  },
+  {
+   "id": "trc10_5",
+   "name": "驼鹿皮射击手套",
+   "nameEn": "Moose Range Gloves",
+   "group": "trc10",
+   "inventoryId": "65842e31",
+   "recipe": {
+    "f305ad79": 1
+   }
+  },
+  {
+   "id": "trc11_1",
+   "name": "麋鹿皮宽檐帽",
+   "nameEn": "Elk Flop Hat",
+   "group": "trc11",
+   "inventoryId": "f4f2c17d",
+   "recipe": {
+    "b098cdf9": 1
+   }
+  },
+  {
+   "id": "trc11_2",
+   "name": "郊狼皮侦查夹克",
+   "nameEn": "Coyote Scout Jacket",
+   "group": "trc11",
+   "inventoryId": "9200eefa",
+   "recipe": {
+    "2750b772": 1,
+    "d0a84abb": 1
+   }
+  },
+  {
+   "id": "trc11_3",
+   "name": "猎人马甲",
+   "nameEn": "Huntsman Vest",
+   "group": "trc11",
+   "inventoryId": "e46b39ed",
+   "recipe": {
+    "5763ad17": 1,
+    "c24749a2": 1
+   }
+  },
+  {
+   "id": "trc11_4",
+   "name": "野猪皮流苏霰弹枪套裤",
+   "nameEn": "Boar-Fringed Shotgun Chaps",
+   "group": "trc11",
+   "inventoryId": "18e48396",
+   "recipe": {
+    "91395440": 2
+   }
+  },
+  {
+   "id": "trc11_5",
+   "name": "猪皮步枪手套",
+   "nameEn": "Pigskin Rifleman Gloves",
+   "group": "trc11",
+   "inventoryId": "7cdfd715",
+   "recipe": {
+    "be4ca786": 1
+   }
+  },
+  {
+   "id": "trc12_1",
+   "name": "麝鼠皮骑兵帽",
+   "nameEn": "Muskrat Cavalry Hat",
+   "group": "trc12",
+   "inventoryId": "86f2c5de",
+   "recipe": {
+    "c8f3b672": 4,
+    "78935679": 1
+   }
+  },
+  {
+   "id": "trc12_2",
+   "name": "首长马甲",
+   "nameEn": "Principal Vest",
+   "group": "trc12",
+   "inventoryId": "9055fbec",
+   "recipe": {
+    "cda1c15a": 1,
+    "c24749a2": 1
+   }
+  },
+  {
+   "id": "trc12_3",
+   "name": "公牛皮流苏霰弹枪套裤",
+   "nameEn": "Bull-Fringed Shotgun Chaps",
+   "group": "trc12",
+   "inventoryId": "82835b7f",
+   "recipe": {
+    "fcd328d3": 1
+   }
+  },
+  {
+   "id": "trc12_4",
+   "name": "蛇皮骑兵手套",
+   "nameEn": "Snake Skin Cavalry Gloves",
+   "group": "trc12",
+   "inventoryId": "6af284b7",
+   "recipe": {
+    "91395440": 1,
+    "25357f3b": 1
+   }
+  },
+  {
+   "id": "trc13_1",
+   "name": "种植园软帽",
+   "nameEn": "Plantation Slouch Hat",
+   "group": "trc13",
+   "inventoryId": "d44722fd",
+   "recipe": {
+    "f1d41dec": 1
+   }
+  },
+  {
+   "id": "trc13_2",
+   "name": "河狸皮狩猎夹克",
+   "nameEn": "Beaver Hunting Jacket",
+   "group": "trc13",
+   "inventoryId": "2f0bb426",
+   "recipe": {
+    "cda1c15a": 1,
+    "32f01c0a": 2
+   }
+  },
+  {
+   "id": "trc13_3",
+   "name": "绵羊皮马甲",
+   "nameEn": "Sheepskin Vest",
+   "group": "trc13",
+   "inventoryId": "ab9c65f4",
+   "recipe": {
+    "5763ad17": 2
+   }
+  },
+  {
+   "id": "trc13_4",
+   "name": "叉角羚皮护腿",
+   "nameEn": "Pronghorn Half Chaps",
+   "group": "trc13",
+   "inventoryId": "187c9718",
+   "recipe": {
+    "a3f67e93": 1
+   }
+  },
+  {
+   "id": "trc13_5",
+   "name": "公鹿皮骑行手套",
+   "nameEn": "Buck Riding Gloves",
+   "group": "trc13",
+   "inventoryId": "6048b751",
+   "recipe": {
+    "d61c45ae": 1
+   }
+  },
+  {
+   "id": "trc14_1",
+   "name": "河狸皮流浪者帽",
+   "nameEn": "Beaver Drifter Hat",
+   "group": "trc14",
+   "inventoryId": "ad678539",
+   "recipe": {
+    "32f01c0a": 2
+   }
+  },
+  {
+   "id": "trc14_2",
+   "name": "狼皮外套",
+   "nameEn": "Wolf Coat",
+   "group": "trc14",
+   "inventoryId": "c9887117",
+   "recipe": {
+    "6b0c8c15": 1,
+    "26f21b6b": 1
+   }
+  },
+  {
+   "id": "trc14_3",
+   "name": "比利马甲",
+   "nameEn": "Billy Vest",
+   "group": "trc14",
+   "inventoryId": "ba0d6076",
+   "recipe": {
+    "158afe6e": 2,
+    "9dbfa8ac": 1
+   }
+  },
+  {
+   "id": "trc14_4",
+   "name": "野猪公牛皮猎鸟靴",
+   "nameEn": "Boar & Bull Fowler Boots",
+   "group": "trc14",
+   "inventoryId": "4ccb2bb7",
+   "recipe": {
+    "2750b772": 1,
+    "91395440": 1
+   }
+  },
+  {
+   "id": "trc14_5",
+   "name": "冬季骑兵手套",
+   "nameEn": "Winter Cavalry Gloves",
+   "group": "trc14",
+   "inventoryId": "11ff5266",
+   "recipe": {
+    "c8f3b672": 1,
+    "78935679": 2
+   }
+  },
+  {
+   "id": "trc15_1",
+   "name": "郊狼皮赌徒帽",
+   "nameEn": "Coyote Gambler’s Hat",
+   "group": "trc15",
+   "inventoryId": "e4ca44d0",
+   "recipe": {
+    "d0a84abb": 2
+   }
+  },
+  {
+   "id": "trc15_2",
+   "name": "美洲狮皮圆角外套",
+   "nameEn": "Cougar Cutaway Coat",
+   "group": "trc15",
+   "inventoryId": "2b56da12",
+   "recipe": {
+    "95389bde": 2,
+    "278a515a": 1
+   }
+  },
+  {
+   "id": "trc15_3",
+   "name": "荒野马甲",
+   "nameEn": "Wilderness Vest",
+   "group": "trc15",
+   "inventoryId": "036f1224",
+   "recipe": {
+    "26f21b6b": 1,
+    "755f3afe": 1
+   }
+  },
+  {
+   "id": "trc15_4",
+   "name": "驼鹿皮护腿",
+   "nameEn": "Moose Half Chaps",
+   "group": "trc15",
+   "inventoryId": "dd60d28f",
+   "recipe": {
+    "f305ad79": 1
+   }
+  },
+  {
+   "id": "trc15_5",
+   "name": "獾皮步枪手套",
+   "nameEn": "Badger Rifleman Gloves",
+   "group": "trc15",
+   "inventoryId": "4668bd60",
+   "recipe": {
+    "e4636436": 1
+   }
+  },
+  {
+   "id": "trc16_1",
+   "name": "掷弹兵帽",
+   "nameEn": "Grenadier Hat",
+   "group": "trc16",
+   "inventoryId": "6d597a84",
+   "recipe": {
+    "78935679": 1,
+    "32f01c0a": 1
+   }
+  },
+  {
+   "id": "trc16_2",
+   "name": "公羊皮霰弹枪外套",
+   "nameEn": "Ram Shotgun Coat",
+   "group": "trc16",
+   "inventoryId": "739d76a1",
+   "recipe": {
+    "6b0c8c15": 2
+   }
+  },
+  {
+   "id": "trc16_3",
+   "name": "乡下马甲",
+   "nameEn": "Country Vest",
+   "group": "trc16",
+   "inventoryId": "aa95cf24",
+   "recipe": {
+    "d61c45ae": 1,
+    "32f01c0a": 1
+   }
+  },
+  {
+   "id": "trc16_4",
+   "name": "麋鹿骑行手套",
+   "nameEn": "Elk Riding Gloves",
+   "group": "trc16",
+   "inventoryId": "6f463c85",
+   "recipe": {
+    "b098cdf9": 1
+   }
+  },
+  {
+   "id": "trc17_1",
+   "name": "獾皮山帽",
+   "nameEn": "Badger Mountain Hat",
+   "group": "trc17",
+   "inventoryId": "f805d3d9",
+   "recipe": {
+    "e4636436": 1
+   }
+  },
+  {
+   "id": "trc17_2",
+   "name": "河狸皮山帽",
+   "nameEn": "Beaver Mountain Hat",
+   "group": "trc17",
+   "inventoryId": "04afd7fe",
+   "recipe": {
+    "32f01c0a": 1
+   }
+  },
+  {
+   "id": "trc17_3",
+   "name": "狐狸皮山帽",
+   "nameEn": "Fox Mountain Hat",
+   "group": "trc17",
+   "inventoryId": "c7e0b325",
+   "recipe": {
+    "1dd86958": 1
+   }
+  },
+  {
+   "id": "trc17_4",
+   "name": "臭鼬皮山帽",
+   "nameEn": "Skunk Mountain Hat",
+   "group": "trc17",
+   "inventoryId": "73adfc62",
+   "recipe": {
+    "07215cda": 1
+   }
+  },
+  {
+   "id": "trc17_5",
+   "name": "熊皮掷弹兵山帽",
+   "nameEn": "Bear Grenadier Hat",
+   "group": "trc17",
+   "inventoryId": "f1c1ebd2",
+   "recipe": {
+    "278a515a": 1
+   }
+  },
+  {
+   "id": "trc17_6",
+   "name": "松鼠皮鸭舌帽",
+   "nameEn": "Squirrel Flat Cap",
+   "group": "trc17",
+   "inventoryId": "c66c79e1",
+   "recipe": {
+    "a008f495": 6
+   }
+  },
+  {
+   "id": "trc17_7",
+   "name": "鼠皮鸭舌帽",
+   "nameEn": "Rat Flat Cap",
+   "group": "trc17",
+   "inventoryId": "7dbbf737",
+   "recipe": {
+    "efeb63ac": 10
+   }
+  },
+  {
+   "id": "trc17_8",
+   "name": "蛇皮斗牛士帽",
+   "nameEn": "Snake Bulldogger Hat",
+   "group": "trc17",
+   "inventoryId": "b39b919e",
+   "recipe": {
+    "5763ad17": 1,
+    "25357f3b": 1
+   }
+  },
+  {
+   "id": "trc17_9",
+   "name": "鬣蜥皮大山谷帽",
+   "nameEn": "Iguana Big Valley Hat",
+   "group": "trc17",
+   "inventoryId": "dee7942f",
+   "recipe": {
+    "cda1c15a": 1,
+    "63f90f27": 1
+   }
+  },
+  {
+   "id": "trc17_10",
+   "name": "吉拉毒蜥赌徒帽",
+   "nameEn": "Gila Monster Gambler’s Hat",
+   "group": "trc17",
+   "inventoryId": "21d78cd7",
+   "recipe": {
+    "b098cdf9": 1,
+    "1ba02c14": 1
+   }
+  },
+  {
+   "id": "trc17_11",
+   "name": "叉角羚皮宽檐帽",
+   "nameEn": "Pronghorn Flop Hat",
+   "group": "trc17",
+   "inventoryId": "d5905cee",
+   "recipe": {
+    "a3f67e93": 1,
+    "e3a38ef1": 4
+   }
+  },
+  {
+   "id": "trc17_12",
+   "name": "鹿皮骑兵帽",
+   "nameEn": "Deer Cavalry Hat",
+   "group": "trc17",
+   "inventoryId": "c9b12985",
+   "recipe": {
+    "c24749a2": 1,
+    "b993216d": 10
+   }
+  },
+  {
+   "id": "trc17_13",
+   "name": "野牛皮赌徒帽",
+   "nameEn": "Bison Gambler’s Hat",
+   "group": "trc17",
+   "inventoryId": "626b555c",
+   "recipe": {
+    "f1d41dec": 1,
+    "ca338dce": 4,
+    "ffe50f1f": 4
+   }
+  },
+  {
+   "id": "trc17_14",
+   "name": "鼠皮步兵哈迪帽",
+   "nameEn": "Rat Infantry Hardee Hat",
+   "group": "trc17",
+   "inventoryId": "f5861cc8",
+   "recipe": {
+    "9dbfa8ac": 1,
+    "efeb63ac": 6
+   }
+  },
+  {
+   "id": "trc17_15",
+   "name": "追踪者配饰",
+   "nameEn": "Stalker Accessory",
+   "group": "trc17",
+   "inventoryId": "a7e79553",
+   "recipe": {
+    "b60b6dd8": 2,
+    "c7efa080": 1,
+    "b993216d": 3
+   }
+  },
+  {
+   "id": "trc17_16",
+   "name": "拾荒者配饰",
+   "nameEn": "Scavenger Accessory",
+   "group": "trc17",
+   "inventoryId": "971306de",
+   "recipe": {
+    "acb037a3": 1,
+    "3c9fdae1": 1
+   }
+  },
+  {
+   "id": "trc17_17",
+   "name": "印第安配饰",
+   "nameEn": "Native Accessory",
+   "group": "trc17",
+   "inventoryId": "66da1df4",
+   "recipe": {
+    "d6cf1472": 1,
+    "2fbdcd2c": 4,
+    "ca338dce": 3
+   }
+  },
+  {
+   "id": "trc17_18",
+   "name": "朝圣配饰",
+   "nameEn": "Pilgrim Accessory",
+   "group": "trc17",
+   "inventoryId": "28a86103",
+   "recipe": {
+    "d8950135": 1,
+    "1afea7e3": 2,
+    "8beb5141": 3
+   }
+  },
+  {
+   "id": "trc17_19",
+   "name": "猎人配饰",
+   "nameEn": "Huntsman Accessory",
+   "group": "trc17",
+   "inventoryId": "795e4034",
+   "recipe": {
+    "91395440": 1,
+    "fe17fb41": 1,
+    "385631cb": 2
+   }
+  },
+  {
+   "id": "trc17_20",
+   "name": "先驱者配饰",
+   "nameEn": "Pioneer Accessory",
+   "group": "trc17",
+   "inventoryId": "7b3487c0",
+   "recipe": {
+    "d8950135": 3,
+    "31a8baa1": 3,
+    "49aa50a7": 3
+   }
+  },
+  {
+   "id": "trc17_21",
+   "name": "洛可可配饰",
+   "nameEn": "Rococo Accessory",
+   "group": "trc17",
+   "inventoryId": "ed0395be",
+   "recipe": {
+    "166c9ecc": 2,
+    "13a7442e": 2
+   }
+  },
+  {
+   "id": "trc17_22",
+   "name": "华美配饰",
+   "nameEn": "Glorious Accessory",
+   "group": "trc17",
+   "inventoryId": "bdd4d09d",
+   "recipe": {
+    "ffe50f1f": 1,
+    "511de77d": 4
+   }
+  },
+  {
+   "id": "trc17_23",
+   "name": "追捕者配饰",
+   "nameEn": "Pursuer Accessory",
+   "group": "trc17",
+   "inventoryId": "31a7a75c",
+   "recipe": {
+    "85e47b6c": 2,
+    "1e8254f3": 2
+   }
+  },
+  {
+   "id": "trc17_24",
+   "name": "绚丽配饰",
+   "nameEn": "Majestic Accessory",
+   "group": "trc17",
+   "inventoryId": "9c77e68d",
+   "recipe": {
+    "57266169": 4,
+    "511de77d": 2,
+    "51f09978": 2
+   }
+  },
+  {
+   "id": "trc17_25",
+   "name": "家园配饰",
+   "nameEn": "Homestead Accessory",
+   "group": "trc17",
+   "inventoryId": "c3a3d2b5",
+   "recipe": {
+    "49aa50a7": 1,
+    "6debec73": 2
+   }
+  },
+  {
+   "id": "trc17_26",
+   "name": "睿智配饰",
+   "nameEn": "Judicious Accessory",
+   "group": "trc17",
+   "inventoryId": "986e0f1b",
+   "recipe": {
+    "d6cf1472": 1,
+    "c05f8e61": 1
+   }
+  },
+  {
+   "id": "trc17_27",
+   "name": "破旧游牧马甲",
+   "nameEn": "Rugged Wrangler Vest",
+   "group": "trc17",
+   "inventoryId": "c473970e",
+   "recipe": {
+    "be4ca786": 1
+   }
+  },
+  {
+   "id": "trc17_28",
+   "name": "内陆马甲",
+   "nameEn": "Hinterland Vest",
+   "group": "trc17",
+   "inventoryId": "04e8fadb",
+   "recipe": {
+    "6b0c8c15": 1
+   }
+  },
+  {
+   "id": "trc17_29",
+   "name": "简朴马甲",
+   "nameEn": "Rustic Vest",
+   "group": "trc17",
+   "inventoryId": "64dcf194",
+   "recipe": {
+    "95389bde": 1
+   }
+  },
+  {
+   "id": "trc17_30",
+   "name": "熊皮蝙蝠翼套裤",
+   "nameEn": "Bear Batwing Chaps",
+   "group": "trc17",
+   "inventoryId": "35fdbd3a",
+   "recipe": {
+    "4d0ca201": 1
+   }
+  },
+  {
+   "id": "trc17_31",
+   "name": "阉牛皮流苏霰弹枪套裤",
+   "nameEn": "Ox-Fringed Shotgun Chaps",
+   "group": "trc17",
+   "inventoryId": "5812069d",
+   "recipe": {
+    "2750b772": 1
+   }
+  },
+  {
+   "id": "trc17_32",
+   "name": "麋鹿皮流苏霰弹枪套裤",
+   "nameEn": "Elk-Fringed Shotgun Chaps",
+   "group": "trc17",
+   "inventoryId": "2f1feb04",
+   "recipe": {
+    "b098cdf9": 1
+   }
+  },
+  {
+   "id": "trc17_33",
+   "name": "驼鹿皮蝙蝠翼套裤",
+   "nameEn": "Moose Batwing Chaps",
+   "group": "trc17",
+   "inventoryId": "ca4316dd",
+   "recipe": {
+    "f305ad79": 1
+   }
+  },
+  {
+   "id": "trc17_34",
+   "name": "蝙蝠翼套裤",
+   "nameEn": "Batwing Chaps",
+   "group": "trc17",
+   "inventoryId": "279dd42e",
+   "recipe": {
+    "c24749a2": 1
+   }
+  },
+  {
+   "id": "trc17_35",
+   "name": "熊皮流苏霰弹枪套裤",
+   "nameEn": "Bear-Fringed Shotgun Chaps",
+   "group": "trc17",
+   "inventoryId": "bba13afc",
+   "recipe": {
+    "278a515a": 1
+   }
+  },
+  {
+   "id": "trc17_36",
+   "name": "绵羊皮蝙蝠翼套裤",
+   "nameEn": "Sheep Batwing Chaps",
+   "group": "trc17",
+   "inventoryId": "24b41aa7",
+   "recipe": {
+    "5763ad17": 2
+   }
+  },
+  {
+   "id": "trc17_37",
+   "name": "麝鼠皮护腿",
+   "nameEn": "Muskrat Half Chaps",
+   "group": "trc17",
+   "inventoryId": "1c5c7cc2",
+   "recipe": {
+    "78935679": 2
+   }
+  },
+  {
+   "id": "trc17_38",
+   "name": "鹿皮护腿",
+   "nameEn": "Deer Pelt Half Chaps",
+   "group": "trc17",
+   "inventoryId": "bdcfaf4f",
+   "recipe": {
+    "c24749a2": 1
+   }
+  },
+  {
+   "id": "trc17_39",
+   "name": "西猯皮莫卡辛鞋",
+   "nameEn": "Javelina Moccasins",
+   "group": "trc17",
+   "inventoryId": "741c2cf4",
+   "recipe": {
+    "7508ca92": 2
+   }
+  },
+  {
+   "id": "trc17_40",
+   "name": "臭鼬皮捕兽人靴",
+   "nameEn": "Skunk Trapper Boots",
+   "group": "trc17",
+   "inventoryId": "8af24615",
+   "recipe": {
+    "07215cda": 2
+   }
+  },
+  {
+   "id": "trc17_41",
+   "name": "莫卡辛鞋",
+   "nameEn": "Moccasins",
+   "group": "trc17",
+   "inventoryId": "da1c7adc",
+   "recipe": {
+    "d61c45ae": 1
+   }
+  }
+ ],
+ "materials": {
+  "e15570b1": {
+   "name": "传说熊皮",
+   "animal": "传说熊",
+   "nameEn": "Legendary Bear Pelt",
+   "animalEn": "Legendary Bear",
+   "legendary": true,
+   "feather": false
+  },
+  "f1d41dec": {
+   "name": "完美的野牛皮",
+   "animal": "野牛",
+   "nameEn": "Perfect Bison Pelt",
+   "animalEn": "Bison",
+   "legendary": false,
+   "feather": false
+  },
+  "fcd328d3": {
+   "name": "完美的公牛皮",
+   "animal": "公牛",
+   "nameEn": "Perfect Bull Hide",
+   "animalEn": "Bull",
+   "legendary": false,
+   "feather": false
+  },
+  "91395440": {
+   "name": "完美的野猪皮",
+   "animal": "野猪",
+   "nameEn": "Perfect Boar Pelt",
+   "animalEn": "Boar",
+   "legendary": false,
+   "feather": false
+  },
+  "c8f3b672": {
+   "name": "完美的兔皮",
+   "animal": "兔",
+   "nameEn": "Perfect Rabbit Pelt",
+   "animalEn": "Rabbit",
+   "legendary": false,
+   "feather": false
+  },
+  "edc3437d": {
+   "name": "完美的浣熊皮",
+   "animal": "浣熊",
+   "nameEn": "Perfect Raccoon Pelt",
+   "animalEn": "Raccoon",
+   "legendary": false,
+   "feather": false
+  },
+  "32f01c0a": {
+   "name": "完美的河狸皮",
+   "animal": "河狸",
+   "nameEn": "Perfect Beaver Pelt",
+   "animalEn": "Beaver",
+   "legendary": false,
+   "feather": false
+  },
+  "fe17fb41": {
+   "name": "鹰羽毛",
+   "animal": "鹰",
+   "nameEn": "Hawk Feather",
+   "animalEn": "Hawk",
+   "legendary": false,
+   "feather": true
+  },
+  "cb06e38d": {
+   "name": "传说公鹿皮",
+   "animal": "传说公鹿",
+   "nameEn": "Legendary Buck Pelt",
+   "animalEn": "Legendary Buck",
+   "legendary": true,
+   "feather": false
+  },
+  "6b0c8c15": {
+   "name": "完美的公羊皮",
+   "animal": "公羊",
+   "nameEn": "Perfect Ram Hide",
+   "animalEn": "Ram",
+   "legendary": false,
+   "feather": false
+  },
+  "b098cdf9": {
+   "name": "完美的麋鹿皮",
+   "animal": "麋鹿",
+   "nameEn": "Perfect Elk Pelt",
+   "animalEn": "Elk",
+   "legendary": false,
+   "feather": false
+  },
+  "61e654ef": {
+   "name": "传说狐皮",
+   "animal": "传说狐",
+   "nameEn": "Legendary Fox Pelt",
+   "animalEn": "Legendary Fox",
+   "legendary": true,
+   "feather": false
+  },
+  "f70c1de0": {
+   "name": "传说河狸皮",
+   "animal": "传说河狸",
+   "nameEn": "Legendary Beaver Pelt",
+   "animalEn": "Legendary Beaver",
+   "legendary": true,
+   "feather": false
+  },
+  "7db8e633": {
+   "name": "传说野猪皮",
+   "animal": "传说野猪",
+   "nameEn": "Legendary Boar Pelt",
+   "animalEn": "Legendary Boar",
+   "legendary": true,
+   "feather": false
+  },
+  "13a7442e": {
+   "name": "北美红雀羽毛",
+   "animal": "北美红雀",
+   "nameEn": "Cardinal Feather",
+   "animalEn": "Cardinal",
+   "legendary": false,
+   "feather": true
+  },
+  "c5206b67": {
+   "name": "传说塔坦卡野牛皮",
+   "animal": "传说塔坦卡野牛",
+   "nameEn": "Legendary Tatanka Bison Pelt",
+   "animalEn": "Legendary Tatanka Bison",
+   "legendary": true,
+   "feather": false
+  },
+  "5b21b527": {
+   "name": "传说美洲狮皮",
+   "animal": "传说美洲狮",
+   "nameEn": "Legendary Cougar Pelt",
+   "animalEn": "Legendary Cougar",
+   "legendary": true,
+   "feather": false
+  },
+  "d8950135": {
+   "name": "火鸡羽毛",
+   "animal": "火鸡",
+   "nameEn": "Turkey Feather",
+   "animalEn": "Turkey",
+   "legendary": false,
+   "feather": true
+  },
+  "20ea9d25": {
+   "name": "传说狼皮",
+   "animal": "传说狼",
+   "nameEn": "Legendary Wolf Pelt",
+   "animalEn": "Legendary Wolf",
+   "legendary": true,
+   "feather": false
+  },
+  "9dbfa8ac": {
+   "name": "完美的山羊皮",
+   "animal": "山羊",
+   "nameEn": "Perfect Goat Hide",
+   "animalEn": "Goat",
+   "legendary": false,
+   "feather": false
+  },
+  "a5869ebc": {
+   "name": "传说郊狼皮",
+   "animal": "传说郊狼",
+   "nameEn": "Legendary Coyote Pelt",
+   "animalEn": "Legendary Coyote",
+   "legendary": true,
+   "feather": false
+  },
+  "85e47b6c": {
+   "name": "雕羽毛",
+   "animal": "雕",
+   "nameEn": "Eagle Feather",
+   "animalEn": "Eagle",
+   "legendary": false,
+   "feather": true
+  },
+  "f9db919d": {
+   "name": "传说叉角羚皮",
+   "animal": "传说叉角羚",
+   "nameEn": "Legendary Pronghorn Hide",
+   "animalEn": "Legendary Pronghorn",
+   "legendary": true,
+   "feather": false
+  },
+  "f305ad79": {
+   "name": "完美的驼鹿皮",
+   "animal": "驼鹿",
+   "nameEn": "Perfect Moose Pelt",
+   "animalEn": "Moose",
+   "legendary": false,
+   "feather": false
+  },
+  "1dd86958": {
+   "name": "完美的狐狸皮",
+   "animal": "狐狸",
+   "nameEn": "Perfect Fox Pelt",
+   "animalEn": "Fox",
+   "legendary": false,
+   "feather": false
+  },
+  "cda1c15a": {
+   "name": "完美的母牛皮",
+   "animal": "母牛",
+   "nameEn": "Perfect Cow Hide",
+   "animalEn": "Cow",
+   "legendary": false,
+   "feather": false
+  },
+  "78935679": {
+   "name": "完美的麝鼠皮",
+   "animal": "麝鼠",
+   "nameEn": "Perfect Muskrat Pelt",
+   "animalEn": "Muskrat",
+   "legendary": false,
+   "feather": false
+  },
+  "e57b776f": {
+   "name": "传说短吻鳄皮",
+   "animal": "传说短吻鳄",
+   "nameEn": "Legendary Alligator Skin",
+   "animalEn": "Legendary Alligator",
+   "legendary": true,
+   "feather": false
+  },
+  "25357f3b": {
+   "name": "完美的蛇皮",
+   "animal": "蛇",
+   "nameEn": "Perfect Snake Skin",
+   "animalEn": "Snake",
+   "legendary": false,
+   "feather": false
+  },
+  "2736d9de": {
+   "name": "传说山狮皮",
+   "animal": "传说山狮",
+   "nameEn": "Legendary Panther Pelt",
+   "animalEn": "Legendary Panther",
+   "legendary": true,
+   "feather": false
+  },
+  "1ba02c14": {
+   "name": "完美的吉拉毒蜥皮",
+   "animal": "吉拉毒蜥",
+   "nameEn": "Perfect Gila Monster Skin",
+   "animalEn": "Gila Monster",
+   "legendary": false,
+   "feather": false
+  },
+  "d4319786": {
+   "name": "传说公羊皮",
+   "animal": "传说公羊",
+   "nameEn": "Legendary Ram Hide",
+   "animalEn": "Legendary Ram",
+   "legendary": true,
+   "feather": false
+  },
+  "d705c729": {
+   "name": "传说驼鹿皮",
+   "animal": "传说驼鹿",
+   "nameEn": "Legendary Moose Pelt",
+   "animalEn": "Legendary Moose",
+   "legendary": true,
+   "feather": false
+  },
+  "26f21b6b": {
+   "name": "完美的狼皮",
+   "animal": "狼",
+   "nameEn": "Perfect Wolf Pelt",
+   "animalEn": "Wolf",
+   "legendary": false,
+   "feather": false
+  },
+  "78945008": {
+   "name": "传说白色野牛皮",
+   "animal": "传说白色野牛",
+   "nameEn": "Legendary White Bison Pelt",
+   "animalEn": "Legendary White Bison",
+   "legendary": true,
+   "feather": false
+  },
+  "0dac0e73": {
+   "name": "传说麋鹿皮",
+   "animal": "传说麋鹿",
+   "nameEn": "Legendary Elk Pelt",
+   "animalEn": "Legendary Elk",
+   "legendary": true,
+   "feather": false
+  },
+  "5763ad17": {
+   "name": "完美的绵羊皮",
+   "animal": "绵羊",
+   "nameEn": "Perfect Sheep Hide",
+   "animalEn": "Sheep",
+   "legendary": false,
+   "feather": false
+  },
+  "a3f67e93": {
+   "name": "完美的叉角羚皮",
+   "animal": "叉角羚",
+   "nameEn": "Perfect Pronghorn Hide",
+   "animalEn": "Pronghorn",
+   "legendary": false,
+   "feather": false
+  },
+  "7508ca92": {
+   "name": "完美的西猯皮",
+   "animal": "西猯",
+   "nameEn": "Perfect Collared Peccary Pelt",
+   "animalEn": "Collared Peccary",
+   "legendary": false,
+   "feather": false
+  },
+  "63f90f27": {
+   "name": "完美的鬣蜥皮",
+   "animal": "鬣蜥",
+   "nameEn": "Perfect Iguana Skin",
+   "animalEn": "Iguana",
+   "legendary": false,
+   "feather": false
+  },
+  "755f3afe": {
+   "name": "完美的山狮皮",
+   "animal": "山狮",
+   "nameEn": "Perfect Panther Pelt",
+   "animalEn": "Panther",
+   "legendary": false,
+   "feather": false
+  },
+  "d61c45ae": {
+   "name": "完美的公鹿皮",
+   "animal": "公鹿",
+   "nameEn": "Perfect Buck Pelt",
+   "animalEn": "Buck",
+   "legendary": false,
+   "feather": false
+  },
+  "2750b772": {
+   "name": "完美的阉牛皮",
+   "animal": "阉牛",
+   "nameEn": "Perfect Ox Hide",
+   "animalEn": "Ox",
+   "legendary": false,
+   "feather": false
+  },
+  "d0a84abb": {
+   "name": "完美的郊狼皮",
+   "animal": "郊狼",
+   "nameEn": "Perfect Coyote Pelt",
+   "animalEn": "Coyote",
+   "legendary": false,
+   "feather": false
+  },
+  "c24749a2": {
+   "name": "完美的鹿皮",
+   "animal": "鹿",
+   "nameEn": "Perfect Deer Pelt",
+   "animalEn": "Deer",
+   "legendary": false,
+   "feather": false
+  },
+  "be4ca786": {
+   "name": "完美的猪皮",
+   "animal": "猪",
+   "nameEn": "Perfect Pig Hide",
+   "animalEn": "Pig",
+   "legendary": false,
+   "feather": false
+  },
+  "158afe6e": {
+   "name": "完美的犰狳皮",
+   "animal": "犰狳",
+   "nameEn": "Perfect Armadillo Skin",
+   "animalEn": "Armadillo",
+   "legendary": false,
+   "feather": false
+  },
+  "95389bde": {
+   "name": "完美的美洲狮皮",
+   "animal": "美洲狮",
+   "nameEn": "Perfect Cougar Pelt",
+   "animalEn": "Cougar",
+   "legendary": false,
+   "feather": false
+  },
+  "278a515a": {
+   "name": "完美的黑熊皮",
+   "animal": "黑熊",
+   "nameEn": "Perfect Black Bear Pelt",
+   "animalEn": "Black Bear",
+   "legendary": false,
+   "feather": false
+  },
+  "e4636436": {
+   "name": "完美的獾皮",
+   "animal": "獾",
+   "nameEn": "Perfect Badger Pelt",
+   "animalEn": "Badger",
+   "legendary": false,
+   "feather": false
+  },
+  "07215cda": {
+   "name": "完美的臭鼬皮",
+   "animal": "臭鼬",
+   "nameEn": "Perfect Skunk Pelt",
+   "animalEn": "Skunk",
+   "legendary": false,
+   "feather": false
+  },
+  "a008f495": {
+   "name": "完美的松鼠皮",
+   "animal": "松鼠",
+   "nameEn": "Perfect Squirrel Pelt",
+   "animalEn": "Squirrel",
+   "legendary": false,
+   "feather": false
+  },
+  "efeb63ac": {
+   "name": "完美的老鼠皮",
+   "animal": "老鼠",
+   "nameEn": "Perfect Rat Pelt",
+   "animalEn": "Rat",
+   "legendary": false,
+   "feather": false
+  },
+  "e3a38ef1": {
+   "name": "完美的负鼠皮",
+   "animal": "负鼠",
+   "nameEn": "Perfect Opossum Pelt",
+   "animalEn": "Opossum",
+   "legendary": false,
+   "feather": false
+  },
+  "b993216d": {
+   "name": "渡鸦羽毛",
+   "animal": "渡鸦",
+   "nameEn": "Raven Feather",
+   "animalEn": "Raven",
+   "legendary": false,
+   "feather": true
+  },
+  "ca338dce": {
+   "name": "知更鸟羽毛",
+   "animal": "知更鸟",
+   "nameEn": "Robin Feather",
+   "animalEn": "Robin",
+   "legendary": false,
+   "feather": true
+  },
+  "ffe50f1f": {
+   "name": "黄鹂羽毛",
+   "animal": "黄鹂",
+   "nameEn": "Oriole Feather",
+   "animalEn": "Oriole",
+   "legendary": false,
+   "feather": true
+  },
+  "b60b6dd8": {
+   "name": "潜鸟羽毛",
+   "animal": "潜鸟",
+   "nameEn": "Loon Feather",
+   "animalEn": "Loon",
+   "legendary": false,
+   "feather": true
+  },
+  "c7efa080": {
+   "name": "神鹫羽毛",
+   "animal": "神鹫",
+   "nameEn": "Condor Feather",
+   "animalEn": "Condor",
+   "legendary": false,
+   "feather": true
+  },
+  "acb037a3": {
+   "name": "秃鹫羽毛",
+   "animal": "秃鹫",
+   "nameEn": "Vulture Feather",
+   "animalEn": "Vulture",
+   "legendary": false,
+   "feather": true
+  },
+  "3c9fdae1": {
+   "name": "海鸥羽毛",
+   "animal": "海鸥",
+   "nameEn": "Seagull Feather",
+   "animalEn": "Seagull",
+   "legendary": false,
+   "feather": true
+  },
+  "d6cf1472": {
+   "name": "雉鸡羽毛",
+   "animal": "雉鸡",
+   "nameEn": "Pheasant Feather",
+   "animalEn": "Pheasant",
+   "legendary": false,
+   "feather": true
+  },
+  "2fbdcd2c": {
+   "name": "麻雀羽毛",
+   "animal": "麻雀",
+   "nameEn": "Sparrow Feather",
+   "animalEn": "Sparrow",
+   "legendary": false,
+   "feather": true
+  },
+  "1afea7e3": {
+   "name": "雪松太平鸟羽毛",
+   "animal": "雪松太平鸟",
+   "nameEn": "Cedar Waxwing Feather",
+   "animalEn": "Cedar Waxwing",
+   "legendary": false,
+   "feather": true
+  },
+  "8beb5141": {
+   "name": "蓝松鸦羽毛",
+   "animal": "蓝松鸦",
+   "nameEn": "Blue Jay Feather",
+   "animalEn": "Blue Jay",
+   "legendary": false,
+   "feather": true
+  },
+  "385631cb": {
+   "name": "鹌鹑羽毛",
+   "animal": "鹌鹑",
+   "nameEn": "Quail Feather",
+   "animalEn": "Quail",
+   "legendary": false,
+   "feather": true
+  },
+  "31a8baa1": {
+   "name": "鸭羽毛",
+   "animal": "鸭",
+   "nameEn": "Duck Feather",
+   "animalEn": "Duck",
+   "legendary": false,
+   "feather": true
+  },
+  "49aa50a7": {
+   "name": "鸡羽毛",
+   "animal": "鸡",
+   "nameEn": "Chicken Feather",
+   "animalEn": "Chicken",
+   "legendary": false,
+   "feather": true
+  },
+  "166c9ecc": {
+   "name": "乌鸦羽毛",
+   "animal": "乌鸦",
+   "nameEn": "Crow Feather",
+   "animalEn": "Crow",
+   "legendary": false,
+   "feather": true
+  },
+  "511de77d": {
+   "name": "啄木鸟羽毛",
+   "animal": "啄木鸟",
+   "nameEn": "Woodpecker Feather",
+   "animalEn": "Woodpecker",
+   "legendary": false,
+   "feather": true
+  },
+  "1e8254f3": {
+   "name": "鸽子羽毛",
+   "animal": "鸽子",
+   "nameEn": "Pigeon Feather",
+   "animalEn": "Pigeon",
+   "legendary": false,
+   "feather": true
+  },
+  "57266169": {
+   "name": "公鸡羽毛",
+   "animal": "公鸡",
+   "nameEn": "Rooster Feather",
+   "animalEn": "Rooster",
+   "legendary": false,
+   "feather": true
+  },
+  "51f09978": {
+   "name": "鸣鸟羽毛",
+   "animal": "鸣鸟",
+   "nameEn": "Songbird Feather",
+   "animalEn": "Songbird",
+   "legendary": false,
+   "feather": true
+  },
+  "6debec73": {
+   "name": "大雁羽毛",
+   "animal": "大雁",
+   "nameEn": "Goose Feather",
+   "animalEn": "Goose",
+   "legendary": false,
+   "feather": true
+  },
+  "c05f8e61": {
+   "name": "猫头鹰羽毛",
+   "animal": "猫头鹰",
+   "nameEn": "Owl Feather",
+   "animalEn": "Owl",
+   "legendary": false,
+   "feather": true
+  },
+  "4d0ca201": {
+   "name": "完美的熊皮",
+   "animal": "熊",
+   "nameEn": "Perfect Bear Pelt",
+   "animalEn": "Bear",
+   "legendary": false,
+   "feather": false
+  }
+ },
+ "sources": {
+  "recipes": "https://github.com/LeonWu12345/rdr2-checklist",
+  "reference": "116 件服饰均对照本地修改版参考目录及 Schwoby 的故事模式攻略，材料种类与用量一致。西猯皮在两份英文资料中分别称为 Collared Peccary Pelt 和 Collared Peccary Pig Pelt。",
+  "guideSets": "https://rdr2.schwobygames.com/trapperGarmentSets.html",
+  "guidePieces": "https://rdr2.schwobygames.com/trapperClothing.html",
+  "huntRecord": "https://github.com/Halen84/RDR3-Decompiled-Scripts/blob/master/1491.50/hunting_zone_bear_legendary.c#L428-L433",
+  "inventory": "https://github.com/Halen84/RDR3-Decompiled-Scripts/blob/master/1491.50/shop_tailor.c#L83466-L83482",
+  "legendary": "https://github.com/Halen84/RDR3-Decompiled-Scripts/blob/master/1491.50/shop_tailor.c#L86046-L86072"
+ }
+}

@@ -1,0 +1,14138 @@
+{
+ "tc1": {
+  "name": [
+   "完成107个主线任务",
+   "107 main story missions"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc2": {
+  "name": [
+   "完成10个陌生人任务",
+   "10 stranger missions"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "th_bounty5": {
+  "name": [
+   "完成5个悬赏",
+   "Complete 5 bounties"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc3": {
+  "name": [
+   "触发25次随机事件",
+   "25 chance encounters"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc4": {
+  "name": [
+   "参与1次帮派伏击",
+   "1 gang ambush"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc5": {
+  "name": [
+   "清剿6个帮派老巢",
+   "6 gang hideouts"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc5_six_point": {
+  "name": [
+   "六点小屋",
+   "Six Point Cabin"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc5_shady_belle": {
+  "name": [
+   "谢迪贝莱",
+   "Shady Belle"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc5_beaver_hollow": {
+  "name": [
+   "河狸洞窟",
+   "Beaver Hollow"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc5_hanging_dog": {
+  "name": [
+   "吊狗牧场",
+   "Hanging Dog Ranch"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc5_thieves_landing": {
+  "name": [
+   "盗贼领地",
+   "Thieves Landing"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc5_fort_mercer": {
+  "name": [
+   "默瑟堡",
+   "Fort Mercer"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "清剿6个帮派老巢",
+    "6 gang hideouts"
+   ],
+   [
+    "6个帮派老巢",
+    "6 gang hideouts"
+   ]
+  ]
+ },
+ "tc6": {
+  "name": [
+   "洗一次澡",
+   "Have a bath"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc7": {
+  "name": [
+   "观看一次演出",
+   "Watch one show"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc30": {
+  "name": [
+   "造访一次圣丹尼斯剧院",
+   "Visit the theater in Saint Denis"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc31": {
+  "name": [
+   "找到并与5名特殊路人互动",
+   "Find and interact with 5 special characters"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc8": {
+  "name": [
+   "玩一局21点",
+   "Play blackjack"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc9": {
+  "name": [
+   "玩一局多米诺",
+   "Play dominoes"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc10": {
+  "name": [
+   "玩一局五指刀",
+   "Play five finger fillet"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc11": {
+  "name": [
+   "玩一局扑克",
+   "Play poker"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc12": {
+  "name": [
+   "到访至少1个兴趣点",
+   "At least 1 point of interest"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc13": {
+  "name": [
+   "找到地图上的每一座坟墓",
+   "Visit every grave"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc13_jenny": {
+  "name": [
+   "珍妮·柯克",
+   "Jenny Kirk"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_davey": {
+  "name": [
+   "戴维·卡兰德",
+   "Davey Callander"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_eagle_flies": {
+  "name": [
+   "飞鹰",
+   "Eagle Flies"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_arthur": {
+  "name": [
+   "亚瑟·摩根",
+   "Arthur Morgan"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_susan": {
+  "name": [
+   "苏珊·格里姆肖",
+   "Susan Grimshaw"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_hosea": {
+  "name": [
+   "何西阿·马修斯",
+   "Hosea Matthews"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_lenny": {
+  "name": [
+   "蓝尼·萨默斯",
+   "Lenny Summers"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_kieran": {
+  "name": [
+   "基兰·达菲",
+   "Kieran Duffy"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc13_sean": {
+  "name": [
+   "西恩·麦奎尔",
+   "Sean MacGuire"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "找到地图上的每一座坟墓",
+    "Visit every grave"
+   ],
+   [
+    "需要祭拜的坟墓",
+    "Graves to pay respects at"
+   ]
+  ]
+ },
+ "tc14": {
+  "name": [
+   "挖出1处埋藏的宝藏",
+   "One buried treasure"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "th_cc1": {
+  "name": [
+   "集齐至少1套香烟卡",
+   "At least 1 set of cigarette cards"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "a2": {
+  "name": [
+   "完成《渔夫的收获》",
+   "A Fisher of Fish"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 渔夫的收获",
+   "Stranger Missions · A Fisher of Fish"
+  ]
+ },
+ "tc15": {
+  "name": [
+   "完成《信心的考验》",
+   "A Test of Faith"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 信心的考验",
+   "Stranger Missions · A Test of Faith"
+  ]
+ },
+ "a4": {
+  "name": [
+   "完成《公爵夫人与其他动物》",
+   "Duchesses and Other Animals"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 公爵夫人与其他动物",
+   "Stranger Missions · Duchesses and Other Animals"
+  ]
+ },
+ "tc16": {
+  "name": [
+   "完成《一个更好的世界,一个新朋友》",
+   "A Better World, A New Friend"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 一个更好的世界，一个新朋友",
+   "Stranger Missions · A Better World, A New Friend"
+  ]
+ },
+ "tc17": {
+  "name": [
+   "完成《地质学入门》",
+   "Geology for Beginners"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 地质学入门",
+   "Stranger Missions · Geology for Beginners"
+  ]
+ },
+ "gc_rc": {
+  "name": [
+   "找齐全部10块石雕",
+   "Find 10 rock carvings"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "gc_dc": {
+  "name": [
+   "找到全部20个捕梦网",
+   "Find all 20 dreamcatchers"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc18": {
+  "name": [
+   "获得10件装备收藏品",
+   "Get 10 equipment items"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc19": {
+  "name": [
+   "研究50种动物(图鉴)",
+   "Study 50 animals"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "th_la5": {
+  "name": [
+   "猎杀5只传说动物",
+   "Hunt 5 legendary animals"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc20": {
+  "name": [
+   "钓到10种不同的鱼",
+   "Fish 10 different types of fish"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc21": {
+  "name": [
+   "发现6个帮派",
+   "Discover 6 gangs"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc22": {
+  "name": [
+   "发现20种植物",
+   "Discover 20 plants"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc23": {
+  "name": [
+   "发现10个马匹品种",
+   "Discover 10 horse breeds"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc24": {
+  "name": [
+   "与自己的马达到最高羁绊",
+   "Max bond with your horse"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc25": {
+  "name": [
+   "获得48种不同武器",
+   "Obtain 48 different weapons"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc26": {
+  "name": [
+   "每个类别至少制作1个配方",
+   "Craft 1 recipe from each category"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc26_cooking": {
+  "name": [
+   "烹饪配方",
+   "Cooking recipe"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc26_tonic": {
+  "name": [
+   "补剂",
+   "Tonic"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc26_ammunition": {
+  "name": [
+   "弹药",
+   "Ammunition"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc26_hunting": {
+  "name": [
+   "狩猎用品",
+   "Hunting item"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc26_horse_care": {
+  "name": [
+   "马匹护理用品",
+   "Horse care item"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc26_weapon": {
+  "name": [
+   "武器",
+   "Weapon"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "每个类别至少制作1个配方",
+    "Craft 1 recipe from each category"
+   ],
+   [
+    "每类至少制作1项",
+    "Craft at least 1 item in each category"
+   ]
+  ]
+ },
+ "tc27": {
+  "name": [
+   "点满全部核心属性",
+   "Max all your stats"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc28": {
+  "name": [
+   "找到5处棚屋",
+   "Find 5 shacks"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc29": {
+  "name": [
+   "完成每一种类型的抢劫",
+   "Perform every type of robbery"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "tc29_coach": {
+  "name": [
+   "马车抢劫",
+   "Coach robbery"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "完成每一种类型的抢劫",
+    "Perform every type of robbery"
+   ],
+   [
+    "每种类型各完成1次",
+    "Complete each type once"
+   ]
+  ]
+ },
+ "tc29_home": {
+  "name": [
+   "民宅抢劫",
+   "Home robbery"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "完成每一种类型的抢劫",
+    "Perform every type of robbery"
+   ],
+   [
+    "每种类型各完成1次",
+    "Complete each type once"
+   ]
+  ]
+ },
+ "tc29_shop": {
+  "name": [
+   "商店抢劫",
+   "Shop robbery"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "完成每一种类型的抢劫",
+    "Perform every type of robbery"
+   ],
+   [
+    "每种类型各完成1次",
+    "Complete each type once"
+   ]
+  ]
+ },
+ "tc29_train": {
+  "name": [
+   "火车抢劫",
+   "Train robbery"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ],
+   [
+    "完成每一种类型的抢劫",
+    "Perform every type of robbery"
+   ],
+   [
+    "每种类型各完成1次",
+    "Complete each type once"
+   ]
+  ]
+ },
+ "gc_ch": {
+  "name": [
+   "完成全部九大挑战",
+   "Complete every challenge"
+  ],
+  "trail": [
+   [
+    "总完成度",
+    "Total Completion"
+   ]
+  ]
+ },
+ "a1": {
+  "name": [
+   "历史的罪孽",
+   "The Iniquities of History"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "du1_little_egret": {
+  "name": [
+   "小白鹭羽毛 ×5",
+   "Little Egret Plume ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 1",
+    "Exotic Request 1"
+   ]
+  ]
+ },
+ "du1_reddish_egret": {
+  "name": [
+   "棕颈鹭羽毛 ×5",
+   "Reddish Egret Plume ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 1",
+    "Exotic Request 1"
+   ]
+  ]
+ },
+ "du1_snowy_egret": {
+  "name": [
+   "雪鹭羽毛 ×5",
+   "Snowy Egret Plume ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 1",
+    "Exotic Request 1"
+   ]
+  ]
+ },
+ "du1_lady_night": {
+  "name": [
+   "夜女兰 ×15",
+   "Lady of the Night Orchid ×15"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 1",
+    "Exotic Request 1"
+   ]
+  ]
+ },
+ "du2_heron": {
+  "name": [
+   "鹭羽毛 ×20",
+   "Heron Plume ×20"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 2",
+    "Exotic Request 2"
+   ]
+  ]
+ },
+ "du2_lady_slipper": {
+  "name": [
+   "仙履兰 ×7",
+   "Lady Slipper Orchid ×7"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 2",
+    "Exotic Request 2"
+   ]
+  ]
+ },
+ "du2_moccasin": {
+  "name": [
+   "杓兰 ×10",
+   "Moccasin Flower Orchid ×10"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 2",
+    "Exotic Request 2"
+   ]
+  ]
+ },
+ "du3_gator_eggs": {
+  "name": [
+   "鳄鱼蛋 ×25",
+   "Alligator Eggs ×25"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 3",
+    "Exotic Request 3"
+   ]
+  ]
+ },
+ "du3_acuna": {
+  "name": [
+   "阿库那星兰 ×3",
+   "Acuna’s Star Orchid ×3"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 3",
+    "Exotic Request 3"
+   ]
+  ]
+ },
+ "du3_cigar": {
+  "name": [
+   "雪茄兰 ×7",
+   "Cigar Orchid ×7"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 3",
+    "Exotic Request 3"
+   ]
+  ]
+ },
+ "du3_ghost": {
+  "name": [
+   "幽灵兰 ×5",
+   "Ghost Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 3",
+    "Exotic Request 3"
+   ]
+  ]
+ },
+ "du4_spoonbill": {
+  "name": [
+   "琵鹭羽毛 ×30",
+   "Spoonbill Plume ×30"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 4",
+    "Exotic Request 4"
+   ]
+  ]
+ },
+ "du4_night_scented": {
+  "name": [
+   "夜香兰 ×5",
+   "Night Scented Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 4",
+    "Exotic Request 4"
+   ]
+  ]
+ },
+ "du4_rat_tail": {
+  "name": [
+   "鼠尾兰 ×10",
+   "Rat Tail Orchid ×10"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 4",
+    "Exotic Request 4"
+   ]
+  ]
+ },
+ "du4_spider": {
+  "name": [
+   "蜘蛛兰 ×5",
+   "Spider Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 4",
+    "Exotic Request 4"
+   ]
+  ]
+ },
+ "du5_clamshell": {
+  "name": [
+   "章鱼兰 ×5",
+   "Clamshell Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 5",
+    "Exotic Request 5"
+   ]
+  ]
+ },
+ "du5_dragons_mouth": {
+  "name": [
+   "龙嘴兰 ×5",
+   "Dragon’s Mouth Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 5",
+    "Exotic Request 5"
+   ]
+  ]
+ },
+ "du5_queen": {
+  "name": [
+   "皇后兰 ×5",
+   "Queen’s Orchid ×5"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 5",
+    "Exotic Request 5"
+   ]
+  ]
+ },
+ "du5_sparrows_egg": {
+  "name": [
+   "雀子兰 ×10",
+   "Sparrow’s Egg Orchid ×10"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "公爵夫人与其他动物",
+    "Duchesses and Other Animals"
+   ],
+   [
+    "异宝请求 5",
+    "Exotic Request 5"
+   ]
+  ]
+ },
+ "a5": {
+  "name": [
+   "艺术家之道",
+   "The Artist’s Way"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a30": {
+  "name": [
+   "粉墨登场",
+   "The Smell of the Grease Paint"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a31": {
+  "name": [
+   "业余爱好者的世外桃源",
+   "Arcadia for Amateurs"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a32": {
+  "name": [
+   "募捐者",
+   "Fundraiser"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a33": {
+  "name": [
+   "美国梦",
+   "American Dreams"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a34": {
+  "name": [
+   "一个美好的夜晚",
+   "A Fine Night for It"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a35": {
+  "name": [
+   "他当然是英国人",
+   "He’s British, of Course"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a36": {
+  "name": [
+   "好心没好报",
+   "No Good Deed"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a37": {
+  "name": [
+   "噢，兄弟",
+   "Oh, Brother"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a38": {
+  "name": [
+   "聪明的天才男孩",
+   "A Bright Bouncing Boy"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a39": {
+  "name": [
+   "知识的仁慈",
+   "The Mercies of Knowledge"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a40": {
+  "name": [
+   "深深的羁绊",
+   "The Ties That Bind Us"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a42": {
+  "name": [
+   "新手入门：理想与实用主义",
+   "Idealism and Pragmatism for Beginners"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a43": {
+  "name": [
+   "威拉德之息的寡妇",
+   "The Widow of Willard’s Rest"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a44": {
+  "name": [
+   "老人的智慧",
+   "The Wisdom of the Elders"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a45": {
+  "name": [
+   "老兵",
+   "The Veteran"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a46": {
+  "name": [
+   "燃烧的美国炼狱",
+   "The American Inferno, Burnt Out"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "a47": {
+  "name": [
+   "找遍天涯海角",
+   "To the Ends of the Earth"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "d2": {
+  "name": [
+   "高尚男人们与一个女人",
+   "The Noblest of Men, and a Woman"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ]
+ },
+ "w_flaco": {
+  "name": [
+   "弗拉科的左轮手枪",
+   "Flaco’s Revolver"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "高尚男人们与一个女人",
+    "The Noblest of Men, and a Woman"
+   ],
+   [
+    "应收集的 4 把任务线专属手枪",
+    "4 unique quest handguns to collect"
+   ]
+  ]
+ },
+ "w_granger": {
+  "name": [
+   "格兰杰的左轮手枪",
+   "Granger’s Revolver"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "高尚男人们与一个女人",
+    "The Noblest of Men, and a Woman"
+   ],
+   [
+    "应收集的 4 把任务线专属手枪",
+    "4 unique quest handguns to collect"
+   ]
+  ]
+ },
+ "w_midnight": {
+  "name": [
+   "米德奈特的手枪",
+   "Midnight’s Pistol"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "高尚男人们与一个女人",
+    "The Noblest of Men, and a Woman"
+   ],
+   [
+    "应收集的 4 把任务线专属手枪",
+    "4 unique quest handguns to collect"
+   ]
+  ]
+ },
+ "w_calloway": {
+  "name": [
+   "卡洛韦的左轮手枪",
+   "Calloway’s Revolver"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "高尚男人们与一个女人",
+    "The Noblest of Men, and a Woman"
+   ],
+   [
+    "应收集的 4 把任务线专属手枪",
+    "4 unique quest handguns to collect"
+   ]
+  ]
+ },
+ "cigarette-quest": {
+  "name": [
+   "吸烟和其他爱好",
+   "Smoking and Other Hobbies"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ]
+  ],
+  "goal": [
+   "向菲尼亚斯寄出十二套香烟卡",
+   "Mail all twelve cigarette card sets to Phineas"
+  ]
+ },
+ "hr1_rabbit": {
+  "name": [
+   "完美兔子尸体",
+   "Perfect Rabbit Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 1",
+    "Hunting Request 1"
+   ]
+  ]
+ },
+ "hr1_squirrel": {
+  "name": [
+   "完美松鼠尸体",
+   "Perfect Squirrel Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 1",
+    "Hunting Request 1"
+   ]
+  ]
+ },
+ "hr2_cardinal": {
+  "name": [
+   "完美北美红雀尸体",
+   "Perfect Cardinal Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 2",
+    "Hunting Request 2"
+   ]
+  ]
+ },
+ "hr2_rat": {
+  "name": [
+   "完美老鼠尸体",
+   "Perfect Rat Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 2",
+    "Hunting Request 2"
+   ]
+  ]
+ },
+ "hr2_woodpecker": {
+  "name": [
+   "完美啄木鸟尸体",
+   "Perfect Woodpecker Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 2",
+    "Hunting Request 2"
+   ]
+  ]
+ },
+ "hr3_chipmunk": {
+  "name": [
+   "完美花栗鼠尸体",
+   "Perfect Chipmunk Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 3",
+    "Hunting Request 3"
+   ]
+  ]
+ },
+ "hr3_opossum": {
+  "name": [
+   "完美负鼠尸体",
+   "Perfect Opossum Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 3",
+    "Hunting Request 3"
+   ]
+  ]
+ },
+ "hr3_oriole": {
+  "name": [
+   "完美黄鹂尸体",
+   "Perfect Oriole Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 3",
+    "Hunting Request 3"
+   ]
+  ]
+ },
+ "hr3_robin": {
+  "name": [
+   "完美知更鸟尸体",
+   "Perfect Robin Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 3",
+    "Hunting Request 3"
+   ]
+  ]
+ },
+ "hr4_songbird": {
+  "name": [
+   "完美鸣鸟尸体",
+   "Perfect Songbird Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 4",
+    "Hunting Request 4"
+   ]
+  ]
+ },
+ "hr4_sparrow": {
+  "name": [
+   "完美麻雀尸体",
+   "Perfect Sparrow Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 4",
+    "Hunting Request 4"
+   ]
+  ]
+ },
+ "hr4_toad": {
+  "name": [
+   "完美蟾蜍尸体",
+   "Perfect Toad Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 4",
+    "Hunting Request 4"
+   ]
+  ]
+ },
+ "hr4_skunk": {
+  "name": [
+   "完美臭鼬尸体",
+   "Perfect Skunk Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 4",
+    "Hunting Request 4"
+   ]
+  ]
+ },
+ "hr4_bullfrog": {
+  "name": [
+   "完美牛蛙尸体",
+   "Perfect Bullfrog Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 4",
+    "Hunting Request 4"
+   ]
+  ]
+ },
+ "hr5_waxwing": {
+  "name": [
+   "完美雪松太平鸟尸体",
+   "Perfect Cedar Waxwing Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 5",
+    "Hunting Request 5"
+   ]
+  ]
+ },
+ "hr5_bat": {
+  "name": [
+   "完美蝙蝠尸体",
+   "Perfect Bat Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 5",
+    "Hunting Request 5"
+   ]
+  ]
+ },
+ "hr5_bluejay": {
+  "name": [
+   "完美蓝松鸦尸体",
+   "Perfect Blue Jay Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 5",
+    "Hunting Request 5"
+   ]
+  ]
+ },
+ "hr5_crow": {
+  "name": [
+   "完美乌鸦尸体",
+   "Perfect Crow Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 5",
+    "Hunting Request 5"
+   ]
+  ]
+ },
+ "hr5_beaver": {
+  "name": [
+   "完美河狸尸体",
+   "Perfect Beaver Carcass"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "陌生人任务",
+    "Stranger Missions"
+   ],
+   [
+    "一个更好的世界，一个新朋友",
+    "A Better World, A New Friend"
+   ],
+   [
+    "狩猎请求 5",
+    "Hunting Request 5"
+   ]
+  ]
+ },
+ "a3": {
+  "name": [
+   "借贷与其他罪过（一至七）",
+   "Money Lending and Other Sins"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a41": {
+  "name": [
+   "帮助兄弟(教派系列)",
+   "Help a Brother Out"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a48": {
+  "name": [
+   "真爱易逝（I–III）",
+   "We Loved Once and True (I–III)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a49": {
+  "name": [
+   "火上浇油（I–II）",
+   "Pouring Forth Oil (I–II)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a50": {
+  "name": [
+   "真爱之路（IV–V）",
+   "The Course of True Love (IV–V)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a51": {
+  "name": [
+   "曾经的梦想（I–II）",
+   "Fatherhood and Other Dreams (I–II)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a52": {
+  "name": [
+   "毋须宽恕（I–II）",
+   "Do Not Seek Absolution (I–II)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a53": {
+  "name": [
+   "考古学入门",
+   "Archeology for Beginners"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a54": {
+  "name": [
+   "盗亦有道",
+   "Honor, Amongst Thieves"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a55": {
+  "name": [
+   "寡妇莎迪·阿德勒（I–II）",
+   "Mrs. Sadie Adler, Widow (I–II)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "可选剧情任务",
+    "Optional Story Missions"
+   ]
+  ]
+ },
+ "a6": {
+  "name": [
+   "艾比盖尔的营地请求",
+   "Abigail's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a8": {
+  "name": [
+   "哈维尔的营地请求",
+   "Javier's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a9": {
+  "name": [
+   "玛丽贝斯的营地请求",
+   "Mary Beth's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a10": {
+  "name": [
+   "杰克的营地请求(惊悚小说)",
+   "Jack's Camp Request (Penny Dreadful)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a11": {
+  "name": [
+   "杰克的营地请求(顶针)",
+   "Jack's Camp Request (Thimble)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a12": {
+  "name": [
+   "皮尔逊的营地请求(兔子)",
+   "Pearson's Camp Request (Rabbit)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a13": {
+  "name": [
+   "皮尔逊的营地请求(罗盘)",
+   "Pearson's Camp Request (Compass)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a14": {
+  "name": [
+   "比尔的营地请求",
+   "Bill's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a15": {
+  "name": [
+   "查尔斯的营地请求(夹竹桃)",
+   "Charles's Camp Request (Oleander)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a16": {
+  "name": [
+   "查尔斯的营地请求(私酿酒)",
+   "Charles's Camp Request (Moonshine)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a17": {
+  "name": [
+   "查尔斯的营地请求(鹰羽毛)",
+   "Charles's Camp Request (Eagle Feather)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a18": {
+  "name": [
+   "达奇的营地请求",
+   "Dutch's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a19": {
+  "name": [
+   "何西阿的营地请求(人参)",
+   "Hosea's Camp Request (Ginseng)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a20": {
+  "name": [
+   "何西阿的营地请求(书)",
+   "Hosea's Camp Request (Book)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a21": {
+  "name": [
+   "蓝尼的营地请求",
+   "Lenny's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a22": {
+  "name": [
+   "茉莉的营地请求",
+   "Molly's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a23": {
+  "name": [
+   "基兰的营地请求",
+   "Kieran's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a24": {
+  "name": [
+   "莎迪的营地请求",
+   "Sadie's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a25": {
+  "name": [
+   "西恩的营地请求",
+   "Sean's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a26": {
+  "name": [
+   "苏珊的营地请求",
+   "Susan's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a27": {
+  "name": [
+   "蒂莉的营地请求",
+   "Tilly's Camp Request"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a28": {
+  "name": [
+   "大叔的营地请求(尾声)",
+   "Uncle's Camp Request (Epilogue)"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "营地物品请求",
+    "Camp Item Requests"
+   ]
+  ],
+  "goal": [
+   "完成同伴的交付请求",
+   "Fulfil the companion’s request"
+  ]
+ },
+ "a29": {
+  "name": [
+   "和 西恩 一起入室抢劫",
+   "Home Robbery with Sean"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_lenny_fff": {
+  "name": [
+   "和蓝尼玩快刀戳指缝",
+   "Five Finger Fillet with Lenny"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_charles_hunt": {
+  "name": [
+   "和查尔斯打猎",
+   "Hunting with Charles"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_javier_home": {
+  "name": [
+   "和哈维尔一起入室抢劫",
+   "Home Robbery with Javier"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_tilly_dominoes": {
+  "name": [
+   "和蒂莉玩多米诺骨牌",
+   "Dominoes with Tilly"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_micah_fff": {
+  "name": [
+   "和迈卡玩快刀戳指缝",
+   "Five Finger Fillet with Micah"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_kieran_fish": {
+  "name": [
+   "和基兰钓鱼",
+   "Fishing with Kieran"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_javier_fish": {
+  "name": [
+   "和哈维尔钓鱼",
+   "Fishing with Javier"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_bill_coach": {
+  "name": [
+   "和比尔抢劫马车",
+   "Coach Robbery with Bill"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_sean_coach": {
+  "name": [
+   "和西恩抢劫马车",
+   "Coach Robbery with Sean"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_charles_bank": {
+  "name": [
+   "和查尔斯抢劫银行",
+   "Bank Robbery with Charles"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_lenny_coach": {
+  "name": [
+   "和蓝尼抢劫马车",
+   "Coach Robbery with Lenny"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_pearson_hunt": {
+  "name": [
+   "和皮尔逊打猎",
+   "Hunting with Pearson"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_uncle_rustling": {
+  "name": [
+   "和大叔偷牛",
+   "Rustling with Uncle"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "ca_micah_coach": {
+  "name": [
+   "和迈卡抢劫马车",
+   "Coach Robbery with Micah"
+  ],
+  "trail": [
+   [
+    "支线任务与营地请求&活动",
+    "Side Missions, Camp Requests & Activities"
+   ],
+   [
+    "同伴活动",
+    "Companion Activities"
+   ]
+  ],
+  "goal": [
+   "完成同伴活动",
+   "Complete the companion activity"
+  ]
+ },
+ "we1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "击杀3名敌人,使用小刀",
+   "Kill 3 enemies using a knife"
+  ]
+ },
+ "we2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "10秒内用飞刀击杀3名敌人",
+   "Kill 3 enemies with throwing knives within 10 seconds"
+  ]
+ },
+ "we3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "只用战斧击杀3只猛禽",
+   "Kill 3 birds of prey using only a tomahawk"
+  ]
+ },
+ "we4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "用手工弹药的霰弹枪击杀10名敌人",
+   "Kill 10 enemies with a shotgun using homemade ammo"
+  ]
+ },
+ "we5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "击杀5名骑马敌人,每次击杀用1把飞刀",
+   "Kill 5 mounted enemies, using 1 throwing knife per kill"
+  ]
+ },
+ "we6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "用一根炸药同时炸死4名敌人",
+   "Kill 4 enemies simultaneously with a single stick of dynamite"
+  ]
+ },
+ "we7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "连续用同一把战斧投掷回收击杀4名敌人",
+   "Kill 4 enemies in a row by throwing and retrieving the same tomahawk"
+  ]
+ },
+ "we8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "用长管副武器击杀15名敌人",
+   "Kill 15 enemies with a long-barrel sidearm"
+  ]
+ },
+ "we9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "用弓箭从背后偷袭击杀9名未察觉的敌人",
+   "Kill 9 unaware enemies from behind with a bow"
+  ]
+ },
+ "we10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "武器专家",
+    "Weapons Expert"
+   ]
+  ],
+  "goal": [
+   "只用飞刀且不受伤击杀一只灰熊",
+   "Kill a grizzly bear using only throwing knives, without taking damage"
+  ]
+ },
+ "he1": {
+  "name": [
+   "第1级",
+   "Herbalist"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "采集6株西洋蓍草",
+   "Collect 6 Yarrow"
+  ]
+ },
+ "he2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "采摘并食用4种浆果",
+   "Pick and eat 4 species of berry"
+  ]
+ },
+ "he3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "用鼠尾草作为原料制作7件物品",
+   "Craft 7 items using Sage as an ingredient"
+  ]
+ },
+ "he4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "采摘5朵蘑菇并喂给马",
+   "Pick 5 mushrooms and feed them to your horse"
+  ]
+ },
+ "he5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "用印第安烟草作为原料制作9件物品",
+   "Craft 9 items using Indian Tobacco as an ingredient"
+  ]
+ },
+ "he6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "采摘15种不同的药草",
+   "Pick 15 different herb species"
+  ]
+ },
+ "he7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "制作并使用5瓶特制神奇补药",
+   "Craft and use 5 Special Miracle Tonics"
+  ]
+ },
+ "he8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "用夹竹桃制作6件毒药武器",
+   "Craft 6 poison weapons using Oleander"
+  ]
+ },
+ "he9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "每种药草都采摘一次（共43种植物）",
+   "Pick one of every herb species (43 plants)"
+  ]
+ },
+ "he10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_1": {
+  "name": [
+   "珍禽肉",
+   "Exotic Bird Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_2": {
+  "name": [
+   "猪肉",
+   "Tender Pork Loin"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_3": {
+  "name": [
+   "肥鸟肉",
+   "Plump Bird Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_4": {
+  "name": [
+   "大型猎物肉",
+   "Big Game Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_5": {
+  "name": [
+   "上等牛肉",
+   "Prime Beef Joint"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_6": {
+  "name": [
+   "细嫩鱼肉",
+   "Succulent Fish Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_7": {
+  "name": [
+   "猎物肉",
+   "Game Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_8": {
+  "name": [
+   "碎鱼肉",
+   "Flaky Fish Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_9": {
+  "name": [
+   "甲壳动物肉",
+   "Crustacean Meat"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_10": {
+  "name": [
+   "羊肉",
+   "Gristly Mutton"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "he10_meat_11": {
+  "name": [
+   "成年鹿肉",
+   "Mature Venison"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "草药大师",
+    "Herbalist"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "每种肉调味并烹饪一次",
+    "Season and cook each meat once"
+   ]
+  ],
+  "goal": [
+   "调味并烹饪所有11种肉类",
+   "Season and cook all 11 types of meat"
+  ]
+ },
+ "ga1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "赢得5局德州扑克",
+   "Win 5 hands of poker"
+  ]
+ },
+ "ga2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "21点游戏中加倍下注并赢下5次",
+   "Double down and win 5 times in blackjack"
+  ]
+ },
+ "ga3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "赢得3场快刀戳指缝比赛",
+   "Win 3 games of Five Finger Fillet"
+  ]
+ },
+ "ga4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "在3个地点各让一名玩家输光筹码",
+   "Bust a player out of chips at 3 different locations"
+  ]
+ },
+ "ga5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "不摸牌堆的情况下,在2人或更少对手时赢3局多米诺",
+   "Win 3 games of dominoes against 2 or fewer opponents without drawing from the boneyard"
+  ]
+ },
+ "ga6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "在这2个地点各击败一次21点庄家",
+   "Beat the blackjack dealer once at each of these 2 locations"
+  ]
+ },
+ "ga7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "在这3个地点都击败快刀戳指缝玩家",
+   "在这3个地点都击败快刀戳指缝玩家"
+  ]
+ },
+ "ga8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "拿3次或更多牌的情况下赢3局21点",
+   "Win 3 games of blackjack while taking 3 or more cards each time"
+  ]
+ },
+ "ga9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "连续赢3局多米诺",
+   "Win 3 games of dominoes in a row"
+  ]
+ },
+ "ga10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "赌徒",
+    "Gambler"
+   ]
+  ],
+  "goal": [
+   "连续赢3局扑克",
+   "Win 3 games of poker in a row"
+  ]
+ },
+ "ho1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "骑马击杀5只兔子",
+   "Kill 5 rabbits on horseback"
+  ]
+ },
+ "ho2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "15秒内骑马跨越3个障碍",
+   "Clear 3 obstacles on horseback within 15 seconds"
+  ]
+ },
+ "ho3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "5分钟内骑马跑完全程",
+   "Ride the full route on horseback within 5 minutes"
+  ]
+ },
+ "ho4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "骑马用套索拖拽一人3300英尺",
+   "Drag someone 3300 feet on horseback with a lasso"
+  ]
+ },
+ "ho5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "骑马踩踏5只动物",
+   "Trample 5 animals while on horseback"
+  ]
+ },
+ "ho6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "9分钟内且全程不下水跑完",
+   "Finish within 9 minutes without going into the water"
+  ]
+ },
+ "ho7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "骑马不下马连续击杀7名敌人",
+   "Kill 7 enemies in a row from horseback without dismounting"
+  ]
+ },
+ "ho8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "骑马杀死9只食肉动物",
+   "Kill 9 predators from horseback"
+  ]
+ },
+ "ho9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "17分钟内且不下水跑完",
+   "Finish within 17 minutes without going into the water"
+  ]
+ },
+ "ho10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_1": {
+  "name": [
+   "摩根马",
+   "Morgan"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_2": {
+  "name": [
+   "美国标准种马",
+   "American Standardbred"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_3": {
+  "name": [
+   "田纳西走马",
+   "Tennessee Walker"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_4": {
+  "name": [
+   "美洲野马",
+   "Mustang"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_5": {
+  "name": [
+   "肯塔基骑乘马",
+   "Kentucky Saddler"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_6": {
+  "name": [
+   "匈牙利混种马",
+   "Hungarian Halfbred"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_7": {
+  "name": [
+   "阿帕卢萨马",
+   "Appaloosa"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_8": {
+  "name": [
+   "美国花马",
+   "American Paint"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "ho10_breed_9": {
+  "name": [
+   "北达科他马",
+   "Nokota"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "骑手",
+    "Horseman"
+   ],
+   [
+    "第10级",
+    "Rank 10"
+   ],
+   [
+    "驯服全部9种指定野马",
+    "Break all 9 required wild breeds"
+   ]
+  ],
+  "goal": [
+   "驯服每一种野马品种",
+   "Break every wild horse breed"
+  ]
+ },
+ "sh1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "击杀3只飞鸟",
+   "Kill 3 birds"
+  ]
+ },
+ "sh2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "同一次死亡之眼中击杀2种不同物种",
+   "Kill 2 different species in a single Dead Eye activation"
+  ]
+ },
+ "sh3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "在行驶中的火车上击杀5只飞鸟",
+   "Kill 5 birds from a moving train"
+  ]
+ },
+ "sh4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "投掷战斧在80英尺外击杀敌人",
+   "Kill an enemy with a thrown tomahawk from 80 feet away"
+  ]
+ },
+ "sh5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "不换弹不换武器击杀6只动物",
+   "Kill 6 animals without reloading or switching weapons"
+  ]
+ },
+ "sh6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "用带有高倍瞄具的狙击步枪击杀660英尺外的人",
+   "Kill a person at least 660 feet away with a long-scoped rifle"
+  ]
+ },
+ "sh7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "连续爆头7次",
+   "Land 7 headshots in a row"
+  ]
+ },
+ "sh8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "不换弹不换武器缴械3名敌人",
+   "Disarm 3 enemies without reloading or switching weapons"
+  ]
+ },
+ "sh9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "同一次死亡之眼中射掉3个人的帽子",
+   "Shoot the hats off 3 people in a single Dead Eye activation"
+  ]
+ },
+ "sh10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "神射手",
+    "Sharpshooter"
+   ]
+  ],
+  "goal": [
+   "用长距瞄准镜步枪连续3枪击落3只飞鸟",
+   "Shoot down 3 birds with 3 consecutive shots from a long-scope rifle"
+  ]
+ },
+ "su1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "捕获3条蓝鳃太阳鱼",
+   "Catch 3 Bluegill fish"
+  ]
+ },
+ "su2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "将5只动物送进营地或交给捕兽人",
+   "Hand 5 animals in to camp or the Trapper"
+  ]
+ },
+ "su3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "使用捕猎步枪击杀5只动物",
+   "Kill 5 animals using the Varmint Rifle"
+  ]
+ },
+ "su4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "分别制作1支炸裂箭、火焰箭、改良箭、毒箭和小型猎物箭",
+   "Craft a Dynamite Arrow, Fire Arrow, Improved Arrow, Poison Arrow, and Small Game Arrow"
+  ]
+ },
+ "su5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "在沼泽中的船上钓到1条鱼，并站在铁轨上钓到1条鱼",
+   "Catch a fish from a boat in the Bayou and catch another while standing on railroad tracks"
+  ]
+ },
+ "su6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "击杀5只正在啃食动物尸体的食腐动物",
+   "Kill an animal scavenging a corpse 5 times"
+  ]
+ },
+ "su7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "使用小型猎物箭连续射击并击杀8只小型猎物",
+   "Kill 8 small-game animals with consecutive Small Game Arrow shots"
+  ]
+ },
+ "su8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "分别制作1把回旋手斧、改良手斧、烈性炸药和烈性燃烧瓶",
+   "Craft a Homing Tomahawk, Improved Tomahawk, Volatile Dynamite, and Volatile Fire Bottle"
+  ]
+ },
+ "su9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "捕获一条重量至少19磅的鱼",
+   "Catch a fish weighing at least 19 lb"
+  ]
+ },
+ "su10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "生存大师",
+    "Survivalist"
+   ]
+  ],
+  "goal": [
+   "捕获世界中的每一种鱼",
+   "Catch one of every fish species in the world"
+  ]
+ },
+ "mh1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "剥下3只鹿的皮",
+   "Skin 3 deer"
+  ]
+ },
+ "mh2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "获得3张完美品质兔皮",
+   "Obtain 3 perfect-quality rabbit pelts"
+  ]
+ },
+ "mh3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "用双筒望远镜追踪10种不同动物",
+   "Track 10 different animals with binoculars"
+  ]
+ },
+ "mh4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "用动物叫声引诱并干净击杀5次",
+   "Lure and cleanly kill an animal using a call 5 times"
+  ]
+ },
+ "mh5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "剥3只黑熊或灰熊的皮",
+   "Skin 3 black bears or grizzly bears"
+  ]
+ },
+ "mh6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "用弓箭击杀5只美洲狮并剥皮",
+   "Kill and skin 5 cougars with a bow"
+  ]
+ },
+ "mh7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "使用诱饵连续捕杀1只草食动物和1只肉食动物",
+   "Use bait to catch and kill a herbivore and a predator consecutively"
+  ]
+ },
+ "mh8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "不用鱼竿徒手抓3条小鱼",
+   "Catch 3 small fish by hand, without a fishing rod"
+  ]
+ },
+ "mh9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "击杀一只正在装死的负鼠",
+   "Kill an opossum while it's playing dead"
+  ]
+ },
+ "mh10": {
+  "name": [
+   "第10级 · 传说黑豹",
+   "Rank 10 · Legendary Panther"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "捕猎大师",
+    "Master Hunter"
+   ]
+  ],
+  "goal": [
+   "击杀并剥皮传说黑豹",
+   "Kill and skin the Legendary Panther \"Giaguaro\""
+  ]
+ },
+ "bh1": {
+  "name": [
+   "第1级",
+   "Rank 1"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "抢劫5名城镇居民",
+   "Rob 5 townsfolk"
+  ]
+ },
+ "bh2": {
+  "name": [
+   "第2级",
+   "Rank 2"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "抢劫2辆马车(或将2辆偷来的马车交给销赃商)",
+   "Rob 2 stagecoaches (or hand 2 stolen wagons to a fence)"
+  ]
+ },
+ "bh3": {
+  "name": [
+   "第3级",
+   "Rank 3"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "1个游戏日内抢劫4家商店的收银台",
+   "Rob the till at 4 stores within a single in-game day"
+  ]
+ },
+ "bh4": {
+  "name": [
+   "第4级",
+   "Rank 4"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "1个游戏日内抢劫/偷走3辆马车并处理掉",
+   "Rob or steal 3 wagons and dispose of them within a single in-game day"
+  ]
+ },
+ "bh5": {
+  "name": [
+   "第5级",
+   "Rank 5"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "在某一地区被悬赏$250",
+   "Amass a $250 bounty in one state"
+  ]
+ },
+ "bh6": {
+  "name": [
+   "第6级",
+   "Rank 6"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "偷5匹马并卖给克莱门斯湾的马匹销赃商",
+   "Steal 5 horses and sell them to the horse fence at Clemens Cove"
+  ]
+ },
+ "bh7": {
+  "name": [
+   "第7级",
+   "Rank 7"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "从市民和游客处抢到$50现金和贵重物品",
+   "Rob $50 worth of cash and valuables from townsfolk and travellers"
+  ]
+ },
+ "bh8": {
+  "name": [
+   "第8级",
+   "Rank 8"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "偷7辆货运马车,卖给翡翠牧场的马车销赃商",
+   "Steal 7 freight wagons and sell them to the wagon fence at Emerald Ranch"
+  ]
+ },
+ "bh9": {
+  "name": [
+   "第9级",
+   "Rank 9"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "将某人捆起来并放在铁路轨道上3次",
+   "Hogtie someone and leave them on the railroad tracks 3 times"
+  ]
+ },
+ "bh10": {
+  "name": [
+   "第10级",
+   "Rank 10"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "土匪",
+    "Bandit"
+   ]
+  ],
+  "goal": [
+   "完成5次火车抢劫,且不能死亡或被抓",
+   "Complete 5 train robberies without dying or getting caught"
+  ]
+ },
+ "ex1": {
+  "name": [
+   "第1级 · 找到一张藏宝图",
+   "Rank 1 · Find a Treasure Map"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex2": {
+  "name": [
+   "第2级 · 找到一件宝藏",
+   "Rank 2 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex3": {
+  "name": [
+   "第3级 · 找到一件宝藏",
+   "Rank 3 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex4": {
+  "name": [
+   "第4级 · 找到一件宝藏",
+   "Rank 4 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex5": {
+  "name": [
+   "第5级 · 找到一件宝藏",
+   "Rank 5 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex6": {
+  "name": [
+   "第6级 · 找到一件宝藏",
+   "Rank 6 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex7": {
+  "name": [
+   "第7级 · 找到一件宝藏",
+   "Rank 7 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex8": {
+  "name": [
+   "第8级 · 找到一件宝藏",
+   "Rank 8 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ]
+ },
+ "ex9": {
+  "name": [
+   "第9级 · 找到一件宝藏",
+   "Rank 9 · Find a Buried Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ],
+  "goal": [
+   "找到第8件宝藏",
+   "Find the eighth treasure"
+  ]
+ },
+ "ex10": {
+  "name": [
+   "第10级 · 找到一件宝藏",
+   "Rank 10 · Find a Treasure"
+  ],
+  "trail": [
+   [
+    "九大挑战",
+    "Challenges"
+   ],
+   [
+    "探险家",
+    "Explorer"
+   ]
+  ],
+  "goal": [
+   "找到第9件宝藏，完成任意藏宝图链中的中间地图或最终宝藏均可计数",
+   "Find the ninth treasure; intermediate maps and final treasures in a treasure chain both count"
+  ]
+ },
+ "rc1": {
+  "name": [
+   "一号石雕",
+   "Rock Carving #1"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc2": {
+  "name": [
+   "二号石雕",
+   "Rock Carving #2"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc3": {
+  "name": [
+   "三号石雕",
+   "Rock Carving #3"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc4": {
+  "name": [
+   "月光池",
+   "Rock Carving #4"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc5": {
+  "name": [
+   "五号石雕",
+   "Rock Carving #5"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc6": {
+  "name": [
+   "极乐池",
+   "Rock Carving #6"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc7": {
+  "name": [
+   "七号石雕",
+   "Rock Carving #7"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc8": {
+  "name": [
+   "八号石雕",
+   "Rock Carving #8"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc9": {
+  "name": [
+   "九号石雕",
+   "Rock Carving #9"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "rc10": {
+  "name": [
+   "十号石雕",
+   "Rock Carving #10"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "石雕",
+    "Rock Carvings"
+   ]
+  ],
+  "goal": [
+   "记录石雕位置",
+   "Record the rock carving"
+  ]
+ },
+ "dc1": {
+  "name": [
+   "新汉诺威区域",
+   "New Hanover Region (14 total)"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh01": {
+  "name": [
+   "罗诺克岭河边三岔路口西北",
+   "Roanoke Ridge, northwest of the riverside three-way junction"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh02": {
+  "name": [
+   "河狸洞窟以东路边",
+   "East of Beaver Hollow, beside the road"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh03": {
+  "name": [
+   "安尼斯堡南部树林",
+   "Woods south of Annesburg"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh04": {
+  "name": [
+   "罗诺克岭南北道路东侧",
+   "East side of the north-south road in Roanoke Ridge"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh05": {
+  "name": [
+   "极乐池西南山坡",
+   "Hillside southwest of Elysian Pool"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh06": {
+  "name": [
+   "新汉诺威地图字样中央",
+   "In the O of NEW HANOVER on the map"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh07": {
+  "name": [
+   "瓦伦丁西南小径旁",
+   "Southwest of Valentine, west of the dotted path"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh08": {
+  "name": [
+   "卡利班之座西南三岔路口",
+   "West of the junction southwest of Caliban’s Seat"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh09": {
+  "name": [
+   "达科塔河东岸高地",
+   "High ground east of the Dakota River"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh10": {
+  "name": [
+   "城堡岩北侧铁路与道路之间",
+   "North of Citadel Rock, between the railway and road"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh11": {
+  "name": [
+   "新汉诺威中部铁路西侧",
+   "Central New Hanover, west of the railway"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh12": {
+  "name": [
+   "大地之心东部孤树",
+   "Lone tree in eastern The Heartlands"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh13": {
+  "name": [
+   "大地之心溢流南岸",
+   "South bank of Heartland Overflow"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_nh14": {
+  "name": [
+   "蓝水沼泽北部州界附近",
+   "Near the New Hanover–Lemoyne border north of Bluewater Marsh"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "新汉诺威区域",
+    "New Hanover Region (14 total)"
+   ],
+   [
+    "新汉诺威",
+    "New Hanover"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc2": {
+  "name": [
+   "莱莫因区域",
+   "Lemoyne Region (2 total)"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_le01": {
+  "name": [
+   "翡翠牧场东南、亚伯丁养猪场西北",
+   "Southeast of Emerald Ranch, northwest of Aberdeen Pig Farm"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "莱莫因区域",
+    "Lemoyne Region (2 total)"
+   ],
+   [
+    "莱莫因",
+    "Lemoyne"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_le02": {
+  "name": [
+   "朗尼棚屋与普莱森斯西北",
+   "Northwest of Lonnie’s Shack and Pleasance"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "莱莫因区域",
+    "Lemoyne Region (2 total)"
+   ],
+   [
+    "莱莫因",
+    "Lemoyne"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc3": {
+  "name": [
+   "安巴里诺区域",
+   "Ambarino Region (4 total)"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_am01": {
+  "name": [
+   "灰熊山西部山丘",
+   "Grizzlies West, south of the S in WEST"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "安巴里诺区域",
+    "Ambarino Region (4 total)"
+   ],
+   [
+    "安巴里诺",
+    "Ambarino"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_am02": {
+  "name": [
+   "达科塔河源头北侧道路旁",
+   "Northeast of the first, west of the road beside the railway"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "安巴里诺区域",
+    "Ambarino Region (4 total)"
+   ],
+   [
+    "安巴里诺",
+    "Ambarino"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_am03": {
+  "name": [
+   "科托拉泉东侧",
+   "East of Cotorra Springs, north of the railway"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "安巴里诺区域",
+    "Ambarino Region (4 total)"
+   ],
+   [
+    "安巴里诺",
+    "Ambarino"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "dc_am04": {
+  "name": [
+   "阁楼西侧",
+   "West of The Loft, north of the railway"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "捕梦网",
+    "Dreamcatchers"
+   ],
+   [
+    "安巴里诺区域",
+    "Ambarino Region (4 total)"
+   ],
+   [
+    "安巴里诺",
+    "Ambarino"
+   ]
+  ],
+  "goal": [
+   "检查捕梦网",
+   "Inspect the dreamcatcher"
+  ]
+ },
+ "db1": {
+  "name": [
+   "一号骨",
+   "Dinosaur Bone #1"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db2": {
+  "name": [
+   "二号骨",
+   "Dinosaur Bone #2"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db3": {
+  "name": [
+   "三号骨",
+   "Dinosaur Bone #3"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db4": {
+  "name": [
+   "四号骨",
+   "Dinosaur Bone #4"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db5": {
+  "name": [
+   "五号骨",
+   "Dinosaur Bone #5"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db6": {
+  "name": [
+   "六号骨",
+   "Dinosaur Bone #6"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db7": {
+  "name": [
+   "七号骨",
+   "Dinosaur Bone #7"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db8": {
+  "name": [
+   "八号骨",
+   "Dinosaur Bone #8"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db9": {
+  "name": [
+   "九号骨",
+   "Dinosaur Bone #9"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db10": {
+  "name": [
+   "十号骨",
+   "Dinosaur Bone #10"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db11": {
+  "name": [
+   "十一号骨",
+   "Dinosaur Bone #11"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db12": {
+  "name": [
+   "十二号骨",
+   "Dinosaur Bone #12"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db13": {
+  "name": [
+   "十三号骨",
+   "Dinosaur Bone #13"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db14": {
+  "name": [
+   "十四号骨",
+   "Dinosaur Bone #14"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db15": {
+  "name": [
+   "十五号骨",
+   "Dinosaur Bone #15"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db16": {
+  "name": [
+   "十六号骨",
+   "Dinosaur Bone #16"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db17": {
+  "name": [
+   "十七号骨",
+   "Dinosaur Bone #17"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db18": {
+  "name": [
+   "十八号骨",
+   "Dinosaur Bone #18"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db19": {
+  "name": [
+   "十九号骨",
+   "Dinosaur Bone #19"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db20": {
+  "name": [
+   "二十号骨",
+   "Dinosaur Bone #20"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db21": {
+  "name": [
+   "大谷地缓坡",
+   "Dinosaur Bone #21"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db22": {
+  "name": [
+   "二十二号骨",
+   "Dinosaur Bone #22"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db23": {
+  "name": [
+   "二十三号骨",
+   "Dinosaur Bone #23"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db24": {
+  "name": [
+   "二十四号骨",
+   "Dinosaur Bone #24"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db25": {
+  "name": [
+   "二十五号骨",
+   "Dinosaur Bone #25"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db26": {
+  "name": [
+   "二十六号骨",
+   "Dinosaur Bone #26"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db27": {
+  "name": [
+   "二十七号骨",
+   "Dinosaur Bone #27"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db28": {
+  "name": [
+   "二十八号骨",
+   "Dinosaur Bone #28"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db29": {
+  "name": [
+   "二十九号骨",
+   "Dinosaur Bone #29"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "db30": {
+  "name": [
+   "三十号骨",
+   "Dinosaur Bone #30"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "恐龙骨",
+    "Dinosaur Bones"
+   ]
+  ],
+  "goal": [
+   "调查恐龙骨",
+   "Inspect the dinosaur bone"
+  ]
+ },
+ "cc1": {
+  "name": [
+   "著名神枪手",
+   "Famous Gunslingers"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc2": {
+  "name": [
+   "艺术家、作家与诗人",
+   "Artists, Writers and Poets"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc3": {
+  "name": [
+   "美国风光",
+   "Vistas of America"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc4": {
+  "name": [
+   "美丽珍品",
+   "Gems of Beauty"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc5": {
+  "name": [
+   "美国植物",
+   "Flora of North America"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc6": {
+  "name": [
+   "舞台明星",
+   "Stars of the Stage"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc7": {
+  "name": [
+   "美国动物",
+   "Fauna of North America"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc8": {
+  "name": [
+   "旅行奇观",
+   "Marvels of Travel"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc9": {
+  "name": [
+   "世界冠军",
+   "The World's Champion"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc10": {
+  "name": [
+   "惊人发明",
+   "Amazing Inventions"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc11": {
+  "name": [
+   "马匹",
+   "Breeds of Horses"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "cc12": {
+  "name": [
+   "杰出美国人",
+   "Prominent Americans"
+  ],
+  "trail": [
+   [
+    "全收集",
+    "Collections"
+   ],
+   [
+    "香烟卡",
+    "Cigarette Cards"
+   ]
+  ],
+  "goal": [
+   "集齐这套香烟卡",
+   "Collect this set of cigarette cards"
+  ]
+ },
+ "la1": {
+  "name": [
+   "传说海狸",
+   "Legendary Beaver \"Malia\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la2": {
+  "name": [
+   "传说灰熊",
+   "Legendary Grizzly Bear \"Bharati\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la3": {
+  "name": [
+   "传说大角羊",
+   "Legendary Bighorn Ram"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la4": {
+  "name": [
+   "传说野猪",
+   "Legendary Boar \"Oryx\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la5": {
+  "name": [
+   "传说公鹿",
+   "Legendary Buck \"Obie\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la6": {
+  "name": [
+   "传说郊狼",
+   "Legendary Coyote \"Suki\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la7": {
+  "name": [
+   "传说麋鹿",
+   "Legendary Elk \"Enyeto\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la8": {
+  "name": [
+   "传说狐狸",
+   "Legendary Fox \"Layla\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la9": {
+  "name": [
+   "传说驼鹿",
+   "Legendary Moose \"Anoki\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la10": {
+  "name": [
+   "传说白野牛",
+   "Legendary White Bison"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la11": {
+  "name": [
+   "传说狼",
+   "Legendary Wolf \"Hotah\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la12": {
+  "name": [
+   "传说黑豹",
+   "Legendary Panther \"Giaguaro\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la13": {
+  "name": [
+   "传说短吻鳄",
+   "Legendary Alligator \"Lacartus\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la14": {
+  "name": [
+   "传说美洲狮(新奥斯汀)",
+   "Legendary Cougar (New Austin)"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la15": {
+  "name": [
+   "传说叉角羚",
+   "Legendary Pronghorn \"Ira\""
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "la16": {
+  "name": [
+   "传说野牛",
+   "Legendary Tatanka Bison"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说动物",
+    "Legendary Animals"
+   ]
+  ],
+  "goal": [
+   "猎获传说动物",
+   "Hunt the legendary animal"
+  ]
+ },
+ "lf1": {
+  "name": [
+   "传说硬头鳟",
+   "Legendary Steelhead Trout"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf2": {
+  "name": [
+   "传说河鲈",
+   "Legendary Perch"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf3": {
+  "name": [
+   "传说长吻雀鳝",
+   "Legendary Longnose Gar"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf4": {
+  "name": [
+   "传说北美狗鱼",
+   "Legendary Muskie"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf5": {
+  "name": [
+   "传说大头鲶鱼",
+   "Legendary Bullhead Catfish"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf6": {
+  "name": [
+   "传说湖鲟",
+   "Legendary Lake Sturgeon"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf7": {
+  "name": [
+   "传说蓝鳃太阳鱼",
+   "Legendary Bluegill"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf8": {
+  "name": [
+   "传说暗色狗鱼",
+   "Legendary Chain Pickerel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf9": {
+  "name": [
+   "传说红鲑鱼",
+   "Legendary Sockeye Salmon"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf10": {
+  "name": [
+   "传说小口黑鲈",
+   "Legendary Smallmouth Bass"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf11": {
+  "name": [
+   "传说岩钝鲈",
+   "Legendary Rock Bass"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf12": {
+  "name": [
+   "传说红鳍带纹鱼",
+   "Legendary Redfin Pickerel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf13": {
+  "name": [
+   "传说大口黑鲈",
+   "Legendary Largemouth Bass"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "钓获传说鱼",
+   "Catch the legendary fish"
+  ]
+ },
+ "lf14": {
+  "name": [
+   "传说鲶鱼",
+   "Legendary Channel Catfish"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "传说鱼",
+    "Legendary Fish"
+   ]
+  ],
+  "goal": [
+   "完成吉尔的后续剧情，在图鉴中登记传说沟鲶",
+   "Register the legendary channel catfish through Gill’s final story encounter"
+  ]
+ },
+ "trc1": {
+  "name": [
+   "猎熊人",
+   "The Bear Hunter"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc1_1": {
+  "name": [
+   "传说熊头帽",
+   "Legendary Bear Head Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎熊人",
+    "The Bear Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc1_2": {
+  "name": [
+   "传说熊皮外套",
+   "Legendary Bear Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎熊人",
+    "The Bear Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc1_3": {
+  "name": [
+   "传说熊皮牛仔靴",
+   "Legendary Bear Roper"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎熊人",
+    "The Bear Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc1_4": {
+  "name": [
+   "野猪皮骑行手套",
+   "Boar Riding Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎熊人",
+    "The Bear Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc2": {
+  "name": [
+   "猎鹿人",
+   "The Trophy Buck"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc2_1": {
+  "name": [
+   "浣熊皮山帽",
+   "Raccoon Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎鹿人",
+    "The Trophy Buck"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc2_2": {
+  "name": [
+   "传说公鹿皮马甲",
+   "Legendary Buck Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎鹿人",
+    "The Trophy Buck"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc2_3": {
+  "name": [
+   "传说狐皮莫卡辛鞋",
+   "Legendary Fox Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎鹿人",
+    "The Trophy Buck"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc2_4": {
+  "name": [
+   "传说公鹿狐狸皮射击手套",
+   "Legendary Buck & Fox Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "猎鹿人",
+    "The Trophy Buck"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3": {
+  "name": [
+   "追梦人",
+   "The Dreamcatcher"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3_1": {
+  "name": [
+   "传说河狸皮宽檐帽",
+   "Legendary Beaver Flop Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追梦人",
+    "The Dreamcatcher"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3_2": {
+  "name": [
+   "传说野牛皮马甲",
+   "Legendary Bison Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追梦人",
+    "The Dreamcatcher"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3_3": {
+  "name": [
+   "传说野牛皮蝙蝠翼套裤",
+   "Legendary Bison Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追梦人",
+    "The Dreamcatcher"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3_4": {
+  "name": [
+   "传说野猪野牛皮猎鸟靴",
+   "Legendary Boar & Bison Fowlers"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追梦人",
+    "The Dreamcatcher"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc3_5": {
+  "name": [
+   "传说河狸皮骑兵手套",
+   "Legendary Beaver Cavalry Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追梦人",
+    "The Dreamcatcher"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4": {
+  "name": [
+   "掠食兽",
+   "The Beast of Prey"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4_1": {
+  "name": [
+   "传说美洲狮皮宽檐帽",
+   "Legendary Cougar Flop Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "掠食兽",
+    "The Beast of Prey"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4_2": {
+  "name": [
+   "传说美洲狮与狼皮马甲",
+   "Legendary Cougar/Wolf Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "掠食兽",
+    "The Beast of Prey"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4_3": {
+  "name": [
+   "传说狼皮蝙蝠翼套裤",
+   "Legendary Wolf Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "掠食兽",
+    "The Beast of Prey"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4_4": {
+  "name": [
+   "公牛皮猎鸟靴",
+   "Bull Fowler Boots"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "掠食兽",
+    "The Beast of Prey"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc4_5": {
+  "name": [
+   "传说美洲狮皮骑手手套",
+   "Legendary Cougar Riding Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "掠食兽",
+    "The Beast of Prey"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5": {
+  "name": [
+   "狩猎者",
+   "The Huntsman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5_1": {
+  "name": [
+   "传说郊狼山帽",
+   "Legendary Coyote Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "狩猎者",
+    "The Huntsman"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5_2": {
+  "name": [
+   "传说叉角羚皮外套",
+   "Legendary Pronghorn Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "狩猎者",
+    "The Huntsman"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5_3": {
+  "name": [
+   "传说郊狼皮护腿",
+   "Legendary Coyote Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "狩猎者",
+    "The Huntsman"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5_4": {
+  "name": [
+   "工人骄傲靴",
+   "Workman’s Pride Boots"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "狩猎者",
+    "The Huntsman"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc5_5": {
+  "name": [
+   "传说叉角羚皮射击手套",
+   "Legendary Pronghorn Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "狩猎者",
+    "The Huntsman"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6": {
+  "name": [
+   "丧钟",
+   "The Death Roll"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6_1": {
+  "name": [
+   "传说短吻鳄赌徒帽",
+   "Legendary Alligator Gambler’s Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "丧钟",
+    "The Death Roll"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6_2": {
+  "name": [
+   "传说山狮皮披风",
+   "Legendary Panther Cloak"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "丧钟",
+    "The Death Roll"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6_3": {
+  "name": [
+   "传说短吻鳄皮马甲",
+   "Legendary Alligator Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "丧钟",
+    "The Death Roll"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6_4": {
+  "name": [
+   "传说短吻鳄皮猎鸟靴",
+   "Legendary Alligator Fowlers"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "丧钟",
+    "The Death Roll"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc6_5": {
+  "name": [
+   "传说山狮皮射击手套",
+   "Legendary Panther Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "丧钟",
+    "The Death Roll"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7": {
+  "name": [
+   "追踪者",
+   "The Stalker"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7_1": {
+  "name": [
+   "传说公羊皮帽",
+   "Legendary Ram Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追踪者",
+    "The Stalker"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7_2": {
+  "name": [
+   "传说驼鹿皮狩猎夹克",
+   "Legendary Moose Hunting Jacket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追踪者",
+    "The Stalker"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7_3": {
+  "name": [
+   "传说公羊皮蝙蝠翼套裤",
+   "Legendary Ram Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追踪者",
+    "The Stalker"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7_4": {
+  "name": [
+   "传说驼鹿皮莫卡辛鞋",
+   "Legendary Moose Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追踪者",
+    "The Stalker"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc7_5": {
+  "name": [
+   "传说公羊步枪手手套",
+   "Legendary Ram Rifleman Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "追踪者",
+    "The Stalker"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8": {
+  "name": [
+   "牛鬼",
+   "The Ghost Bison"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8_1": {
+  "name": [
+   "传说白野牛帽",
+   "Legendary White Bison Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "牛鬼",
+    "The Ghost Bison"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8_2": {
+  "name": [
+   "传说白色野牛皮外套",
+   "Legendary White Bison Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "牛鬼",
+    "The Ghost Bison"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8_3": {
+  "name": [
+   "传说麋鹿皮护腿",
+   "Legendary Elk Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "牛鬼",
+    "The Ghost Bison"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8_4": {
+  "name": [
+   "传说麋鹿皮莫卡辛鞋",
+   "Legendary Elk Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "牛鬼",
+    "The Ghost Bison"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc8_5": {
+  "name": [
+   "传说麋鹿皮射击手套",
+   "Legendary Elk Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "牛鬼",
+    "The Ghost Bison"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc9": {
+  "name": [
+   "响尾蛇",
+   "The Rattler"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc9_1": {
+  "name": [
+   "公羊皮宽边帽子",
+   "Ram Sombrero"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "响尾蛇",
+    "The Rattler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc9_2": {
+  "name": [
+   "户外马甲",
+   "Outdoorsmen Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "响尾蛇",
+    "The Rattler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc9_3": {
+  "name": [
+   "西猯皮护腿",
+   "Javelina Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "响尾蛇",
+    "The Rattler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc9_4": {
+  "name": [
+   "鬣蜥皮射击手套",
+   "Iguana Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "响尾蛇",
+    "The Rattler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10": {
+  "name": [
+   "游牧者",
+   "The Drifter"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10_1": {
+  "name": [
+   "山羊皮宽檐帽",
+   "Goat Flop Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "游牧者",
+    "The Drifter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10_2": {
+  "name": [
+   "捕兽人披风",
+   "Trapper’s Cloak"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "游牧者",
+    "The Drifter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10_3": {
+  "name": [
+   "无主马甲",
+   "No-Man’s Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "游牧者",
+    "The Drifter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10_4": {
+  "name": [
+   "双色莫卡辛鞋",
+   "Two Toned Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "游牧者",
+    "The Drifter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc10_5": {
+  "name": [
+   "驼鹿皮射击手套",
+   "Moose Range Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "游牧者",
+    "The Drifter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11": {
+  "name": [
+   "烈马克星",
+   "The Desperado"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11_1": {
+  "name": [
+   "麋鹿皮宽檐帽",
+   "Elk Flop Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "烈马克星",
+    "The Desperado"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11_2": {
+  "name": [
+   "郊狼皮侦查夹克",
+   "Coyote Scout Jacket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "烈马克星",
+    "The Desperado"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11_3": {
+  "name": [
+   "猎人马甲",
+   "Huntsman Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "烈马克星",
+    "The Desperado"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11_4": {
+  "name": [
+   "野猪皮流苏霰弹枪套裤",
+   "Boar-Fringed Shotgun Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "烈马克星",
+    "The Desperado"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc11_5": {
+  "name": [
+   "猪皮步枪手套",
+   "Pigskin Rifleman Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "烈马克星",
+    "The Desperado"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc12": {
+  "name": [
+   "劫掠者",
+   "The Marauder"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc12_1": {
+  "name": [
+   "麝鼠皮骑兵帽",
+   "Muskrat Cavalry Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "劫掠者",
+    "The Marauder"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc12_2": {
+  "name": [
+   "首长马甲",
+   "Principal Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "劫掠者",
+    "The Marauder"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc12_3": {
+  "name": [
+   "公牛皮流苏霰弹枪套裤",
+   "Bull-Fringed Shotgun Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "劫掠者",
+    "The Marauder"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc12_4": {
+  "name": [
+   "蛇皮骑兵手套",
+   "Snake Skin Cavalry Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "劫掠者",
+    "The Marauder"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13": {
+  "name": [
+   "赏金猎人",
+   "The Bounty Hunter"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13_1": {
+  "name": [
+   "种植园软帽",
+   "Plantation Slouch Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "赏金猎人",
+    "The Bounty Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13_2": {
+  "name": [
+   "河狸皮狩猎夹克",
+   "Beaver Hunting Jacket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "赏金猎人",
+    "The Bounty Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13_3": {
+  "name": [
+   "绵羊皮马甲",
+   "Sheepskin Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "赏金猎人",
+    "The Bounty Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13_4": {
+  "name": [
+   "叉角羚皮护腿",
+   "Pronghorn Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "赏金猎人",
+    "The Bounty Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc13_5": {
+  "name": [
+   "公鹿皮骑行手套",
+   "Buck Riding Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "赏金猎人",
+    "The Bounty Hunter"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14": {
+  "name": [
+   "亡命之徒",
+   "The Bronco Buster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14_1": {
+  "name": [
+   "河狸皮流浪者帽",
+   "Beaver Drifter Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "亡命之徒",
+    "The Bronco Buster"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14_2": {
+  "name": [
+   "狼皮外套",
+   "Wolf Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "亡命之徒",
+    "The Bronco Buster"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14_3": {
+  "name": [
+   "比利马甲",
+   "Billy Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "亡命之徒",
+    "The Bronco Buster"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14_4": {
+  "name": [
+   "野猪公牛皮猎鸟靴",
+   "Boar & Bull Fowler Boots"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "亡命之徒",
+    "The Bronco Buster"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc14_5": {
+  "name": [
+   "冬季骑兵手套",
+   "Winter Cavalry Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "亡命之徒",
+    "The Bronco Buster"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15": {
+  "name": [
+   "午夜牧马人",
+   "The Night Wrangler"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15_1": {
+  "name": [
+   "郊狼皮赌徒帽",
+   "Coyote Gambler’s Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "午夜牧马人",
+    "The Night Wrangler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15_2": {
+  "name": [
+   "美洲狮皮圆角外套",
+   "Cougar Cutaway Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "午夜牧马人",
+    "The Night Wrangler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15_3": {
+  "name": [
+   "荒野马甲",
+   "Wilderness Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "午夜牧马人",
+    "The Night Wrangler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15_4": {
+  "name": [
+   "驼鹿皮护腿",
+   "Moose Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "午夜牧马人",
+    "The Night Wrangler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc15_5": {
+  "name": [
+   "獾皮步枪手套",
+   "Badger Rifleman Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "午夜牧马人",
+    "The Night Wrangler"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc16": {
+  "name": [
+   "山地野人",
+   "The Mountain Man"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc16_1": {
+  "name": [
+   "掷弹兵帽",
+   "Grenadier Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "山地野人",
+    "The Mountain Man"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc16_2": {
+  "name": [
+   "公羊皮霰弹枪外套",
+   "Ram Shotgun Coat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "山地野人",
+    "The Mountain Man"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc16_3": {
+  "name": [
+   "乡下马甲",
+   "Country Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "山地野人",
+    "The Mountain Man"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc16_4": {
+  "name": [
+   "麋鹿骑行手套",
+   "Elk Riding Gloves"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "山地野人",
+    "The Mountain Man"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17": {
+  "name": [
+   "单件服装",
+   "Individual Clothing"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_1": {
+  "name": [
+   "獾皮山帽",
+   "Badger Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_2": {
+  "name": [
+   "河狸皮山帽",
+   "Beaver Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_3": {
+  "name": [
+   "狐狸皮山帽",
+   "Fox Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_4": {
+  "name": [
+   "臭鼬皮山帽",
+   "Skunk Mountain Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_5": {
+  "name": [
+   "熊皮掷弹兵山帽",
+   "Bear Grenadier Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_6": {
+  "name": [
+   "松鼠皮鸭舌帽",
+   "Squirrel Flat Cap"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_7": {
+  "name": [
+   "鼠皮鸭舌帽",
+   "Rat Flat Cap"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_8": {
+  "name": [
+   "蛇皮斗牛士帽",
+   "Snake Bulldogger Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_9": {
+  "name": [
+   "鬣蜥皮大山谷帽",
+   "Iguana Big Valley Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_10": {
+  "name": [
+   "吉拉毒蜥赌徒帽",
+   "Gila Monster Gambler’s Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_11": {
+  "name": [
+   "叉角羚皮宽檐帽",
+   "Pronghorn Flop Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_12": {
+  "name": [
+   "鹿皮骑兵帽",
+   "Deer Cavalry Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_13": {
+  "name": [
+   "野牛皮赌徒帽",
+   "Bison Gambler’s Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_14": {
+  "name": [
+   "鼠皮步兵哈迪帽",
+   "Rat Infantry Hardee Hat"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_15": {
+  "name": [
+   "追踪者配饰",
+   "Stalker Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_16": {
+  "name": [
+   "拾荒者配饰",
+   "Scavenger Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_17": {
+  "name": [
+   "印第安配饰",
+   "Native Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_18": {
+  "name": [
+   "朝圣配饰",
+   "Pilgrim Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_19": {
+  "name": [
+   "猎人配饰",
+   "Huntsman Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_20": {
+  "name": [
+   "先驱者配饰",
+   "Pioneer Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_21": {
+  "name": [
+   "洛可可配饰",
+   "Rococo Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_22": {
+  "name": [
+   "华美配饰",
+   "Glorious Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_23": {
+  "name": [
+   "追捕者配饰",
+   "Pursuer Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_24": {
+  "name": [
+   "绚丽配饰",
+   "Majestic Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_25": {
+  "name": [
+   "家园配饰",
+   "Homestead Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_26": {
+  "name": [
+   "睿智配饰",
+   "Judicious Accessory"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_27": {
+  "name": [
+   "破旧游牧马甲",
+   "Rugged Wrangler Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_28": {
+  "name": [
+   "内陆马甲",
+   "Hinterland Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_29": {
+  "name": [
+   "简朴马甲",
+   "Rustic Vest"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_30": {
+  "name": [
+   "熊皮蝙蝠翼套裤",
+   "Bear Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_31": {
+  "name": [
+   "阉牛皮流苏霰弹枪套裤",
+   "Ox-Fringed Shotgun Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_32": {
+  "name": [
+   "麋鹿皮流苏霰弹枪套裤",
+   "Elk-Fringed Shotgun Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_33": {
+  "name": [
+   "驼鹿皮蝙蝠翼套裤",
+   "Moose Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_34": {
+  "name": [
+   "蝙蝠翼套裤",
+   "Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_35": {
+  "name": [
+   "熊皮流苏霰弹枪套裤",
+   "Bear-Fringed Shotgun Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_36": {
+  "name": [
+   "绵羊皮蝙蝠翼套裤",
+   "Sheep Batwing Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_37": {
+  "name": [
+   "麝鼠皮护腿",
+   "Muskrat Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_38": {
+  "name": [
+   "鹿皮护腿",
+   "Deer Pelt Half Chaps"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_39": {
+  "name": [
+   "西猯皮莫卡辛鞋",
+   "Javelina Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_40": {
+  "name": [
+   "臭鼬皮捕兽人靴",
+   "Skunk Trapper Boots"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "trc17_41": {
+  "name": [
+   "莫卡辛鞋",
+   "Moccasins"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "捕兽人服装",
+    "Trapper Clothing"
+   ],
+   [
+    "单件服装",
+    "Individual Clothing"
+   ]
+  ],
+  "goal": [
+   "在捕兽人处制作",
+   "Craft at the Trapper"
+  ]
+ },
+ "re1": {
+  "name": [
+   "强盗子弹带",
+   "Bandit Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re2": {
+  "name": [
+   "强盗枪带",
+   "Bandit Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re3": {
+  "name": [
+   "强盗手枪套",
+   "Bandit Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re4": {
+  "name": [
+   "强盗副手枪套",
+   "Bandit Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re5": {
+  "name": [
+   "探险家子弹带",
+   "Explorer Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re6": {
+  "name": [
+   "探险家枪带",
+   "Explorer Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re7": {
+  "name": [
+   "探险家手枪套",
+   "Explorer Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re8": {
+  "name": [
+   "探险家副手枪套",
+   "Explorer Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re9": {
+  "name": [
+   "赌徒子弹带",
+   "Gambler Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re10": {
+  "name": [
+   "赌徒枪带",
+   "Gambler Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re11": {
+  "name": [
+   "赌徒手枪套",
+   "Gambler Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re12": {
+  "name": [
+   "赌徒副手枪套",
+   "Gambler Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re13": {
+  "name": [
+   "草药大师子弹带",
+   "Herbalist Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re14": {
+  "name": [
+   "草药大师枪带",
+   "Herbalist Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re15": {
+  "name": [
+   "草药大师手枪套",
+   "Herbalist Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re16": {
+  "name": [
+   "草药大师副手枪套",
+   "Herbalist Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re17": {
+  "name": [
+   "骑手子弹带",
+   "Horseman Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re18": {
+  "name": [
+   "骑手枪带",
+   "Horseman Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re19": {
+  "name": [
+   "骑手手枪套",
+   "Horseman Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re20": {
+  "name": [
+   "骑手副手枪套",
+   "Horseman Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re21": {
+  "name": [
+   "捕猎大师子弹带",
+   "Master Hunter Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re22": {
+  "name": [
+   "捕猎大师枪带",
+   "Master Hunter Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re23": {
+  "name": [
+   "捕猎大师手枪套",
+   "Master Hunter Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re24": {
+  "name": [
+   "捕猎大师副手枪套",
+   "Master Hunter Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re25": {
+  "name": [
+   "神射手子弹带",
+   "Sharpshooter Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re26": {
+  "name": [
+   "神射手枪带",
+   "Sharpshooter Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re27": {
+  "name": [
+   "神射手手枪套",
+   "Sharpshooter Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re28": {
+  "name": [
+   "神射手副手枪套",
+   "Sharpshooter Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re29": {
+  "name": [
+   "生存大师子弹带",
+   "Survivalist Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re30": {
+  "name": [
+   "生存大师枪带",
+   "Survivalist Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re31": {
+  "name": [
+   "生存大师手枪套",
+   "Survivalist Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re32": {
+  "name": [
+   "生存大师副手枪套",
+   "Survivalist Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re33": {
+  "name": [
+   "武器专家子弹带",
+   "Weapons Expert Bandolier"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re34": {
+  "name": [
+   "武器专家枪带",
+   "Weapons Expert Gun Belt"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re35": {
+  "name": [
+   "武器专家手枪套",
+   "Weapons Expert Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "re36": {
+  "name": [
+   "武器专家副手枪套",
+   "Weapons Expert Off-Hand Holster"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "强化装备",
+    "Reinforced Equipment"
+   ]
+  ],
+  "goal": [
+   "取得强化装备",
+   "Acquire reinforced equipment"
+  ]
+ },
+ "tk1": {
+  "name": [
+   "海狸牙 饰品",
+   "Beaver Tooth Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk2": {
+  "name": [
+   "雄鹿角 饰品",
+   "Buck Antler Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk3": {
+  "name": [
+   "美洲狮獠牙 饰品",
+   "Cougar Fang Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk4": {
+  "name": [
+   "郊狼獠牙 饰品",
+   "Coyote Fang Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk5": {
+  "name": [
+   "麋鹿角 饰品",
+   "Elk Antler Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk6": {
+  "name": [
+   "狐狸爪 饰品",
+   "Fox Claw Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk7": {
+  "name": [
+   "驼鹿角 饰品",
+   "Moose Antler Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk8": {
+  "name": [
+   "黑豹之眼 饰品",
+   "Panther's Eye Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk9": {
+  "name": [
+   "叉角羚角 饰品",
+   "Pronghorn Horn Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk10": {
+  "name": [
+   "公羊角 饰品",
+   "Ram Horn Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk11": {
+  "name": [
+   "野牛角 饰品",
+   "Tatanka Bison Horn Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk12": {
+  "name": [
+   "狼之心 饰品",
+   "Wolf Heart Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk13": {
+  "name": [
+   "短吻鳄牙护身符",
+   "Alligator Tooth Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk14": {
+  "name": [
+   "熊爪护身符",
+   "Bear Claw Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk15": {
+  "name": [
+   "野猪獠牙护身符",
+   "Boar Tusk Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk16": {
+  "name": [
+   "野牛角护身符",
+   "Bison Horn Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk17": {
+  "name": [
+   "渡鸦爪护身符",
+   "Raven Claw Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk18": {
+  "name": [
+   "鹰爪饰品",
+   "Hawk Talon Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk19": {
+  "name": [
+   "猫眼饰品",
+   "Cat Eye Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk20": {
+  "name": [
+   "鲨鱼牙饰品",
+   "Shark Tooth Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk21": {
+  "name": [
+   "龟壳饰品",
+   "Turtle Shell Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk22": {
+  "name": [
+   "乌鸦喙饰品",
+   "Crow Beak Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk23": {
+  "name": [
+   "狮爪饰品",
+   "Lion's Paw Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk24": {
+  "name": [
+   "猫头鹰羽毛饰品",
+   "Owl Feather Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk25": {
+  "name": [
+   "鬣蜥鳞片饰品",
+   "Iguana Scale Trinket"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "tk26": {
+  "name": [
+   "鹰爪护身符",
+   "Eagle Talon Talisman"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "小饰品与护身符",
+    "Trinkets & Talismans"
+   ]
+  ],
+  "goal": [
+   "取得饰品或护身符",
+   "Acquire the trinket or talisman"
+  ]
+ },
+ "st1": {
+  "name": [
+   "药水背包",
+   "Potion Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st2": {
+  "name": [
+   "原料背包",
+   "Provisions Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st3": {
+  "name": [
+   "工具包背包",
+   "Kit Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st4": {
+  "name": [
+   "食材背包",
+   "Ingredients Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st5": {
+  "name": [
+   "材料背包",
+   "Materials Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st6": {
+  "name": [
+   "贵重物品背包",
+   "Valuables Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "st7": {
+  "name": [
+   "东部传说背包",
+   "Legend of the East Satchel"
+  ],
+  "trail": [
+   [
+    "捕猎",
+    "Hunting"
+   ],
+   [
+    "背包升级",
+    "Satchel Upgrades"
+   ]
+  ],
+  "goal": [
+   "制作背包",
+   "Craft the satchel"
+  ]
+ },
+ "bo1": {
+  "name": [
+   "本尼迪克特·奥尔布赖特",
+   "Benedict Allbright"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo2": {
+  "name": [
+   "艾莉·安妮·史旺",
+   "Ellie Anne Swan"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo3": {
+  "name": [
+   "约书亚·布朗",
+   "Joshua Brown"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo4": {
+  "name": [
+   "巴特·卡瓦诺",
+   "Bart Cavanaugh"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo5": {
+  "name": [
+   "马克·约翰逊",
+   "Mark Johnson"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo6": {
+  "name": [
+   "罗比·莱德劳",
+   "Robbie Laidlaw"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo7": {
+  "name": [
+   "林赛·沃福德",
+   "Lindsay Woffard"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo8": {
+  "name": [
+   "安东尼·福尔曼",
+   "Anthony Foreman"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo9": {
+  "name": [
+   "伊莱亚斯·格林",
+   "Elias Green"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo10": {
+  "name": [
+   "奥蒂斯·斯金纳",
+   "Otis Skinner"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo11": {
+  "name": [
+   "赫尔曼·亲岑多夫",
+   "Herman Zizendorf"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo12": {
+  "name": [
+   "埃斯塔班·科特斯",
+   "Esteban Cortez"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "bo13": {
+  "name": [
+   "瓦金·阿罗约",
+   "Joaquin Arroyo"
+  ],
+  "trail": [
+   [
+    "悬赏令",
+    "Bounties"
+   ]
+  ]
+ },
+ "d5": {
+  "name": [
+   "藏宝图 · 杰克霍尔帮(3张)",
+   "All That Glitters"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ],
+  "alsoIn": [
+   "陌生人任务 · 金光闪闪",
+   "Stranger Missions · All That Glitters"
+  ]
+ },
+ "d5-p1": {
+  "name": [
+   "第一张图 · 马克西莫",
+   "First map · Máximo"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 杰克霍尔帮(3张)",
+    "All That Glitters"
+   ],
+   [
+    "找到三张藏宝图并领取金条",
+    "Find three maps and claim the gold"
+   ]
+  ]
+ },
+ "d5-p2": {
+  "name": [
+   "第二张图 · 卡利班之座",
+   "Second map · Caliban’s Seat"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 杰克霍尔帮(3张)",
+    "All That Glitters"
+   ],
+   [
+    "找到三张藏宝图并领取金条",
+    "Find three maps and claim the gold"
+   ]
+  ]
+ },
+ "d5-p3": {
+  "name": [
+   "第三张图 · 科托拉清泉",
+   "Third map · Cotorra Springs"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 杰克霍尔帮(3张)",
+    "All That Glitters"
+   ],
+   [
+    "找到三张藏宝图并领取金条",
+    "Find three maps and claim the gold"
+   ]
+  ]
+ },
+ "d5-p4": {
+  "name": [
+   "最终宝藏 · 奥克里夫潭",
+   "Final treasure · O’Creagh’s Run"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 杰克霍尔帮(3张)",
+    "All That Glitters"
+   ],
+   [
+    "找到三张藏宝图并领取金条",
+    "Find three maps and claim the gold"
+   ]
+  ]
+ },
+ "d6": {
+  "name": [
+   "藏宝图 · 剧毒路线(3张)",
+   "Treasure Map · Poisonous Trail (3 maps)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d7": {
+  "name": [
+   "藏宝图 · 隐士撕裂地图(2张)",
+   "Treasure Map · The Hermit's Torn Map (2 pieces)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d8": {
+  "name": [
+   "藏宝图 · 危险重重(3张)",
+   "Treasure Map · High Stakes Treasure (3 maps)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d9": {
+  "name": [
+   "藏宝图 · 富饶地标",
+   "Treasure Map · Landmarks of Riches"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d9-p1": {
+  "name": [
+   "第一张地图 · 方尖碑",
+   "Map 1 · Obelisk"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 富饶地标",
+    "Treasure Map · Landmarks of Riches"
+   ],
+   [
+    "找到四张藏宝图并领取金条",
+    "Find four maps and claim the gold"
+   ]
+  ]
+ },
+ "d9-p2": {
+  "name": [
+   "第二张地图 · 微型教堂",
+   "Map 2 · Tiny Church"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 富饶地标",
+    "Treasure Map · Landmarks of Riches"
+   ],
+   [
+    "找到四张藏宝图并领取金条",
+    "Find four maps and claim the gold"
+   ]
+  ]
+ },
+ "d9-p3": {
+  "name": [
+   "第三张地图 · 神秘山丘之家",
+   "Map 3 · Mysterious Hill Home"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 富饶地标",
+    "Treasure Map · Landmarks of Riches"
+   ],
+   [
+    "找到四张藏宝图并领取金条",
+    "Find four maps and claim the gold"
+   ]
+  ]
+ },
+ "d9-p4": {
+  "name": [
+   "第四张地图 · 博尔格战场",
+   "Map 4 · Bolger Glade"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 富饶地标",
+    "Treasure Map · Landmarks of Riches"
+   ],
+   [
+    "找到四张藏宝图并领取金条",
+    "Find four maps and claim the gold"
+   ]
+  ]
+ },
+ "d9-p5": {
+  "name": [
+   "最终宝藏 · 尚恩山日晷",
+   "Final treasure · Mount Shann sundial"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ],
+   [
+    "藏宝图 · 富饶地标",
+    "Treasure Map · Landmarks of Riches"
+   ],
+   [
+    "找到四张藏宝图并领取金条",
+    "Find four maps and claim the gold"
+   ]
+  ]
+ },
+ "d15": {
+  "name": [
+   "藏宝图 · 元素踪迹(3张)",
+   "Treasure Map · The Elemental Trail (3 maps)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d16": {
+  "name": [
+   "藏宝图 · 亡者之财(3张,预购/特别版专属)",
+   "Treasure Map · Le Trésor Des Morts (3 maps, pre-order/Special Edition exclusive)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "藏宝图",
+    "Treasure maps"
+   ]
+  ]
+ },
+ "d1": {
+  "name": [
+   "稀有滚轮闭锁式步枪",
+   "Rare Rolling Block Rifle"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "w_rare_shotgun": {
+  "name": [
+   "稀有霰弹枪",
+   "Rare Shotgun"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "w_algernon": {
+  "name": [
+   "阿尔杰农的左轮手枪",
+   "Algernon’s Revolver"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "w_otis": {
+  "name": [
+   "奥蒂斯·米勒的左轮手枪",
+   "Otis Miller’s Revolver"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "w_micah": {
+  "name": [
+   "迈卡的左轮手枪",
+   "Micah’s Revolver"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "w_high_roller": {
+  "name": [
+   "豪客双动式左轮手枪",
+   "High Roller Double-Action Revolver"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "稀有枪械",
+    "Rare firearms"
+   ]
+  ]
+ },
+ "d17": {
+  "name": [
+   "隐藏武器 · 鹿角猎刀",
+   "Unique Weapon · Antler Knife"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "d18": {
+  "name": [
+   "隐藏武器 · 破损海盗剑",
+   "Unique Weapon · Broken Pirate Sword"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "d19": {
+  "name": [
+   "隐藏武器 · 南北战争猎刀",
+   "Unique Weapon · Civil War Knife"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "d20": {
+  "name": [
+   "隐藏武器 · 维京战斧",
+   "Unique Weapon · Viking Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "d21": {
+  "name": [
+   "隐藏武器 · 宽刃猎刀",
+   "Unique Weapon · Wide-Blade Knife"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_jawbone": {
+  "name": [
+   "龙骨匕首",
+   "Jawbone Knife"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_ornate": {
+  "name": [
+   "华丽匕首",
+   "Ornate Dagger"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_ancient": {
+  "name": [
+   "古代手斧",
+   "Ancient Tomahawk"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_double_bit": {
+  "name": [
+   "双头短斧",
+   "Double Bit Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_rusted_double_bit": {
+  "name": [
+   "生锈的双头短斧",
+   "Rusted Double Bit Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_hunter": {
+  "name": [
+   "猎人短斧",
+   "Hunter Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_rusted_hunter": {
+  "name": [
+   "生锈的猎人短斧",
+   "Rusted Hunter Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_hewing": {
+  "name": [
+   "劈砍短斧",
+   "Hewing Hatchet"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "w_stone": {
+  "name": [
+   "石斧（联动奖励，可选）",
+   "Stone Hatchet (optional crossover reward)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Miscellaneous"
+   ],
+   [
+    "独特近战武器",
+    "Unique melee weapons"
+   ]
+  ]
+ },
+ "poi-tiny-church": {
+  "name": [
+   "微型教堂",
+   "Tiny Church"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-bolger-glade": {
+  "name": [
+   "博尔格林地",
+   "Bolger Glade"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-abandoned-church": {
+  "name": [
+   "废弃教堂",
+   "Abandoned Church"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-grays-secret": {
+  "name": [
+   "格雷家的秘密",
+   "Gray’s Secret"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-braithwaites-secret": {
+  "name": [
+   "布雷斯韦特家的秘密",
+   "Braithwaites’ Secret"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-painting-in-cabin": {
+  "name": [
+   "小屋里的画",
+   "Painting in Cabin"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-pleasance": {
+  "name": [
+   "普莱森斯",
+   "Pleasance"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-withered-arm": {
+  "name": [
+   "枯萎的手臂",
+   "Withered Arm"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-phonograph": {
+  "name": [
+   "留声机",
+   "Phonograph"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-abandoned-trading-post": {
+  "name": [
+   "废弃贸易站",
+   "Abandoned Trading Post"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-brush-fire": {
+  "name": [
+   "火灾遗迹",
+   "Brush Fire"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-fossilized-man": {
+  "name": [
+   "化石人",
+   "Fossilized Man"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-manmade-mutant": {
+  "name": [
+   "人造变异体",
+   "Manmade Mutant"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-meteor-house": {
+  "name": [
+   "陨石屋",
+   "Meteor House"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-meteorite": {
+  "name": [
+   "陨石",
+   "Meteorite"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-oil-derrick": {
+  "name": [
+   "石油钻井架",
+   "Oil Derrick"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-old-tomb": {
+  "name": [
+   "古墓",
+   "Old Tomb"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-old-world-scripts": {
+  "name": [
+   "旧世界文字",
+   "Old World Scripts"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-register-rock": {
+  "name": [
+   "登记岩",
+   "Register Rock"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-serpent-mound": {
+  "name": [
+   "蛇形土丘",
+   "Serpent Mound"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-strange-statues-cave-painting": {
+  "name": [
+   "奇异雕像（洞穴壁画）",
+   "Strange Statues (Cave Painting)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-trading-post": {
+  "name": [
+   "贸易站",
+   "Trading Post"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-trail-trees-1": {
+  "name": [
+   "路标树 I",
+   "Trail Trees I"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-trail-trees-2": {
+  "name": [
+   "路标树 II",
+   "Trail Trees II"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-trail-trees-3": {
+  "name": [
+   "路标树 III",
+   "Trail Trees III"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-trail-trees-4": {
+  "name": [
+   "路标树 IV",
+   "Trail Trees IV"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-warped-tree": {
+  "name": [
+   "扭曲树",
+   "Warped Tree"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-barrel-rider": {
+  "name": [
+   "木桶骑手",
+   "Barrel Rider"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-defaced-grave": {
+  "name": [
+   "被毁容的坟墓",
+   "Defaced Grave"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-face-in-cliff": {
+  "name": [
+   "悬崖人脸",
+   "Face in Cliff"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-frozen-settler": {
+  "name": [
+   "冰冻拓荒者",
+   "Frozen Settler"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-mammoth": {
+  "name": [
+   "猛犸象",
+   "Mammoth"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-meditating-monk": {
+  "name": [
+   "冥想僧侣",
+   "Meditating Monk"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-mysterious-hill-home": {
+  "name": [
+   "神秘山地小屋",
+   "Mysterious Hill Home"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-strange-statues": {
+  "name": [
+   "奇异雕像",
+   "Strange Statues"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-circus-wagons": {
+  "name": [
+   "马戏团马车",
+   "Circus Wagons"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-faces-in-trees": {
+  "name": [
+   "树中面孔",
+   "Faces in Trees"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-flying-machine-west-elizabeth": {
+  "name": [
+   "坠毁飞艇（西伊丽莎白）",
+   "Crashed Airship (West Elizabeth)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-giant-remains": {
+  "name": [
+   "巨人遗骸",
+   "Giant Remains"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-hermit-woman": {
+  "name": [
+   "隐居女人",
+   "Hermit Woman"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-hidden-tunnel": {
+  "name": [
+   "隐藏隧道",
+   "Hidden Tunnel"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-native-burial": {
+  "name": [
+   "原住民墓葬",
+   "Native Burial"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-obelisk": {
+  "name": [
+   "方尖碑",
+   "Obelisk"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-pagan-ritual": {
+  "name": [
+   "异教仪式",
+   "Pagan Ritual"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-whale-bones": {
+  "name": [
+   "鲸骨",
+   "Whale Bones"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-wickiup": {
+  "name": [
+   "圆锥棚屋",
+   "Wickiup"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-crashed-airship-new-austin": {
+  "name": [
+   "飞行器（新奥斯汀）",
+   "Flying Machine (New Austin)"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-donkey-lady": {
+  "name": [
+   "驴夫人",
+   "Donkey Lady"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-jesuit-missionary": {
+  "name": [
+   "耶稣会传教士",
+   "Jesuit Missionary"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ },
+ "poi-sperm-whale-bones": {
+  "name": [
+   "抹香鲸骨",
+   "Sperm Whale Bones"
+  ],
+  "trail": [
+   [
+    "趣味探索",
+    "Exploration"
+   ],
+   [
+    "兴趣点",
+    "Points of interest"
+   ]
+  ],
+  "goal": [
+   "在主角的日记中画下此处",
+   "Sketch this site in the protagonist’s journal"
+  ]
+ }
+}

@@ -1,0 +1,3990 @@
+{
+ "items": {
+  "tc1": {
+   "title": "完成107个主线任务",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc2": {
+   "title": "完成10个陌生人任务",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "th_bounty5": {
+   "title": "完成5个悬赏",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc3": {
+   "title": "触发25次偶遇事件",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc4": {
+   "title": "参与1次帮派伏击",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc5": {
+   "title": "清剿6个帮派老巢",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc5_six_point": {
+   "title": "六点小屋",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc5_shady_belle": {
+   "title": "谢迪贝莱",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc5_beaver_hollow": {
+   "title": "河狸洞窟",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc5_hanging_dog": {
+   "title": "吊狗牧场",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc5_thieves_landing": {
+   "title": "盗贼领地",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc5_fort_mercer": {
+   "title": "默瑟堡",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc5"
+  },
+  "tc6": {
+   "title": "洗一次澡",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc7": {
+   "title": "观看一次演出",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc30": {
+   "title": "造访一次圣丹尼斯剧院",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc31": {
+   "title": "找到并与5名特殊路人互动",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc8": {
+   "title": "玩一局21点",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc9": {
+   "title": "玩一局多米诺",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc10": {
+   "title": "玩一局五指刀",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc11": {
+   "title": "玩一局扑克",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc12": {
+   "title": "到访至少1个兴趣点(POI)",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc13": {
+   "title": "找到地图上的每一座坟墓",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc13_jenny": {
+   "title": "珍妮·柯克",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_davey": {
+   "title": "戴维·卡兰德",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_eagle_flies": {
+   "title": "飞鹰",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_arthur": {
+   "title": "亚瑟·摩根",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_susan": {
+   "title": "苏珊·格里姆肖",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_hosea": {
+   "title": "何西阿·马修斯",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_lenny": {
+   "title": "蓝尼·萨默斯",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_kieran": {
+   "title": "基兰·达菲",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc13_sean": {
+   "title": "西恩·麦奎尔",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc13"
+  },
+  "tc14": {
+   "title": "挖出1处埋藏的宝藏",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "th_cc1": {
+   "title": "集齐至少1套香烟卡",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "a2": {
+   "title": "完成《渔夫的收获》",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc15": {
+   "title": "完成《信心的考验》",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "a4": {
+   "title": "完成《公爵夫人与其他动物》",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc16": {
+   "title": "完成《一个更好的世界,一个新朋友》",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc17": {
+   "title": "完成《地质学入门》",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "gc_rc": {
+   "title": "找齐全部10块石雕",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "gc_dc": {
+   "title": "找到全部20个捕梦网",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc18": {
+   "title": "获得10件装备(Equipment)收藏品",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc19": {
+   "title": "研究50种动物(图鉴)",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "th_la5": {
+   "title": "猎杀5只传说动物",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc20": {
+   "title": "钓到10种不同的鱼",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc21": {
+   "title": "发现6个帮派",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc22": {
+   "title": "发现20种植物",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc23": {
+   "title": "发现10个马匹品种",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc24": {
+   "title": "与自己的马达到最高羁绊",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc25": {
+   "title": "获得48种不同武器",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc26": {
+   "title": "每个类别至少制作1个配方",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc26_cooking": {
+   "title": "烹饪配方",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc26_tonic": {
+   "title": "补剂",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc26_ammunition": {
+   "title": "弹药",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc26_hunting": {
+   "title": "狩猎用品",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc26_horse_care": {
+   "title": "马匹护理用品",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc26_weapon": {
+   "title": "武器",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc26"
+  },
+  "tc27": {
+   "title": "点满全部核心属性",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc28": {
+   "title": "找到5处棚屋(Shacks)",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc29": {
+   "title": "完成每一种类型的抢劫",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "tc29_coach": {
+   "title": "马车抢劫",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc29"
+  },
+  "tc29_home": {
+   "title": "民宅抢劫",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc29"
+  },
+  "tc29_shop": {
+   "title": "商店抢劫",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc29"
+  },
+  "tc29_train": {
+   "title": "火车抢劫",
+   "category": "TC",
+   "group": "TC",
+   "parent": "tc29"
+  },
+  "gc_ch": {
+   "title": "完成全部九大挑战",
+   "category": "TC",
+   "group": "TC",
+   "parent": null
+  },
+  "a1": {
+   "title": "历史的罪孽",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "cigarette-quest": {
+   "title": "吸烟和其他爱好",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a3": {
+   "title": "借贷与其他罪过(I-VII)",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "du1_little_egret": {
+   "title": "小白鹭羽毛 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du1_reddish_egret": {
+   "title": "棕颈鹭羽毛 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du1_snowy_egret": {
+   "title": "雪鹭羽毛 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du1_lady_night": {
+   "title": "夜女兰 ×15",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du2_heron": {
+   "title": "鹭羽毛 ×20",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du2_lady_slipper": {
+   "title": "仙履兰 ×7",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du2_moccasin": {
+   "title": "杓兰 ×10",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du3_gator_eggs": {
+   "title": "鳄鱼蛋 ×25",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du3_acuna": {
+   "title": "阿库那星兰 ×3",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du3_cigar": {
+   "title": "雪茄兰 ×7",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du3_ghost": {
+   "title": "幽灵兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du4_spoonbill": {
+   "title": "琵鹭羽毛 ×30",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du4_night_scented": {
+   "title": "夜香兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du4_rat_tail": {
+   "title": "鼠尾兰 ×10",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du4_spider": {
+   "title": "蜘蛛兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du5_clamshell": {
+   "title": "章鱼兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du5_dragons_mouth": {
+   "title": "龙嘴兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du5_queen": {
+   "title": "皇后兰 ×5",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "du5_sparrows_egg": {
+   "title": "雀子兰 ×10",
+   "category": "A",
+   "group": "strangers",
+   "parent": "a4"
+  },
+  "a5": {
+   "title": "艺术家之道",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "hr1_rabbit": {
+   "title": "完美兔子尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr1_squirrel": {
+   "title": "完美松鼠尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr2_cardinal": {
+   "title": "完美北美红雀尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr2_rat": {
+   "title": "完美老鼠尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr2_woodpecker": {
+   "title": "完美啄木鸟尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr3_chipmunk": {
+   "title": "完美花栗鼠尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr3_opossum": {
+   "title": "完美负鼠尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr3_oriole": {
+   "title": "完美黄鹂尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr3_robin": {
+   "title": "完美知更鸟尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr4_songbird": {
+   "title": "完美鸣鸟尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr4_sparrow": {
+   "title": "完美麻雀尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr4_toad": {
+   "title": "完美蟾蜍尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr4_skunk": {
+   "title": "完美臭鼬尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr4_bullfrog": {
+   "title": "完美牛蛙尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr5_waxwing": {
+   "title": "完美雪松太平鸟尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr5_bat": {
+   "title": "完美蝙蝠尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr5_bluejay": {
+   "title": "完美蓝松鸦尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr5_crow": {
+   "title": "完美乌鸦尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "hr5_beaver": {
+   "title": "完美河狸尸体",
+   "category": "A",
+   "group": "strangers",
+   "parent": "tc16"
+  },
+  "a30": {
+   "title": "粉墨登场",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a31": {
+   "title": "业余爱好者的世外桃源",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a32": {
+   "title": "募捐者",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a33": {
+   "title": "美国梦(连环杀手)",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a34": {
+   "title": "一个美好的夜晚",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a35": {
+   "title": "他当然是英国人",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a36": {
+   "title": "好心没好报",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a37": {
+   "title": "噢,兄弟",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a38": {
+   "title": "聪明的天才男孩",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a39": {
+   "title": "知识的仁慈",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a40": {
+   "title": "深深的羁绊",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a41": {
+   "title": "帮助兄弟(教派系列)",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a42": {
+   "title": "新手入门:理想与实用主义",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a43": {
+   "title": "Willard's Rest 的寡妇",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a44": {
+   "title": "老人的智慧",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a45": {
+   "title": "老兵",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a46": {
+   "title": "燃烧的美国炼狱",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a47": {
+   "title": "找遍天涯海角",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "a48": {
+   "title": "真爱易逝（I–III）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a49": {
+   "title": "火上浇油（I–II）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a50": {
+   "title": "真爱之路（IV–V）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a51": {
+   "title": "曾经的梦想（I–II）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a52": {
+   "title": "毋须宽恕（I–II）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a53": {
+   "title": "考古学入门",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a54": {
+   "title": "盗亦有道",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a55": {
+   "title": "寡妇莎迪·阿德勒（I–II）",
+   "category": "A",
+   "group": "story",
+   "parent": null
+  },
+  "a6": {
+   "title": "Abigail 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a8": {
+   "title": "Javier 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a9": {
+   "title": "Mary Beth 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a10": {
+   "title": "Jack 的营地请求(惊悚小说)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a11": {
+   "title": "Jack 的营地请求(顶针)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a12": {
+   "title": "Pearson 的营地请求(兔子)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a13": {
+   "title": "Pearson 的营地请求(罗盘)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a14": {
+   "title": "Bill 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a15": {
+   "title": "Charles 的营地请求(夹竹桃)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a16": {
+   "title": "Charles 的营地请求(私酿酒)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a17": {
+   "title": "Charles 的营地请求(鹰羽毛)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a18": {
+   "title": "Dutch 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a19": {
+   "title": "Hosea 的营地请求(人参)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a20": {
+   "title": "Hosea 的营地请求(书)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a21": {
+   "title": "Lenny 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a22": {
+   "title": "Molly 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a23": {
+   "title": "Kieran 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a24": {
+   "title": "Sadie 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a25": {
+   "title": "Sean 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a26": {
+   "title": "Susan 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a27": {
+   "title": "Tilly 的营地请求",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a28": {
+   "title": "Uncle 的营地请求(尾声)",
+   "category": "A",
+   "group": "camp",
+   "parent": null
+  },
+  "a29": {
+   "title": "和 Sean 一起入室抢劫",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_lenny_fff": {
+   "title": "和蓝尼玩快刀戳指缝",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_charles_hunt": {
+   "title": "和查尔斯打猎",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_javier_home": {
+   "title": "和哈维尔一起入室抢劫",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_tilly_dominoes": {
+   "title": "和蒂莉玩多米诺骨牌",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_micah_fff": {
+   "title": "和迈卡玩快刀戳指缝",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_kieran_fish": {
+   "title": "和基兰钓鱼",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_javier_fish": {
+   "title": "和哈维尔钓鱼",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_bill_coach": {
+   "title": "和比尔抢劫马车",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_sean_coach": {
+   "title": "和西恩抢劫马车",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_charles_bank": {
+   "title": "和查尔斯抢劫银行",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_lenny_coach": {
+   "title": "和蓝尼抢劫马车",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_pearson_hunt": {
+   "title": "和皮尔逊打猎",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_uncle_rustling": {
+   "title": "和大叔偷牛",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "ca_micah_coach": {
+   "title": "和迈卡抢劫马车",
+   "category": "A",
+   "group": "activities",
+   "parent": null
+  },
+  "we1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "we10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "we",
+   "parent": null
+  },
+  "he1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "he",
+   "parent": null
+  },
+  "he10_meat_1": {
+   "title": "珍禽肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_2": {
+   "title": "猪肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_3": {
+   "title": "肥鸟肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_4": {
+   "title": "大型猎物肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_5": {
+   "title": "上等牛肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_6": {
+   "title": "细嫩鱼肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_7": {
+   "title": "猎物肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_8": {
+   "title": "碎鱼肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_9": {
+   "title": "甲壳动物肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_10": {
+   "title": "羊肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "he10_meat_11": {
+   "title": "成年鹿肉",
+   "category": "CH",
+   "group": "he",
+   "parent": "he10"
+  },
+  "ga1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ga10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "ga",
+   "parent": null
+  },
+  "ho1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "ho",
+   "parent": null
+  },
+  "ho10_breed_1": {
+   "title": "摩根马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_2": {
+   "title": "美国标准种马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_3": {
+   "title": "田纳西走马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_4": {
+   "title": "美洲野马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_5": {
+   "title": "肯塔基骑乘马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_6": {
+   "title": "匈牙利混种马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_7": {
+   "title": "阿帕卢萨马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_8": {
+   "title": "美国花马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "ho10_breed_9": {
+   "title": "北达科他马",
+   "category": "CH",
+   "group": "ho",
+   "parent": "ho10"
+  },
+  "sh1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "sh10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "sh",
+   "parent": null
+  },
+  "su1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "su10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "su",
+   "parent": null
+  },
+  "mh1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "mh10": {
+   "title": "第10级 · 传说黑豹",
+   "category": "CH",
+   "group": "mh",
+   "parent": null
+  },
+  "bh1": {
+   "title": "第1级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh2": {
+   "title": "第2级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh3": {
+   "title": "第3级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh4": {
+   "title": "第4级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh5": {
+   "title": "第5级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh6": {
+   "title": "第6级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh7": {
+   "title": "第7级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh8": {
+   "title": "第8级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh9": {
+   "title": "第9级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "bh10": {
+   "title": "第10级",
+   "category": "CH",
+   "group": "bh",
+   "parent": null
+  },
+  "ex1": {
+   "title": "第1级 · 找到一张藏宝图",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex2": {
+   "title": "第2级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex3": {
+   "title": "第3级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex4": {
+   "title": "第4级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex5": {
+   "title": "第5级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex6": {
+   "title": "第6级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex7": {
+   "title": "第7级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex8": {
+   "title": "第8级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex9": {
+   "title": "第9级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "ex10": {
+   "title": "第10级 · 找到一件宝藏",
+   "category": "CH",
+   "group": "ex",
+   "parent": null
+  },
+  "rc1": {
+   "title": "一号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc2": {
+   "title": "二号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc3": {
+   "title": "三号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc4": {
+   "title": "四号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc5": {
+   "title": "五号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc6": {
+   "title": "六号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc7": {
+   "title": "七号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc8": {
+   "title": "八号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc9": {
+   "title": "九号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "rc10": {
+   "title": "十号石雕",
+   "category": "COL",
+   "group": "rc",
+   "parent": null
+  },
+  "dc1": {
+   "title": "新汉诺威区域",
+   "category": "COL",
+   "group": "dc",
+   "parent": null
+  },
+  "dc_nh01": {
+   "title": "罗诺克岭河边三岔路口西北",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh02": {
+   "title": "河狸洞窟以东路边",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh03": {
+   "title": "安尼斯堡南部树林",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh04": {
+   "title": "罗诺克岭南北道路东侧",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh05": {
+   "title": "极乐池西南山坡",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh06": {
+   "title": "新汉诺威地图字样中央",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh07": {
+   "title": "瓦伦丁西南小径旁",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh08": {
+   "title": "卡利班之座西南三岔路口",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh09": {
+   "title": "达科塔河东岸高地",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh10": {
+   "title": "城堡岩北侧铁路与道路之间",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh11": {
+   "title": "新汉诺威中部铁路西侧",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh12": {
+   "title": "大地之心东部孤树",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh13": {
+   "title": "大地之心溢流南岸",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc_nh14": {
+   "title": "蓝水沼泽北部州界附近",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc1"
+  },
+  "dc2": {
+   "title": "莱莫因区域",
+   "category": "COL",
+   "group": "dc",
+   "parent": null
+  },
+  "dc_le01": {
+   "title": "翡翠牧场东南、亚伯丁养猪场西北",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc2"
+  },
+  "dc_le02": {
+   "title": "朗尼棚屋与普莱森斯西北",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc2"
+  },
+  "dc3": {
+   "title": "安巴里诺区域",
+   "category": "COL",
+   "group": "dc",
+   "parent": null
+  },
+  "dc_am01": {
+   "title": "灰熊山西部山丘",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc3"
+  },
+  "dc_am02": {
+   "title": "达科塔河源头北侧道路旁",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc3"
+  },
+  "dc_am03": {
+   "title": "科托拉泉东侧",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc3"
+  },
+  "dc_am04": {
+   "title": "阁楼西侧",
+   "category": "COL",
+   "group": "dc",
+   "parent": "dc3"
+  },
+  "db1": {
+   "title": "一号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db2": {
+   "title": "二号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db3": {
+   "title": "三号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db4": {
+   "title": "四号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db5": {
+   "title": "五号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db6": {
+   "title": "六号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db7": {
+   "title": "七号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db8": {
+   "title": "八号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db9": {
+   "title": "九号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db10": {
+   "title": "十号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db11": {
+   "title": "十一号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db12": {
+   "title": "十二号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db13": {
+   "title": "十三号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db14": {
+   "title": "十四号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db15": {
+   "title": "十五号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db16": {
+   "title": "十六号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db17": {
+   "title": "十七号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db18": {
+   "title": "十八号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db19": {
+   "title": "十九号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db20": {
+   "title": "二十号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db21": {
+   "title": "二十一号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db22": {
+   "title": "二十二号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db23": {
+   "title": "二十三号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db24": {
+   "title": "二十四号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db25": {
+   "title": "二十五号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db26": {
+   "title": "二十六号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db27": {
+   "title": "二十七号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db28": {
+   "title": "二十八号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db29": {
+   "title": "二十九号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "db30": {
+   "title": "三十号骨",
+   "category": "COL",
+   "group": "db",
+   "parent": null
+  },
+  "cc1": {
+   "title": "著名神枪手 Famous Gunslingers",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc2": {
+   "title": "艺术家、作家与诗人",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc3": {
+   "title": "美国风光 Vistas of America",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc4": {
+   "title": "美丽珍品 Gems of Beauty",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc5": {
+   "title": "美国植物 Flora of America",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc6": {
+   "title": "舞台明星 Stars of the Stage",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc7": {
+   "title": "美国动物 Fauna of America",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc8": {
+   "title": "旅行奇观 Marvels of Travel",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc9": {
+   "title": "世界冠军 World Champions",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc10": {
+   "title": "惊人发明 Amazing Inventions",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc11": {
+   "title": "马匹 Horses",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "cc12": {
+   "title": "杰出美国人 Prominent Americans",
+   "category": "COL",
+   "group": "cc",
+   "parent": null
+  },
+  "la1": {
+   "title": "传说海狸 Malia",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la2": {
+   "title": "传说灰熊 Bharati",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la3": {
+   "title": "传说大角羊",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la4": {
+   "title": "传说野猪 Oryx",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la5": {
+   "title": "传说公鹿 Obie",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la6": {
+   "title": "传说郊狼 Suki",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la7": {
+   "title": "传说麋鹿 Enyeto",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la8": {
+   "title": "传说狐狸 Layla",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la9": {
+   "title": "传说驼鹿 Anoki",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la10": {
+   "title": "传说白野牛",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la11": {
+   "title": "传说狼 Hotah",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la12": {
+   "title": "传说黑豹 Giaguaro",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la13": {
+   "title": "传说短吻鳄 Lacartus",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la14": {
+   "title": "传说美洲狮(新奥斯汀)",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la15": {
+   "title": "传说叉角羚 Ira",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "la16": {
+   "title": "传说野牛 Tatanka",
+   "category": "HUNT",
+   "group": "la",
+   "parent": null
+  },
+  "lf1": {
+   "title": "传说硬头鳟",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf2": {
+   "title": "传说河鲈",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf3": {
+   "title": "传说长吻雀鳝",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf4": {
+   "title": "传说北美狗鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf5": {
+   "title": "传说大头鲶鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf6": {
+   "title": "传说湖鲟",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf7": {
+   "title": "传说蓝鳃太阳鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf8": {
+   "title": "传说暗色狗鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf9": {
+   "title": "传说红鲑鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf10": {
+   "title": "传说小口黑鲈",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf11": {
+   "title": "传说岩钝鲈",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf12": {
+   "title": "传说红鳍带纹鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf13": {
+   "title": "传说大口黑鲈",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "lf14": {
+   "title": "传说鲶鱼",
+   "category": "HUNT",
+   "group": "lf",
+   "parent": null
+  },
+  "trc1": {
+   "title": "猎熊人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc1_1": {
+   "title": "传说熊头帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc1"
+  },
+  "trc1_2": {
+   "title": "传说熊皮外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc1"
+  },
+  "trc1_3": {
+   "title": "传说熊皮牛仔靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc1"
+  },
+  "trc1_4": {
+   "title": "野猪皮骑行手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc1"
+  },
+  "trc2": {
+   "title": "猎鹿人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc2_1": {
+   "title": "浣熊皮山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc2"
+  },
+  "trc2_2": {
+   "title": "传说公鹿皮马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc2"
+  },
+  "trc2_3": {
+   "title": "传说狐皮莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc2"
+  },
+  "trc2_4": {
+   "title": "传说公鹿狐狸皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc2"
+  },
+  "trc3": {
+   "title": "追梦人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc3_1": {
+   "title": "传说河狸皮宽檐帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc3"
+  },
+  "trc3_2": {
+   "title": "传说野牛皮马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc3"
+  },
+  "trc3_3": {
+   "title": "传说野牛皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc3"
+  },
+  "trc3_4": {
+   "title": "传说野猪野牛皮猎鸟靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc3"
+  },
+  "trc3_5": {
+   "title": "传说河狸皮骑兵手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc3"
+  },
+  "trc4": {
+   "title": "掠食兽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc4_1": {
+   "title": "传说美洲狮皮宽檐帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc4"
+  },
+  "trc4_2": {
+   "title": "传说美洲狮与狼皮马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc4"
+  },
+  "trc4_3": {
+   "title": "传说狼皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc4"
+  },
+  "trc4_4": {
+   "title": "公牛皮猎鸟靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc4"
+  },
+  "trc4_5": {
+   "title": "传说美洲狮皮骑手手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc4"
+  },
+  "trc5": {
+   "title": "狩猎者",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc5_1": {
+   "title": "传说郊狼山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc5"
+  },
+  "trc5_2": {
+   "title": "传说叉角羚皮外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc5"
+  },
+  "trc5_3": {
+   "title": "传说郊狼皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc5"
+  },
+  "trc5_4": {
+   "title": "工人骄傲靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc5"
+  },
+  "trc5_5": {
+   "title": "传说叉角羚皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc5"
+  },
+  "trc6": {
+   "title": "丧钟",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc6_1": {
+   "title": "传说短吻鳄赌徒帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc6"
+  },
+  "trc6_2": {
+   "title": "传说山狮皮披风",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc6"
+  },
+  "trc6_3": {
+   "title": "传说短吻鳄皮马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc6"
+  },
+  "trc6_4": {
+   "title": "传说短吻鳄皮猎鸟靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc6"
+  },
+  "trc6_5": {
+   "title": "传说山狮皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc6"
+  },
+  "trc7": {
+   "title": "追踪者",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc7_1": {
+   "title": "传说公羊皮帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc7"
+  },
+  "trc7_2": {
+   "title": "传说驼鹿皮狩猎夹克",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc7"
+  },
+  "trc7_3": {
+   "title": "传说公羊皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc7"
+  },
+  "trc7_4": {
+   "title": "传说驼鹿皮莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc7"
+  },
+  "trc7_5": {
+   "title": "传说公羊步枪手手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc7"
+  },
+  "trc8": {
+   "title": "牛鬼",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc8_1": {
+   "title": "传说白野牛帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc8"
+  },
+  "trc8_2": {
+   "title": "传说白色野牛皮外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc8"
+  },
+  "trc8_3": {
+   "title": "传说麋鹿皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc8"
+  },
+  "trc8_4": {
+   "title": "传说麋鹿皮莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc8"
+  },
+  "trc8_5": {
+   "title": "传说麋鹿皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc8"
+  },
+  "trc9": {
+   "title": "响尾蛇",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc9_1": {
+   "title": "公羊皮宽边帽子",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc9"
+  },
+  "trc9_2": {
+   "title": "户外马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc9"
+  },
+  "trc9_3": {
+   "title": "西猯皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc9"
+  },
+  "trc9_4": {
+   "title": "鬣蜥皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc9"
+  },
+  "trc10": {
+   "title": "游牧者",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc10_1": {
+   "title": "山羊皮宽檐帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc10"
+  },
+  "trc10_2": {
+   "title": "捕兽人披风",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc10"
+  },
+  "trc10_3": {
+   "title": "无主马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc10"
+  },
+  "trc10_4": {
+   "title": "双色莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc10"
+  },
+  "trc10_5": {
+   "title": "驼鹿皮射击手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc10"
+  },
+  "trc11": {
+   "title": "烈马克星",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc11_1": {
+   "title": "麋鹿皮宽檐帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc11"
+  },
+  "trc11_2": {
+   "title": "郊狼皮侦查夹克",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc11"
+  },
+  "trc11_3": {
+   "title": "猎人马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc11"
+  },
+  "trc11_4": {
+   "title": "野猪皮流苏霰弹枪套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc11"
+  },
+  "trc11_5": {
+   "title": "猪皮步枪手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc11"
+  },
+  "trc12": {
+   "title": "劫掠者",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc12_1": {
+   "title": "麝鼠皮骑兵帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc12"
+  },
+  "trc12_2": {
+   "title": "首长马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc12"
+  },
+  "trc12_3": {
+   "title": "公牛皮流苏霰弹枪套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc12"
+  },
+  "trc12_4": {
+   "title": "蛇皮骑兵手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc12"
+  },
+  "trc13": {
+   "title": "赏金猎人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc13_1": {
+   "title": "种植园软帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc13"
+  },
+  "trc13_2": {
+   "title": "河狸皮狩猎夹克",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc13"
+  },
+  "trc13_3": {
+   "title": "绵羊皮马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc13"
+  },
+  "trc13_4": {
+   "title": "叉角羚皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc13"
+  },
+  "trc13_5": {
+   "title": "公鹿皮骑行手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc13"
+  },
+  "trc14": {
+   "title": "亡命之徒",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc14_1": {
+   "title": "河狸皮流浪者帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc14"
+  },
+  "trc14_2": {
+   "title": "狼皮外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc14"
+  },
+  "trc14_3": {
+   "title": "比利马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc14"
+  },
+  "trc14_4": {
+   "title": "野猪公牛皮猎鸟靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc14"
+  },
+  "trc14_5": {
+   "title": "冬季骑兵手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc14"
+  },
+  "trc15": {
+   "title": "午夜牧马人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc15_1": {
+   "title": "郊狼皮赌徒帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc15"
+  },
+  "trc15_2": {
+   "title": "美洲狮皮圆角外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc15"
+  },
+  "trc15_3": {
+   "title": "荒野马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc15"
+  },
+  "trc15_4": {
+   "title": "驼鹿皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc15"
+  },
+  "trc15_5": {
+   "title": "獾皮步枪手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc15"
+  },
+  "trc16": {
+   "title": "山地野人",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc16_1": {
+   "title": "掷弹兵帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc16"
+  },
+  "trc16_2": {
+   "title": "公羊皮霰弹枪外套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc16"
+  },
+  "trc16_3": {
+   "title": "乡下马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc16"
+  },
+  "trc16_4": {
+   "title": "麋鹿骑行手套",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc16"
+  },
+  "trc17": {
+   "title": "单件服装",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": null
+  },
+  "trc17_1": {
+   "title": "獾皮山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_2": {
+   "title": "河狸皮山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_3": {
+   "title": "狐狸皮山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_4": {
+   "title": "臭鼬皮山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_5": {
+   "title": "熊皮掷弹兵山帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_6": {
+   "title": "松鼠皮鸭舌帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_7": {
+   "title": "鼠皮鸭舌帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_8": {
+   "title": "蛇皮斗牛士帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_9": {
+   "title": "鬣蜥皮大山谷帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_10": {
+   "title": "吉拉毒蜥赌徒帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_11": {
+   "title": "叉角羚皮宽檐帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_12": {
+   "title": "鹿皮骑兵帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_13": {
+   "title": "野牛皮赌徒帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_14": {
+   "title": "鼠皮步兵哈迪帽",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_15": {
+   "title": "追踪者配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_16": {
+   "title": "拾荒者配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_17": {
+   "title": "印第安配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_18": {
+   "title": "朝圣配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_19": {
+   "title": "猎人配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_20": {
+   "title": "先驱者配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_21": {
+   "title": "洛可可配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_22": {
+   "title": "华美配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_23": {
+   "title": "追捕者配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_24": {
+   "title": "绚丽配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_25": {
+   "title": "家园配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_26": {
+   "title": "睿智配饰",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_27": {
+   "title": "破旧游牧马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_28": {
+   "title": "内陆马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_29": {
+   "title": "简朴马甲",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_30": {
+   "title": "熊皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_31": {
+   "title": "阉牛皮流苏霰弹枪套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_32": {
+   "title": "麋鹿皮流苏霰弹枪套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_33": {
+   "title": "驼鹿皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_34": {
+   "title": "蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_35": {
+   "title": "熊皮流苏霰弹枪套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_36": {
+   "title": "绵羊皮蝙蝠翼套裤",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_37": {
+   "title": "麝鼠皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_38": {
+   "title": "鹿皮护腿",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_39": {
+   "title": "西猯皮莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_40": {
+   "title": "臭鼬皮捕兽人靴",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "trc17_41": {
+   "title": "莫卡辛鞋",
+   "category": "HUNT",
+   "group": "trc",
+   "parent": "trc17"
+  },
+  "re1": {
+   "title": "强盗子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re2": {
+   "title": "强盗枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re3": {
+   "title": "强盗手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re4": {
+   "title": "强盗副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re5": {
+   "title": "探险家子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re6": {
+   "title": "探险家枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re7": {
+   "title": "探险家手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re8": {
+   "title": "探险家副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re9": {
+   "title": "赌徒子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re10": {
+   "title": "赌徒枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re11": {
+   "title": "赌徒手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re12": {
+   "title": "赌徒副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re13": {
+   "title": "草药大师子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re14": {
+   "title": "草药大师枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re15": {
+   "title": "草药大师手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re16": {
+   "title": "草药大师副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re17": {
+   "title": "骑手子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re18": {
+   "title": "骑手枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re19": {
+   "title": "骑手手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re20": {
+   "title": "骑手副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re21": {
+   "title": "捕猎大师子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re22": {
+   "title": "捕猎大师枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re23": {
+   "title": "捕猎大师手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re24": {
+   "title": "捕猎大师副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re25": {
+   "title": "神射手子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re26": {
+   "title": "神射手枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re27": {
+   "title": "神射手手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re28": {
+   "title": "神射手副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re29": {
+   "title": "生存大师子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re30": {
+   "title": "生存大师枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re31": {
+   "title": "生存大师手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re32": {
+   "title": "生存大师副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re33": {
+   "title": "武器专家子弹带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re34": {
+   "title": "武器专家枪带",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re35": {
+   "title": "武器专家手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "re36": {
+   "title": "武器专家副手枪套",
+   "category": "HUNT",
+   "group": "re",
+   "parent": null
+  },
+  "tk1": {
+   "title": "海狸牙 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk2": {
+   "title": "雄鹿角 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk3": {
+   "title": "美洲狮獠牙 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk4": {
+   "title": "郊狼獠牙 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk5": {
+   "title": "麋鹿角 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk6": {
+   "title": "狐狸爪 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk7": {
+   "title": "驼鹿角 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk8": {
+   "title": "黑豹之眼 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk9": {
+   "title": "叉角羚角 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk10": {
+   "title": "公羊角 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk11": {
+   "title": "野牛角 饰品(Tatanka)",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk12": {
+   "title": "狼之心 饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk13": {
+   "title": "短吻鳄牙护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk14": {
+   "title": "熊爪护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk15": {
+   "title": "野猪獠牙护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk16": {
+   "title": "野牛角护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk17": {
+   "title": "渡鸦爪护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk18": {
+   "title": "鹰爪饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk19": {
+   "title": "猫眼饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk20": {
+   "title": "鲨鱼牙饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk21": {
+   "title": "龟壳饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk22": {
+   "title": "乌鸦喙饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk23": {
+   "title": "狮爪饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk24": {
+   "title": "猫头鹰羽毛饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk25": {
+   "title": "鬣蜥鳞片饰品",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "tk26": {
+   "title": "鹰爪护身符",
+   "category": "HUNT",
+   "group": "tk",
+   "parent": null
+  },
+  "st1": {
+   "title": "药水背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st2": {
+   "title": "原料背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st3": {
+   "title": "工具包背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st4": {
+   "title": "食材背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st5": {
+   "title": "材料背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st6": {
+   "title": "贵重物品背包",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "st7": {
+   "title": "东部传说套装",
+   "category": "HUNT",
+   "group": "st",
+   "parent": null
+  },
+  "bo1": {
+   "title": "Benedict Allbright",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo2": {
+   "title": "Ellie Anne Swan",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo3": {
+   "title": "Joshua Brown",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo4": {
+   "title": "Bart Cavanaugh(PC限定)",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo5": {
+   "title": "Mark Johnson",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo6": {
+   "title": "Robbie Laidlaw",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo7": {
+   "title": "Lindsay Woffard",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo8": {
+   "title": "Anthony Foreman",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo9": {
+   "title": "Elias Green",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo10": {
+   "title": "Otis Skinner",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo11": {
+   "title": "Herman Zizendorf(PC限定)",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo12": {
+   "title": "Esteban Cortez",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "bo13": {
+   "title": "Joaquin Arroyo",
+   "category": "BOUNTY",
+   "group": "BOUNTY",
+   "parent": null
+  },
+  "d1": {
+   "title": "稀有滚轮闭锁式步枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d2": {
+   "title": "枪手任务线 · 高尚男人们与一个女人",
+   "category": "A",
+   "group": "strangers",
+   "parent": null
+  },
+  "d5": {
+   "title": "藏宝图 · 杰克霍尔帮(3张)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d5-p1": {
+   "title": "第一张图 · 马克西莫",
+   "category": "D",
+   "group": "D",
+   "parent": "d5"
+  },
+  "d5-p2": {
+   "title": "第二张图 · 卡利班之座",
+   "category": "D",
+   "group": "D",
+   "parent": "d5"
+  },
+  "d5-p3": {
+   "title": "第三张图 · 科托拉清泉",
+   "category": "D",
+   "group": "D",
+   "parent": "d5"
+  },
+  "d5-p4": {
+   "title": "最终宝藏 · 奥克里夫潭",
+   "category": "D",
+   "group": "D",
+   "parent": "d5"
+  },
+  "d6": {
+   "title": "藏宝图 · 剧毒路线(3张)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d7": {
+   "title": "藏宝图 · 隐士撕裂地图(2张)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d8": {
+   "title": "藏宝图 · 危险重重(3张)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d9": {
+   "title": "藏宝图 · 富饶地标",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d15": {
+   "title": "藏宝图 · 元素踪迹(3张)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d16": {
+   "title": "藏宝图 · 亡者之财(3张,预购/特别版专属)",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d17": {
+   "title": "隐藏武器 · 鹿角猎刀",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d18": {
+   "title": "隐藏武器 · 破损海盗剑",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d19": {
+   "title": "隐藏武器 · 南北战争猎刀",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d20": {
+   "title": "隐藏武器 · 维京战斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d21": {
+   "title": "隐藏武器 · 宽刃猎刀",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "d9-p1": {
+   "title": "第一张地图 · 方尖碑",
+   "category": "D",
+   "group": "D",
+   "parent": "d9"
+  },
+  "d9-p2": {
+   "title": "第二张地图 · 微型教堂",
+   "category": "D",
+   "group": "D",
+   "parent": "d9"
+  },
+  "d9-p3": {
+   "title": "第三张地图 · 神秘山丘之家",
+   "category": "D",
+   "group": "D",
+   "parent": "d9"
+  },
+  "d9-p4": {
+   "title": "第四张地图 · 博尔格战场",
+   "category": "D",
+   "group": "D",
+   "parent": "d9"
+  },
+  "d9-p5": {
+   "title": "最终宝藏 · 尚恩山日晷",
+   "category": "D",
+   "group": "D",
+   "parent": "d9"
+  },
+  "w_flaco": {
+   "title": "弗拉科的左轮手枪",
+   "category": "A",
+   "group": "strangers",
+   "parent": "d2"
+  },
+  "w_granger": {
+   "title": "格兰杰的左轮手枪",
+   "category": "A",
+   "group": "strangers",
+   "parent": "d2"
+  },
+  "w_midnight": {
+   "title": "米德奈特的手枪",
+   "category": "A",
+   "group": "strangers",
+   "parent": "d2"
+  },
+  "w_calloway": {
+   "title": "卡洛韦的左轮手枪",
+   "category": "A",
+   "group": "strangers",
+   "parent": "d2"
+  },
+  "w_rare_shotgun": {
+   "title": "稀有霰弹枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_algernon": {
+   "title": "阿尔杰农的左轮手枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_otis": {
+   "title": "奥蒂斯·米勒的左轮手枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_micah": {
+   "title": "迈卡的左轮手枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_high_roller": {
+   "title": "豪客双动式左轮手枪",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_jawbone": {
+   "title": "龙骨匕首",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_ornate": {
+   "title": "华丽匕首",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_ancient": {
+   "title": "古代手斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_double_bit": {
+   "title": "双头短斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_rusted_double_bit": {
+   "title": "生锈的双头短斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_hunter": {
+   "title": "猎人短斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_rusted_hunter": {
+   "title": "生锈的猎人短斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_hewing": {
+   "title": "劈砍短斧",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  },
+  "w_stone": {
+   "title": "石斧（联动奖励，可选）",
+   "category": "D",
+   "group": "D",
+   "parent": null
+  }
+ },
+ "compendium_links": {
+  "la1": "animals-165",
+  "la2": "animals-164",
+  "la3": "animals-177",
+  "la4": "animals-168",
+  "la5": "animals-169",
+  "la6": "animals-171",
+  "la7": "animals-173",
+  "la8": "animals-172",
+  "la9": "animals-174",
+  "la10": "animals-166",
+  "la11": "animals-178",
+  "la12": "animals-175",
+  "la13": "animals-163",
+  "la14": "animals-170",
+  "la15": "animals-176",
+  "la16": "animals-167",
+  "lf1": "fish-25",
+  "lf2": "fish-22",
+  "lf3": "fish-27",
+  "lf4": "fish-28",
+  "lf5": "fish-18",
+  "lf6": "fish-23",
+  "lf7": "fish-16",
+  "lf8": "fish-17",
+  "lf9": "fish-30",
+  "lf10": "fish-21",
+  "lf11": "fish-20",
+  "lf12": "fish-19",
+  "lf13": "fish-24",
+  "lf14": "fish-26",
+  "tk1": "equipment-23",
+  "tk2": "equipment-24",
+  "tk3": "equipment-25",
+  "tk4": "equipment-26",
+  "tk5": "equipment-27",
+  "tk6": "equipment-28",
+  "tk7": "equipment-29",
+  "tk8": "equipment-38",
+  "tk9": "equipment-31",
+  "tk10": "equipment-32",
+  "tk11": "equipment-22",
+  "tk12": "equipment-36",
+  "tk13": "equipment-18",
+  "tk14": "equipment-21",
+  "tk15": "equipment-19",
+  "tk16": "equipment-20",
+  "tk17": "equipment-34",
+  "tk18": "equipment-40",
+  "tk19": "equipment-41",
+  "tk20": "equipment-43",
+  "tk21": "equipment-39",
+  "tk22": "equipment-42",
+  "tk23": "equipment-37",
+  "tk24": "equipment-30",
+  "tk25": "equipment-35",
+  "tk26": "equipment-33",
+  "re1": "equipment-44",
+  "re2": "equipment-45",
+  "re3": "equipment-46",
+  "re4": "equipment-47",
+  "re5": "equipment-48",
+  "re6": "equipment-49",
+  "re7": "equipment-50",
+  "re8": "equipment-51",
+  "re9": "equipment-52",
+  "re10": "equipment-53",
+  "re11": "equipment-54",
+  "re12": "equipment-55",
+  "re13": "equipment-56",
+  "re14": "equipment-57",
+  "re15": "equipment-58",
+  "re16": "equipment-59",
+  "re17": "equipment-60",
+  "re18": "equipment-61",
+  "re19": "equipment-62",
+  "re20": "equipment-63",
+  "re21": "equipment-64",
+  "re22": "equipment-65",
+  "re23": "equipment-66",
+  "re24": "equipment-67",
+  "re25": "equipment-68",
+  "re26": "equipment-69",
+  "re27": "equipment-70",
+  "re28": "equipment-71",
+  "re29": "equipment-72",
+  "re30": "equipment-73",
+  "re31": "equipment-74",
+  "re32": "equipment-75",
+  "re33": "equipment-76",
+  "re34": "equipment-77",
+  "re35": "equipment-78",
+  "re36": "equipment-79"
+ },
+ "map_points_of_interest": {
+  "poi-tiny-church": "微型教堂",
+  "poi-bolger-glade": "博尔格林地",
+  "poi-abandoned-church": "废弃教堂",
+  "poi-grays-secret": "格雷家的秘密",
+  "poi-braithwaites-secret": "布雷斯韦特家的秘密",
+  "poi-painting-in-cabin": "小屋里的画",
+  "poi-pleasance": "普莱森斯",
+  "poi-withered-arm": "枯萎的手臂",
+  "poi-phonograph": "留声机",
+  "poi-abandoned-trading-post": "废弃贸易站",
+  "poi-brush-fire": "火灾遗迹",
+  "poi-fossilized-man": "化石人",
+  "poi-manmade-mutant": "人造变异体",
+  "poi-meteor-house": "陨石屋",
+  "poi-meteorite": "陨石",
+  "poi-oil-derrick": "石油钻井架",
+  "poi-old-tomb": "古墓",
+  "poi-old-world-scripts": "旧世界文字",
+  "poi-register-rock": "登记岩",
+  "poi-serpent-mound": "蛇形土丘",
+  "poi-strange-statues-cave-painting": "奇异雕像（洞穴壁画）",
+  "poi-trading-post": "贸易站",
+  "poi-trail-trees-1": "路标树 I",
+  "poi-trail-trees-2": "路标树 II",
+  "poi-trail-trees-3": "路标树 III",
+  "poi-trail-trees-4": "路标树 IV",
+  "poi-warped-tree": "扭曲树",
+  "poi-barrel-rider": "木桶骑手",
+  "poi-defaced-grave": "被毁容的坟墓",
+  "poi-face-in-cliff": "悬崖人脸",
+  "poi-frozen-settler": "冰冻拓荒者",
+  "poi-mammoth": "猛犸象",
+  "poi-meditating-monk": "冥想僧侣",
+  "poi-mysterious-hill-home": "神秘山地小屋",
+  "poi-strange-statues": "奇异雕像",
+  "poi-circus-wagons": "马戏团马车",
+  "poi-faces-in-trees": "树中面孔",
+  "poi-flying-machine-west-elizabeth": "坠毁飞艇（西伊丽莎白）",
+  "poi-giant-remains": "巨人遗骸",
+  "poi-hermit-woman": "隐居女人",
+  "poi-hidden-tunnel": "隐藏隧道",
+  "poi-native-burial": "原住民墓葬",
+  "poi-obelisk": "方尖碑",
+  "poi-pagan-ritual": "异教仪式",
+  "poi-whale-bones": "鲸骨",
+  "poi-wickiup": "圆锥棚屋",
+  "poi-crashed-airship-new-austin": "飞行器（新奥斯汀）",
+  "poi-donkey-lady": "驴夫人",
+  "poi-jesuit-missionary": "耶稣会传教士",
+  "poi-sperm-whale-bones": "抹香鲸骨"
+ }
+}

@@ -1,0 +1,9 @@
+.fence-recipe,.fence-pickup{margin:.4rem 0;font-size:.92em}
+.fence-recipe summary{cursor:pointer;font-weight:650}
+.fence-recipe table{margin:.65rem 0;width:100%;border-collapse:collapse;text-align:left}
+.fence-recipe th,.fence-recipe td{padding:.32rem .45rem;border-bottom:1px solid var(--co-line);vertical-align:top}
+.fence-recipe th:nth-child(2),.fence-recipe th:nth-child(3){white-space:nowrap}
+.fence-recipe td:nth-child(2),.fence-recipe td:nth-child(3){text-align:center;font-variant-numeric:tabular-nums}
+.fence-source,.fence-cost{font-size:.9em}
+.fence-source{color:inherit;text-decoration:underline}
+@media(max-width:600px){.fence-recipe th,.fence-recipe td{padding:.3rem .18rem}.fence-recipe table{font-size:.9em}}

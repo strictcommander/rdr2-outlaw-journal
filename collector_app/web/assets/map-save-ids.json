@@ -1,0 +1,675 @@
+{
+  "bones": {
+    "00": "db11",
+    "01": "db19",
+    "02": "db18",
+    "03": "db13",
+    "05": "db1",
+    "06": "db10",
+    "07": "db17",
+    "08": "db28",
+    "09": "db27",
+    "10": "db23",
+    "11": "db24",
+    "16": "db5",
+    "18": "db7",
+    "19": "db14",
+    "20": "db16",
+    "21": "db15",
+    "24": "db12",
+    "26": "db25",
+    "27": "db26",
+    "28": "db29",
+    "29": "db30"
+  },
+  "rocks": {
+    "02": "rc3"
+  },
+  "dreamcatchers": {
+    "1": "dc_am01",
+    "2": "dc_am02",
+    "3": "dc_am03",
+    "4": "dc_am04",
+    "5": "dc_nh01",
+    "6": "dc_nh02",
+    "7": "dc_nh03",
+    "8": "dc_nh04",
+    "9": "dc_nh05",
+    "10": "dc_nh06",
+    "11": "dc_nh14",
+    "12": "dc_nh13",
+    "13": "dc_le01",
+    "14": "dc_le02",
+    "15": "dc_nh10",
+    "16": "dc_nh11",
+    "17": "dc_nh12",
+    "18": "dc_nh07",
+    "19": "dc_nh08",
+    "20": "dc_nh09"
+  },
+  "graves": {
+    "0": "tc13_arthur",
+    "1": "tc13_jenny",
+    "2": "tc13_hosea",
+    "3": "tc13_lenny",
+    "4": "tc13_sean",
+    "5": "tc13_davey",
+    "6": "tc13_kieran",
+    "7": "tc13_susan",
+    "8": "tc13_eagle_flies"
+  },
+  "sources": {
+    "boneObjects": "https://github.com/femga/rdr3_discoveries/blob/master/imaps/imaps_with_coords_and_heading.lua",
+    "mapProjection": "https://github.com/jeanropke/RDOMap/blob/master/assets/js/map.js",
+    "singleplayerLocations": "https://github.com/jeanropke/RDOMap/blob/master/data/singleplayer.json",
+    "siteNames": "https://github.com/jeanropke/RDOMap/blob/master/langs/en.json",
+    "trackerLandmarks": "https://github.com/LeonWu12345/rdr2-checklist/blob/main/assets/js/map-markers.js",
+    "boneScript": "https://github.com/Halen84/RDR3-Decompiled-Scripts/blob/master/1491.50/dino_bones.c",
+    "discoveryScript": "https://github.com/Halen84/RDR3-Decompiled-Scripts/blob/master/1491.50/discoverable_generic_ped.c"
+  },
+  "evidence": {
+    "bones": {
+      "00": {
+        "scene": "BONE_00",
+        "gameCoords": [
+          365.9556274414,
+          -16.51388168335
+        ],
+        "guide": "sp_dino_bone_01",
+        "landmark": "Heartlands Oil Field Bone Location"
+      },
+      "01": {
+        "scene": "BONE_01",
+        "gameCoords": [
+          915.75622558594,
+          -241.13618469238
+        ],
+        "guide": "sp_dino_bone_02",
+        "landmark": "Heartlands Dewberry Creek Bone Location"
+      },
+      "02": {
+        "scene": "BONE_02",
+        "gameCoords": [
+          862.08850097656,
+          -435.2063293457
+        ],
+        "guide": "sp_dino_bone_03",
+        "landmark": "Scarlett Meadows Dewberry Creek Bone Location"
+      },
+      "03": {
+        "scene": "BONE_03",
+        "gameCoords": [
+          284.9653930664,
+          -436.18310546875
+        ],
+        "guide": "sp_dino_bone_04",
+        "landmark": "Heartlands Grassy Hill Bone Location"
+      },
+      "05": {
+        "scene": "BONE_05",
+        "gameCoords": [
+          -573.00915527344,
+          957.974609375
+        ],
+        "guide": "sp_dino_bone_06",
+        "landmark": "Grizzlies Rock Wall Bone Location"
+      },
+      "06": {
+        "scene": "BONE_06",
+        "gameCoords": [
+          -965.41906738282,
+          122.4486541748
+        ],
+        "guide": "sp_dino_bone_07",
+        "landmark": "Heartlands Cliff Face Bone Location"
+      },
+      "07": {
+        "scene": "BONE_07",
+        "gameCoords": [
+          1636.2783203125,
+          807.01086425782
+        ],
+        "guide": "sp_dino_bone_08",
+        "landmark": "Heartlands Abandoned Shack Bone Location"
+      },
+      "08": {
+        "scene": "BONE_08",
+        "gameCoords": [
+          -4437.298828125,
+          -2216.8662109375
+        ],
+        "guide": "sp_dino_bone_09",
+        "landmark": "Cholla Springs High Desert Bone Location"
+      },
+      "09": {
+        "scene": "BONE_09",
+        "gameCoords": [
+          -4211.6220703125,
+          -2883.6574707032
+        ],
+        "guide": "sp_dino_bone_10",
+        "landmark": "Cholla Springs Jorge's Gap Bone Location"
+      },
+      "10": {
+        "scene": "BONE_10",
+        "gameCoords": [
+          -3045.6279296875,
+          -2286.5219726562
+        ],
+        "guide": "sp_dino_bone_11",
+        "landmark": "Hennigan's Stead Pike's Basin Bone Location"
+      },
+      "11": {
+        "scene": "BONE_11",
+        "gameCoords": [
+          -2693.3627929688,
+          -3191.896484375
+        ],
+        "guide": "sp_dino_bone_12",
+        "landmark": "Hennigan's Stead San Luis River Bone Location"
+      },
+      "16": {
+        "scene": "BONE_16",
+        "gameCoords": [
+          1351.2932128906,
+          1450.4174804688
+        ],
+        "guide": "sp_dino_bone_17",
+        "landmark": "Grizzlies O'Creagh's Run Overlook Bone Location"
+      },
+      "18": {
+        "scene": "BONE_18",
+        "gameCoords": [
+          442.64916992188,
+          1618.0419921875
+        ],
+        "guide": "sp_dino_bone_19",
+        "landmark": "Cumberland Forest Bacchus Station Bone Location"
+      },
+      "19": {
+        "scene": "BONE_19",
+        "gameCoords": [
+          2788.9926757812,
+          1841.4265136718
+        ],
+        "guide": "sp_dino_bone_20",
+        "landmark": "Roanoke Ridge Valley Overlook Bone Location"
+      },
+      "20": {
+        "scene": "BONE_20",
+        "gameCoords": [
+          2343.8178710938,
+          1101.3416748046
+        ],
+        "guide": "sp_dino_bone_21",
+        "landmark": "Roanoke Ridge Kamassa River Bone Location"
+      },
+      "21": {
+        "scene": "BONE_21",
+        "gameCoords": [
+          2803.4453125,
+          728.03369140625
+        ],
+        "guide": "sp_dino_bone_22",
+        "landmark": "Roanoke Ridge Van Horn Bone Location"
+      },
+      "24": {
+        "scene": "BONE_24",
+        "gameCoords": [
+          441.2300415039,
+          -163.33892822266
+        ],
+        "guide": "sp_dino_bone_25",
+        "landmark": "Heartlands Southern Gorge Bone Location"
+      },
+      "26": {
+        "scene": "BONE_26",
+        "gameCoords": [
+          -3571.4731445312,
+          -3604.9633789062
+        ],
+        "guide": "sp_dino_bone_27",
+        "landmark": "Rio Bravo Del Lobo Rock Bone Location"
+      },
+      "27": {
+        "scene": "BONE_27",
+        "gameCoords": [
+          -4439.302734375,
+          -3663.0122070312
+        ],
+        "guide": "sp_dino_bone_28",
+        "landmark": "Rio Bravo San Luis River Bone Location"
+      },
+      "28": {
+        "scene": "BONE_28",
+        "gameCoords": [
+          -5279.8291015625,
+          -2692.359375
+        ],
+        "guide": "sp_dino_bone_29",
+        "landmark": "Gaptooth Ridge North Tumbleweed Bone Location"
+      },
+      "29": {
+        "scene": "BONE_29",
+        "gameCoords": [
+          -5392.404296875,
+          -3052.9140625
+        ],
+        "guide": "sp_dino_bone_30",
+        "landmark": "Gaptooth Ridge South Tumbleweed Bone Location"
+      }
+    },
+    "graves": "func_20 reads flags by f_4; func_29 links f_4 to GXT individual character names, confirmed by discovery volume names in func_290.",
+    "dreamcatchers": {
+      "1": {
+        "gameCase": 0,
+        "gameCoords": [
+          -941.5482,
+          1011.45,
+          198.416
+        ],
+        "guidePoint": "sp_dreamcatcher_03",
+        "landmark": "地图“GRIZZLIES WEST”中 WEST 的 S 正南，山丘上最大的一棵枯树"
+      },
+      "2": {
+        "gameCase": 1,
+        "gameCoords": [
+          -490.2726,
+          1355.536,
+          205.7345
+        ],
+        "guidePoint": "sp_dreamcatcher_04",
+        "landmark": "上一处东北方，铁路旁弯曲道路中短暂南北直线路段的西侧"
+      },
+      "3": {
+        "gameCase": 2,
+        "gameCoords": [
+          299.3675,
+          1795.301,
+          197.5344
+        ],
+        "guidePoint": "sp_dreamcatcher_01",
+        "landmark": "科托拉泉正东、铁路北侧，白树间醒目的棕色大树"
+      },
+      "4": {
+        "gameCase": 3,
+        "gameCoords": [
+          1884.704,
+          1927.334,
+          249.5903
+        ],
+        "guidePoint": "sp_dreamcatcher_02",
+        "landmark": "阁楼小屋正西、穿过安巴里诺的铁路北侧"
+      },
+      "5": {
+        "gameCase": 4,
+        "gameCoords": [
+          2549.506,
+          1624.281,
+          93.5729
+        ],
+        "guidePoint": "sp_dreamcatcher_19",
+        "landmark": "地图“ROANOKE RIDGE”第二个 O 正西、河边三岔路口西北"
+      },
+      "6": {
+        "gameCase": 5,
+        "gameCoords": [
+          2489.881,
+          1375.156,
+          107.1609
+        ],
+        "guidePoint": "sp_dreamcatcher_17",
+        "landmark": "地图“ANNESBURG”第二个 N 右上角，南北道路东侧"
+      },
+      "7": {
+        "gameCase": 6,
+        "gameCoords": [
+          2657.062,
+          1286.715,
+          117.8777
+        ],
+        "guidePoint": "sp_dreamcatcher_18",
+        "landmark": "地图“ANNESBURG”字母 U 正南，越过道路后的树林内"
+      },
+      "8": {
+        "gameCase": 7,
+        "gameCoords": [
+          2577.385,
+          1161.844,
+          158.058
+        ],
+        "guidePoint": "sp_dreamcatcher_16",
+        "landmark": "地图“ANNESBURG”字母 S 正南，罗诺克岭道路东侧"
+      },
+      "9": {
+        "gameCase": 8,
+        "gameCoords": [
+          2342.925,
+          844.4003,
+          82.3675
+        ],
+        "guidePoint": "sp_dreamcatcher_15",
+        "landmark": "地图“NEW HANOVER”第二个 E 右上方、极乐池字母 P 正南"
+      },
+      "10": {
+        "gameCase": 9,
+        "gameCoords": [
+          1698.323,
+          719.6797,
+          125.0664
+        ],
+        "guidePoint": "sp_dreamcatcher_13",
+        "landmark": "地图“NEW HANOVER”字母 O 中央附近的树林内"
+      },
+      "11": {
+        "gameCase": 10,
+        "gameCoords": [
+          1986.145,
+          -208.0823,
+          51.4904
+        ],
+        "guidePoint": "sp_dreamcatcher_14",
+        "landmark": "地图“BLUEWATER MARSH”字母 B 正北，跨河和第一条路后、第二条路南缘"
+      },
+      "12": {
+        "gameCase": 11,
+        "gameCoords": [
+          1263.596,
+          528.7397,
+          88.8471
+        ],
+        "guidePoint": "sp_dreamcatcher_11",
+        "landmark": "大地之心溢流南端中央的一组树中"
+      },
+      "13": {
+        "gameCase": 12,
+        "gameCoords": [
+          1626.372,
+          -0.4718,
+          87.7166
+        ],
+        "guidePoint": "sp_dreamcatcher_06",
+        "landmark": "地图“LEMOYNE”字母 M 与 O 的北侧、两字母之间"
+      },
+      "14": {
+        "gameCase": 13,
+        "gameCoords": [
+          1562.581,
+          -219.7309,
+          84.4919
+        ],
+        "guidePoint": "sp_dreamcatcher_20",
+        "landmark": "地图“LEMOYNE”字母 M 与 O 北侧，位于上一处捕梦网以南"
+      },
+      "15": {
+        "gameCase": 14,
+        "gameCoords": [
+          111.1142,
+          639.3316,
+          125.9073
+        ],
+        "guidePoint": "sp_dreamcatcher_12",
+        "landmark": "城堡岩第二个 C 正北，铁路北侧与道路南侧之间"
+      },
+      "16": {
+        "gameCase": 15,
+        "gameCoords": [
+          -20.3564,
+          217.8298,
+          109.194
+        ],
+        "guidePoint": "sp_dreamcatcher_08",
+        "landmark": "地图“NEW HANOVER”第一个 E 正西、铁路西侧树林"
+      },
+      "17": {
+        "gameCase": 16,
+        "gameCoords": [
+          714.7566,
+          22.1708,
+          154.0224
+        ],
+        "guidePoint": "sp_dreamcatcher_07",
+        "landmark": "地图“THE HEARTLANDS”字母 N 右上角附近的孤树"
+      },
+      "18": {
+        "gameCase": 17,
+        "gameCoords": [
+          -547.9435,
+          557.9953,
+          104.2689
+        ],
+        "guidePoint": "sp_dreamcatcher_10",
+        "landmark": "地图“VALENTINE”第一个 E 正南，小径向西凸出处的西侧"
+      },
+      "19": {
+        "gameCase": 18,
+        "gameCoords": [
+          -540.1378,
+          256.6357,
+          44.7136
+        ],
+        "guidePoint": "sp_dreamcatcher_09",
+        "landmark": "卡利班之座西南三角路口以西、道路北侧"
+      },
+      "20": {
+        "gameCase": 19,
+        "gameCoords": [
+          -525.3924,
+          -277.1231,
+          62.9066
+        ],
+        "guidePoint": "sp_dreamcatcher_05",
+        "landmark": "地图“DAKOTA RIVER”字母 O 正东，第一条道路东侧的山脊上"
+      }
+    },
+    "rocks": {
+      "02": "Two PC saves had only ROCK_02_CML found and unmailed, and only DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_03 in inventory (Rock Carving Coordinates 3 at the cliff northeast of Fort Wallace). The later save records this same rock mailed."
+    }
+  },
+  "letters": {
+    "bones": {
+      "0e1b52b7": {
+        "id": "db14",
+        "gameName": "Roanoke Ridge Valley Overlook Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_20"
+      },
+      "22c57f5f": {
+        "id": "db7",
+        "gameName": "Cumberland Forest Bacchus Station Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_19"
+      },
+      "271b0706": {
+        "id": "db13",
+        "gameName": "Heartlands Grassy Hill Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_04"
+      },
+      "2d9711be": {
+        "id": "db25",
+        "gameName": "Rio Bravo Del Lobo Rock Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_27"
+      },
+      "3724a719": {
+        "id": "db11",
+        "gameName": "Heartlands Oil Field Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_01"
+      },
+      "3d88a7f4": {
+        "id": "db30",
+        "gameName": "Gaptooth Ridge South Tumbleweed Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_30"
+      },
+      "41503c78": {
+        "id": "db24",
+        "gameName": "Hennigan's Stead San Luis River Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_12"
+      },
+      "51d7dc7f": {
+        "id": "db19",
+        "gameName": "Heartlands Dewberry Creek Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_02"
+      },
+      "526adb65": {
+        "id": "db29",
+        "gameName": "Gaptooth Ridge North Tumbleweed Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_29"
+      },
+      "60e37b9e": {
+        "id": "db27",
+        "gameName": "Cholla Springs Jorge's Gap Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_10"
+      },
+      "69018892": {
+        "id": "db20",
+        "gameName": "Big Valley Northern Cave Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_26"
+      },
+      "6a398e4a": {
+        "id": "db3",
+        "gameName": "Grizzlies Northern Boundary Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_16"
+      },
+      "6c8e11eb": {
+        "id": "db21",
+        "gameName": "Big Valley Rocky Slope Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_05"
+      },
+      "778628e3": {
+        "id": "db8",
+        "gameName": "Cumberland Forest Six Point Overlook Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_13"
+      },
+      "85df4595": {
+        "id": "db4",
+        "gameName": "Grizzlies Calumet Ravine Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_14"
+      },
+      "8abd4e49": {
+        "id": "db1",
+        "gameName": "Grizzlies Rock Wall Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_06"
+      },
+      "8ec0d410": {
+        "id": "db12",
+        "gameName": "Heartlands Southern Gorge Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_25"
+      },
+      "94eee3b4": {
+        "id": "db23",
+        "gameName": "Hennigan's Stead Pike's Basin Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_11"
+      },
+      "98f1eab2": {
+        "id": "db18",
+        "gameName": "Scarlett Meadows Dewberry Creek Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_03"
+      },
+      "9fce762b": {
+        "id": "db26",
+        "gameName": "Rio Bravo San Luis River Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_28"
+      },
+      "b2741db6": {
+        "id": "db28",
+        "gameName": "Cholla Springs High Desert Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_09"
+      },
+      "b2ad1bdc": {
+        "id": "db15",
+        "gameName": "Roanoke Ridge Van Horn Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_22"
+      },
+      "b7e02642": {
+        "id": "db16",
+        "gameName": "Roanoke Ridge Kamassa River Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_21"
+      },
+      "c08fbaf5": {
+        "id": "db5",
+        "gameName": "Grizzlies O'Creagh's Run Overlook Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_17"
+      },
+      "cc5b4f38": {
+        "id": "db22",
+        "gameName": "Big Valley Beryl's Dream Overlook Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_24"
+      },
+      "cde9d4a1": {
+        "id": "db10",
+        "gameName": "Heartlands Cliff Face Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_07"
+      },
+      "ceb6d743": {
+        "id": "db6",
+        "gameName": "Roanoke Ridge Overlook Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_18"
+      },
+      "d9e9eda9": {
+        "id": "db2",
+        "gameName": "Grizzlies Dakota River Ledge Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_15"
+      },
+      "da99ebb5": {
+        "id": "db9",
+        "gameName": "Heartlands Northern Boundary Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_23"
+      },
+      "dc7f71cc": {
+        "id": "db17",
+        "gameName": "Heartlands Abandoned Shack Bone Location",
+        "inventoryKey": "DOCUMENT_DINO_BONES_MAILER_LETTER_08"
+      }
+    },
+    "rocks": {
+      "0c363bab": {
+        "id": "rc6",
+        "gameName": "Rock Carving Coordinates 6",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_06"
+      },
+      "34620c02": {
+        "id": "rc1",
+        "gameName": "Rock Carving Coordinates 1",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_01"
+      },
+      "433fa9bd": {
+        "id": "rc2",
+        "gameName": "Rock Carving Coordinates 2",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_02"
+      },
+      "68b6f583": {
+        "id": "rc10",
+        "gameName": "Rock Carving Coordinates 10",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_10"
+      },
+      "97e5d308": {
+        "id": "rc8",
+        "gameName": "Rock Carving Coordinates 8",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_08"
+      },
+      "c9ffb733": {
+        "id": "rc7",
+        "gameName": "Rock Carving Coordinates 7",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_07"
+      },
+      "da4dd7db": {
+        "id": "rc3",
+        "gameName": "Rock Carving Coordinates 3",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_03"
+      },
+      "df39e1a7": {
+        "id": "rc9",
+        "gameName": "Rock Carving Coordinates 9",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_09"
+      },
+      "e6a07080": {
+        "id": "rc4",
+        "gameName": "Rock Carving Coordinates 4",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_04"
+      },
+      "fdca9ed4": {
+        "id": "rc5",
+        "gameName": "Rock Carving Coordinates 5",
+        "inventoryKey": "DOCUMENT_ROCK_CARVINGS_MAILER_LETTER_05"
+      }
+    }
+  }
+}

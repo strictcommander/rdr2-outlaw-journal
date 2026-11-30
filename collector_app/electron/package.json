@@ -1,0 +1,7 @@
+{
+  "name": "rdr2-collection-desktop",
+  "productName": "RDR2 亡命手记",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.cjs"
+}

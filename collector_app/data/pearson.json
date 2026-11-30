@@ -1,0 +1,386 @@
+{
+  "groups": [
+    {
+      "id": "satchels",
+      "name": "背包",
+      "nameEn": "Satchels",
+      "items": [
+        "st1",
+        "st2",
+        "st3",
+        "st4",
+        "st5",
+        "st6",
+        "st7"
+      ]
+    },
+    {
+      "id": "arthur",
+      "name": "亚瑟的住处",
+      "nameEn": "Arthur’s lodging",
+      "items": [
+        "pearson-81a90b40",
+        "pearson-83786739",
+        "pearson-b4b8749b",
+        "pearson-ce127491",
+        "pearson-f72fb942"
+      ]
+    },
+    {
+      "id": "john",
+      "name": "约翰的住处",
+      "nameEn": "John’s lodging",
+      "items": [
+        "pearson-a020fae6"
+      ]
+    },
+    {
+      "id": "tables",
+      "name": "营地桌子",
+      "nameEn": "Camp tables",
+      "items": [
+        "pearson-bbbb14c1"
+      ]
+    },
+    {
+      "id": "wagon",
+      "name": "补给马车",
+      "nameEn": "Chuckwagon",
+      "items": [
+        "pearson-b0c4ad75"
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "主营火",
+      "nameEn": "Main campfire",
+      "items": [
+        "pearson-2a348502",
+        "pearson-2da8186a",
+        "pearson-3326d4fa",
+        "pearson-5a0673c0",
+        "pearson-7f624f7d",
+        "pearson-f2992228"
+      ]
+    },
+    {
+      "id": "scout",
+      "name": "侦察兵营火",
+      "nameEn": "Scout campfire",
+      "items": [
+        "pearson-cd70ff85",
+        "pearson-d006cd59",
+        "pearson-ff88d22a"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "st1",
+      "inventoryId": "ab430ae8",
+      "group": "satchels",
+      "name": "药品背包",
+      "nameEn": "Tonics Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "d61c45ae": 1,
+        "b098cdf9": 1
+      }
+    },
+    {
+      "id": "st2",
+      "inventoryId": "ce847162",
+      "group": "satchels",
+      "name": "原料背包",
+      "nameEn": "Ingredients Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "e4636436": 1,
+        "a008f495": 1
+      }
+    },
+    {
+      "id": "st3",
+      "inventoryId": "36b2ed97",
+      "group": "satchels",
+      "name": "工具背包",
+      "nameEn": "Kit Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "b098cdf9": 1,
+        "755f3afe": 1
+      }
+    },
+    {
+      "id": "st4",
+      "inventoryId": "a1ca0708",
+      "group": "satchels",
+      "name": "补给品背包",
+      "nameEn": "Provisions Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "f1d41dec": 1,
+        "edc3437d": 1
+      }
+    },
+    {
+      "id": "st5",
+      "inventoryId": "4e14e705",
+      "group": "satchels",
+      "name": "材料背包",
+      "nameEn": "Materials Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "91395440": 1,
+        "63f90f27": 1
+      }
+    },
+    {
+      "id": "st6",
+      "inventoryId": "5be33d1d",
+      "group": "satchels",
+      "name": "贵重物品背包",
+      "nameEn": "Valuables Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "32f01c0a": 1,
+        "c8f3b672": 1
+      }
+    },
+    {
+      "id": "st7",
+      "inventoryId": "dc99106d",
+      "group": "satchels",
+      "name": "东部传说背包",
+      "nameEn": "Legend of the East Satchel",
+      "recipe": {
+        "c24749a2": 1,
+        "95389bde": 1,
+        "26f21b6b": 1
+      }
+    },
+    {
+      "id": "pearson-81a90b40",
+      "inventoryId": "81a90b40",
+      "group": "arthur",
+      "name": "野猪皮桌布",
+      "nameEn": "Boar Skin Table Cover",
+      "recipe": {
+        "91395440": 1
+      }
+    },
+    {
+      "id": "pearson-83786739",
+      "inventoryId": "83786739",
+      "group": "arthur",
+      "name": "短吻鳄头骨",
+      "nameEn": "Alligator Skull",
+      "recipe": {
+        "9f2344fd": 1
+      }
+    },
+    {
+      "id": "pearson-b4b8749b",
+      "inventoryId": "b4b8749b",
+      "group": "arthur",
+      "name": "阉牛皮地毯",
+      "nameEn": "Ox Hide Rug",
+      "recipe": {
+        "2750b772": 2
+      }
+    },
+    {
+      "id": "pearson-ce127491",
+      "inventoryId": "ce127491",
+      "group": "arthur",
+      "name": "大角公羊头骨",
+      "nameEn": "Big Horn Ram Skull",
+      "recipe": {
+        "b92eb910": 1
+      }
+    },
+    {
+      "id": "pearson-f72fb942",
+      "inventoryId": "f72fb942",
+      "group": "arthur",
+      "name": "美洲狮皮箱盖",
+      "nameEn": "Cougar Pelt Covered Chest",
+      "recipe": {
+        "95389bde": 2
+      }
+    },
+    {
+      "id": "pearson-a020fae6",
+      "inventoryId": "a020fae6",
+      "group": "john",
+      "name": "野猪皮地毯",
+      "nameEn": "Boar Skin Rug",
+      "recipe": {
+        "91395440": 4
+      }
+    },
+    {
+      "id": "pearson-bbbb14c1",
+      "inventoryId": "bbbb14c1",
+      "group": "tables",
+      "name": "叉角羚皮桌面",
+      "nameEn": "Pronghorn Leather Table Tops",
+      "recipe": {
+        "a3f67e93": 2
+      }
+    },
+    {
+      "id": "pearson-b0c4ad75",
+      "inventoryId": "b0c4ad75",
+      "group": "wagon",
+      "name": "叉角羚头骨",
+      "nameEn": "Pronghorn Skull",
+      "recipe": {
+        "6e15b1d9": 1
+      }
+    },
+    {
+      "id": "pearson-2a348502",
+      "inventoryId": "2a348502",
+      "group": "fire",
+      "name": "蛇皮班卓琴面",
+      "nameEn": "Snake Skin Banjo Head",
+      "recipe": {
+        "25357f3b": 2
+      }
+    },
+    {
+      "id": "pearson-2da8186a",
+      "inventoryId": "2da8186a",
+      "group": "fire",
+      "name": "狼头骨",
+      "nameEn": "Wolf Skull",
+      "recipe": {
+        "61dc64f7": 1
+      }
+    },
+    {
+      "id": "pearson-3326d4fa",
+      "inventoryId": "3326d4fa",
+      "group": "fire",
+      "name": "营火座椅套",
+      "nameEn": "Campfire Seat Cover",
+      "recipe": {
+        "32f01c0a": 1,
+        "78935679": 1,
+        "1dd86958": 1
+      }
+    },
+    {
+      "id": "pearson-5a0673c0",
+      "inventoryId": "5a0673c0",
+      "group": "fire",
+      "name": "驼鹿角",
+      "nameEn": "Moose Antlers",
+      "recipe": {
+        "35591fae": 1
+      }
+    },
+    {
+      "id": "pearson-7f624f7d",
+      "inventoryId": "7f624f7d",
+      "group": "fire",
+      "name": "棚屋母牛皮地垫",
+      "nameEn": "Lean-to Cow Hide Ground Cover",
+      "recipe": {
+        "cda1c15a": 1
+      }
+    },
+    {
+      "id": "pearson-f2992228",
+      "inventoryId": "f2992228",
+      "group": "fire",
+      "name": "营火原木座套",
+      "nameEn": "Campfire Log Seat Cover",
+      "recipe": {
+        "26f21b6b": 2
+      }
+    },
+    {
+      "id": "pearson-cd70ff85",
+      "inventoryId": "cd70ff85",
+      "group": "scout",
+      "name": "麋鹿角",
+      "nameEn": "Elk Antlers",
+      "recipe": {
+        "e7b39b3d": 1
+      }
+    },
+    {
+      "id": "pearson-d006cd59",
+      "inventoryId": "d006cd59",
+      "group": "scout",
+      "name": "侦察兵营火地垫",
+      "nameEn": "Scout Fire Ground Cover",
+      "recipe": {
+        "9dbfa8ac": 2
+      }
+    },
+    {
+      "id": "pearson-ff88d22a",
+      "inventoryId": "ff88d22a",
+      "group": "scout",
+      "name": "悬挂的骨饰",
+      "nameEn": "Hanging Bones",
+      "recipe": {
+        "1f8c9103": 1
+      }
+    }
+  ],
+  "materials": {
+    "9f2344fd": {
+      "name": "完美的短吻鳄皮",
+      "nameEn": "Perfect Alligator Skin",
+      "animal": "短吻鳄",
+      "animalEn": "Alligator",
+      "species": ["animals-1","animals-2"]
+    },
+    "b92eb910": {
+      "name": "完美的公羊尸体",
+      "nameEn": "Perfect Ram Carcass",
+      "animal": "公羊",
+      "animalEn": "Ram",
+      "habitatMaterial": "6b0c8c15"
+    },
+    "6e15b1d9": {
+      "name": "完美的叉角羚尸体",
+      "nameEn": "Perfect Pronghorn Carcass",
+      "animal": "叉角羚",
+      "animalEn": "Pronghorn",
+      "habitatMaterial": "a3f67e93"
+    },
+    "61dc64f7": {
+      "name": "完美的狼尸体",
+      "nameEn": "Perfect Wolf Carcass",
+      "animal": "狼",
+      "animalEn": "Wolf",
+      "habitatMaterial": "26f21b6b"
+    },
+    "35591fae": {
+      "name": "驼鹿角",
+      "nameEn": "Moose Antler",
+      "animal": "驼鹿",
+      "animalEn": "Moose",
+      "species": "animals-79"
+    },
+    "e7b39b3d": {
+      "name": "麋鹿角",
+      "nameEn": "Elk Antlers",
+      "animal": "麋鹿",
+      "animalEn": "Elk",
+      "species": "animals-60"
+    },
+    "1f8c9103": {
+      "name": "公鹿角",
+      "nameEn": "Buck Antlers",
+      "animal": "公鹿",
+      "animalEn": "Buck",
+      "species": "animals-11"
+    }
+  }
+}
