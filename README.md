@@ -4,7 +4,7 @@
 
 ## 安装和第一次读档
 
-1. 打开[最新版下载页](https://github.com/strictcommander/rdr2-outlaw-journal/releases/latest)，在 **Assets** 里下载 Windows x64 安装包 `RDR2_亡命手记_安装包.exe`。双击安装，随后从桌面或开始菜单打开 **RDR2 亡命手记**。安装包已包含运行环境和地图。
+1. 在[最新版下载页](https://github.com/strictcommander/rdr2-outlaw-journal/releases/latest)展开 **Assets**，下载 ZIP 并解压，双击 `RDR2_亡命手记_安装包.exe` 安装。也可以直接下载同版 `RDR2_Outlaw_Journal_Setup.exe` 安装。完成后，从桌面或开始菜单打开 **RDR2 亡命手记**。
 2. 第一次打开时，按任务名和保存时间选一个故事模式存档。如果列表里没有，点“浏览本机文件…”，到 Windows 的“文档”下打开 `Rockstar Games\Red Dead Redemption 2\Profiles`，进入自己的玩家资料目录，选择名为 `SRDR` 加数字的文件。
 3. 读完后，窗口顶部会显示当前存档和“游戏总完成度”。以后每次在游戏里保存后，等保存结束，再点“更新”。要查看另一条游戏进度，点“更换存档”。下次打开程序会显示上次读取的结果。
 
